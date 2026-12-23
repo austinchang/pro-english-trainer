@@ -1,0 +1,3175 @@
+{
+ "id": "sw",
+ "old_cefr": [
+  "A2",
+  "A2",
+  "B1",
+  "B1",
+  "A2",
+  "A2",
+  "A2",
+  "B1",
+  "A2",
+  "A2",
+  "A2",
+  "B1",
+  "B2",
+  "B2",
+  "B2",
+  "C1",
+  "B1",
+  "B2",
+  "B2",
+  "B2",
+  "B1",
+  "B1",
+  "B2",
+  "B1",
+  "C1",
+  "B2",
+  "B1",
+  "C1",
+  "B2",
+  "C1",
+  "C1",
+  "C1",
+  "C2",
+  "C1",
+  "B1",
+  "C1"
+ ],
+ "words": [
+  [
+   "string",
+   "n.",
+   "字串",
+   "Convert the serial number to a string before saving it.",
+   "B1"
+  ],
+  [
+   "integer",
+   "n.",
+   "整數",
+   "The port number must be an integer.",
+   "B1"
+  ],
+  [
+   "boolean",
+   "n.",
+   "布林值",
+   "The function returns a boolean that shows pass or fail.",
+   "B2"
+  ],
+  [
+   "array",
+   "n.",
+   "陣列",
+   "Store the voltage readings in an array.",
+   "B1"
+  ],
+  [
+   "parameter",
+   "n.",
+   "參數",
+   "Pass the timeout as a parameter to the function.",
+   "B1"
+  ],
+  [
+   "argument",
+   "n.",
+   "引數；論點",
+   "This command takes two arguments: the host and the port.",
+   "B2"
+  ],
+  [
+   "return value",
+   "n.",
+   "回傳值",
+   "Always check the return value of the API call.",
+   "B1"
+  ],
+  [
+   "syntax",
+   "n.",
+   "語法",
+   "The script failed because of a syntax error on line 12.",
+   "B1"
+  ],
+  [
+   "compile",
+   "v.",
+   "編譯",
+   "It takes ten minutes to compile the whole project.",
+   "B1"
+  ],
+  [
+   "compiler",
+   "n.",
+   "編譯器",
+   "The compiler warns us about unused variables.",
+   "B2"
+  ],
+  [
+   "runtime",
+   "n.",
+   "執行期；執行環境",
+   "The error only appears at runtime, not during the build.",
+   "B2"
+  ],
+  [
+   "library",
+   "n.",
+   "函式庫",
+   "We use an open-source library to parse JSON files.",
+   "A2"
+  ],
+  [
+   "framework",
+   "n.",
+   "框架",
+   "Our web dashboard is built on a Python framework.",
+   "B1"
+  ],
+  [
+   "class",
+   "n.",
+   "類別",
+   "Create a new class for each type of test station.",
+   "B1"
+  ],
+  [
+   "object",
+   "n.",
+   "物件",
+   "Each test result is stored as an object in memory.",
+   "B1"
+  ],
+  [
+   "method",
+   "n.",
+   "方法（類別中的函式）",
+   "Call the save method after you update the record.",
+   "B1"
+  ],
+  [
+   "inheritance",
+   "n.",
+   "繼承",
+   "Use inheritance so every product class shares the same setup.",
+   "B2"
+  ],
+  [
+   "comment",
+   "n.",
+   "註解",
+   "Add a comment to explain why this workaround is needed.",
+   "A2"
+  ],
+  [
+   "script",
+   "n.",
+   "腳本",
+   "Run the script to collect all logs from the stations.",
+   "A2"
+  ],
+  [
+   "execute",
+   "v.",
+   "執行",
+   "The station executes the test plan step by step.",
+   "B1"
+  ],
+  [
+   "source code",
+   "n.",
+   "原始碼",
+   "The source code is stored on our internal Git server.",
+   "A2"
+  ],
+  [
+   "open source",
+   "adj.",
+   "開源的",
+   "We prefer open source tools for internal projects.",
+   "B1"
+  ],
+  [
+   "null",
+   "n.",
+   "空值",
+   "The field is null when the test step is skipped.",
+   "B2"
+  ],
+  [
+   "callback",
+   "n.",
+   "回呼函式",
+   "The callback runs when the download finishes.",
+   "C1"
+  ],
+  [
+   "asynchronous",
+   "adj.",
+   "非同步的",
+   "Use asynchronous calls so the user interface does not freeze.",
+   "C1"
+  ],
+  [
+   "thread",
+   "n.",
+   "執行緒；討論串",
+   "Each test station runs in its own thread.",
+   "B2"
+  ],
+  [
+   "memory leak",
+   "n.",
+   "記憶體洩漏",
+   "A memory leak caused the service to crash every night.",
+   "B1"
+  ],
+  [
+   "constant",
+   "n.",
+   "常數",
+   "Define the timeout as a constant at the top of the file.",
+   "B1"
+  ],
+  [
+   "legacy code",
+   "n.",
+   "舊有程式碼",
+   "Nobody wants to touch the legacy code without tests.",
+   "B2"
+  ],
+  [
+   "readable",
+   "adj.",
+   "易讀的",
+   "Short functions make the code more readable.",
+   "B1"
+  ],
+  [
+   "naming convention",
+   "n.",
+   "命名慣例",
+   "Follow the team's naming convention for all test cases.",
+   "B2"
+  ],
+  [
+   "boilerplate",
+   "n.",
+   "樣板程式碼",
+   "The project template removes most of the boilerplate.",
+   "C1"
+  ],
+  [
+   "technical debt",
+   "n.",
+   "技術債",
+   "Rushed releases keep adding to our technical debt.",
+   "B2"
+  ],
+  [
+   "integrated development environment",
+   "n.",
+   "整合開發環境",
+   "Install the Python plugin in your IDE before you start.",
+   "B1",
+   "IDE"
+  ],
+  [
+   "command line",
+   "n.",
+   "命令列",
+   "You can run the tool from the command line.",
+   "A2"
+  ],
+  [
+   "environment variable",
+   "n.",
+   "環境變數",
+   "Keep the database password in an environment variable.",
+   "B2"
+  ],
+  [
+   "deprecated",
+   "adj.",
+   "已棄用的",
+   "This function is deprecated and will be removed next year.",
+   "B2"
+  ],
+  [
+   "backward compatible",
+   "adj.",
+   "向下相容的",
+   "The new API is backward compatible with old clients.",
+   "B2"
+  ],
+  [
+   "developer",
+   "n.",
+   "開發人員",
+   "Ask a developer to check the error in the upload page.",
+   "A2"
+  ],
+  [
+   "software engineer",
+   "n.",
+   "軟體工程師",
+   "She works as a software engineer in Hsinchu.",
+   "A2"
+  ],
+  [
+   "frontend",
+   "n.",
+   "前端",
+   "The frontend is written in React and TypeScript.",
+   "B1"
+  ],
+  [
+   "backend",
+   "n.",
+   "後端",
+   "The backend stores all results in a database.",
+   "B1"
+  ],
+  [
+   "full-stack",
+   "adj.",
+   "全端的",
+   "We need a full-stack engineer for the new dashboard.",
+   "B2"
+  ],
+  [
+   "documentation",
+   "n.",
+   "文件；說明文件",
+   "Update the documentation when you change the API.",
+   "B1"
+  ],
+  [
+   "requirement",
+   "n.",
+   "需求",
+   "The customer added two new requirements this week.",
+   "B1"
+  ],
+  [
+   "feature request",
+   "n.",
+   "功能需求",
+   "Please log the feature request in our issue tracker.",
+   "B1"
+  ],
+  [
+   "upgrade",
+   "v.",
+   "升級",
+   "Upgrade the tool to the latest version before testing.",
+   "A2"
+  ],
+  [
+   "download",
+   "v.",
+   "下載",
+   "Download the installer from the shared folder.",
+   "A2"
+  ],
+  [
+   "upload",
+   "v.",
+   "上傳",
+   "Upload the test logs to the server every hour.",
+   "A2"
+  ],
+  [
+   "folder",
+   "n.",
+   "資料夾",
+   "Save the report in the shared folder.",
+   "A2"
+  ],
+  [
+   "screenshot",
+   "n.",
+   "螢幕截圖",
+   "Take a screenshot when the error appears again.",
+   "A2"
+  ],
+  [
+   "keyboard shortcut",
+   "n.",
+   "鍵盤快捷鍵",
+   "Use the keyboard shortcut Ctrl+S to save the file.",
+   "A2"
+  ],
+  [
+   "browser",
+   "n.",
+   "瀏覽器",
+   "The dashboard works best in the Chrome browser.",
+   "A2"
+  ],
+  [
+   "username",
+   "n.",
+   "使用者名稱",
+   "Enter your username and click Next.",
+   "A2"
+  ],
+  [
+   "password",
+   "n.",
+   "密碼",
+   "Change your password every ninety days.",
+   "A2"
+  ],
+  [
+   "settings",
+   "n.",
+   "設定（選單）",
+   "Open the settings and change the language to English.",
+   "A2"
+  ],
+  [
+   "offline",
+   "adj.",
+   "離線的",
+   "The test server is offline for maintenance tonight.",
+   "A2"
+  ],
+  [
+   "server",
+   "n.",
+   "伺服器",
+   "The server restarts automatically every Sunday night.",
+   "A2"
+  ],
+  [
+   "tutorial",
+   "n.",
+   "教學；入門指南",
+   "Watch the tutorial before you use the new tool.",
+   "A2"
+  ],
+  [
+   "data structure",
+   "n.",
+   "資料結構",
+   "Choosing the right data structure makes the code faster.",
+   "B1"
+  ],
+  [
+   "linked list",
+   "n.",
+   "鏈結串列",
+   "A linked list makes inserts cheap but lookups slow.",
+   "B2"
+  ],
+  [
+   "stack",
+   "n.",
+   "堆疊",
+   "The parser uses a stack to track open brackets.",
+   "B2"
+  ],
+  [
+   "queue",
+   "n.",
+   "佇列",
+   "Jobs wait in a queue until a test slot is free.",
+   "B1"
+  ],
+  [
+   "hash table",
+   "n.",
+   "雜湊表",
+   "A hash table finds a serial number in constant time.",
+   "B2"
+  ],
+  [
+   "tree",
+   "n.",
+   "樹狀結構",
+   "The folder structure is stored as a tree.",
+   "B1"
+  ],
+  [
+   "binary search",
+   "n.",
+   "二元搜尋",
+   "Binary search finds a value in a sorted list quickly.",
+   "B2"
+  ],
+  [
+   "graph",
+   "n.",
+   "圖（資料結構）；圖表",
+   "We model the network as a graph of switches and links.",
+   "B2"
+  ],
+  [
+   "recursion",
+   "n.",
+   "遞迴",
+   "Recursion is elegant, but deep recursion can overflow the stack.",
+   "C1"
+  ],
+  [
+   "iterate",
+   "v.",
+   "迭代；逐一處理",
+   "Iterate over the list and print each port status.",
+   "B2"
+  ],
+  [
+   "sort",
+   "v.",
+   "排序",
+   "Sort the results by test time, newest first.",
+   "A2"
+  ],
+  [
+   "time complexity",
+   "n.",
+   "時間複雜度",
+   "The time complexity of this nested loop is O(n squared).",
+   "C1"
+  ],
+  [
+   "big O notation",
+   "n.",
+   "大 O 表示法",
+   "Use big O notation to compare the two solutions.",
+   "C1"
+  ],
+  [
+   "index",
+   "n.",
+   "索引",
+   "Python lists start at index zero.",
+   "B1"
+  ],
+  [
+   "key-value pair",
+   "n.",
+   "鍵值對",
+   "The config file stores settings as key-value pairs.",
+   "B2"
+  ],
+  [
+   "brute force",
+   "n.",
+   "暴力法",
+   "A brute force search works, but it is too slow for large logs.",
+   "B2"
+  ],
+  [
+   "optimize",
+   "v.",
+   "最佳化",
+   "We optimized the query, and now it runs in two seconds.",
+   "B2"
+  ],
+  [
+   "cache",
+   "n.",
+   "快取",
+   "The result is saved in a cache to avoid repeat queries.",
+   "B1"
+  ],
+  [
+   "heap",
+   "n.",
+   "堆積",
+   "The scheduler uses a heap to pick the most urgent job.",
+   "C1"
+  ],
+  [
+   "dynamic programming",
+   "n.",
+   "動態規劃",
+   "Dynamic programming avoids solving the same subproblem twice.",
+   "C2"
+  ],
+  [
+   "traverse",
+   "v.",
+   "走訪；遍歷",
+   "The script traverses every folder to find log files.",
+   "C1"
+  ],
+  [
+   "pointer",
+   "n.",
+   "指標",
+   "A null pointer caused the driver to crash.",
+   "B2"
+  ],
+  [
+   "matrix",
+   "n.",
+   "矩陣",
+   "The model multiplies a large matrix at every step.",
+   "B2"
+  ],
+  [
+   "trade-off",
+   "n.",
+   "取捨；權衡",
+   "There is a trade-off between speed and memory usage.",
+   "B2"
+  ],
+  [
+   "version control",
+   "n.",
+   "版本控制",
+   "All test scripts must be under version control.",
+   "B1"
+  ],
+  [
+   "commit",
+   "v.",
+   "提交",
+   "Commit your changes with a clear message.",
+   "B1"
+  ],
+  [
+   "commit message",
+   "n.",
+   "提交訊息",
+   "Write a commit message that explains why, not only what.",
+   "B1"
+  ],
+  [
+   "branch",
+   "n.",
+   "分支",
+   "Create a new branch for each feature.",
+   "A2"
+  ],
+  [
+   "merge",
+   "v.",
+   "合併",
+   "Merge the fix into the main branch after review.",
+   "B1"
+  ],
+  [
+   "merge conflict",
+   "n.",
+   "合併衝突",
+   "I fixed the merge conflict in the config file.",
+   "B1"
+  ],
+  [
+   "clone",
+   "v.",
+   "複製（程式庫）",
+   "Clone the project and run the setup script.",
+   "A2"
+  ],
+  [
+   "push",
+   "v.",
+   "推送",
+   "Don't push directly to the main branch.",
+   "A2"
+  ],
+  [
+   "pull",
+   "v.",
+   "拉取",
+   "Pull the latest changes before you start coding.",
+   "A2"
+  ],
+  [
+   "fork",
+   "n.",
+   "分叉（複製出的專案）",
+   "She made a fork of the open source project.",
+   "B2"
+  ],
+  [
+   "rebase",
+   "v.",
+   "重定基底",
+   "Rebase your branch on main before opening the pull request.",
+   "B2"
+  ],
+  [
+   "cherry-pick",
+   "v.",
+   "挑選特定提交",
+   "We cherry-picked the hotfix into the release branch.",
+   "B2"
+  ],
+  [
+   "tag",
+   "n.",
+   "標籤",
+   "Add a tag for every release version.",
+   "B1"
+  ],
+  [
+   "code review",
+   "n.",
+   "程式碼審查",
+   "Every change needs a code review from a teammate.",
+   "B1"
+  ],
+  [
+   "reviewer",
+   "n.",
+   "審查者",
+   "Add Kevin as a reviewer on the pull request.",
+   "B1"
+  ],
+  [
+   "diff",
+   "n.",
+   "差異比對",
+   "Check the diff carefully before you approve the change.",
+   "B2"
+  ],
+  [
+   "revert",
+   "v.",
+   "還原（撤銷提交）",
+   "We reverted the commit that broke the build.",
+   "B2"
+  ],
+  [
+   "stash",
+   "v.",
+   "暫時擱置（未提交的變更）",
+   "Stash your changes, switch branches, and fix the bug.",
+   "C1"
+  ],
+  [
+   "main branch",
+   "n.",
+   "主分支",
+   "The main branch must always pass all tests.",
+   "A2"
+  ],
+  [
+   "feature branch",
+   "n.",
+   "功能分支",
+   "Delete the feature branch after it is merged.",
+   "B1"
+  ],
+  [
+   "commit history",
+   "n.",
+   "提交歷史",
+   "The commit history shows who changed the timeout.",
+   "B1"
+  ],
+  [
+   "approve",
+   "v.",
+   "核准",
+   "Two reviewers must approve the change before merging.",
+   "A2"
+  ],
+  [
+   "issue tracker",
+   "n.",
+   "問題追蹤系統",
+   "Log the bug in the issue tracker with steps to reproduce.",
+   "B1"
+  ],
+  [
+   "ticket",
+   "n.",
+   "工單",
+   "Please open a ticket for the login problem.",
+   "A2"
+  ],
+  [
+   "changelog",
+   "n.",
+   "變更紀錄",
+   "Update the changelog before each release.",
+   "B2"
+  ],
+  [
+   "semantic versioning",
+   "n.",
+   "語意化版本",
+   "We follow semantic versioning, so 2.0 means breaking changes.",
+   "C1"
+  ],
+  [
+   "breaking change",
+   "n.",
+   "破壞性變更",
+   "The new API has a breaking change in the login call.",
+   "B2"
+  ],
+  [
+   "monorepo",
+   "n.",
+   "單一程式庫",
+   "All our services live in one monorepo.",
+   "C1"
+  ],
+  [
+   "pair programming",
+   "n.",
+   "結對程式設計",
+   "We use pair programming for complex features.",
+   "B2"
+  ],
+  [
+   "collaborate",
+   "v.",
+   "協作",
+   "The two teams collaborate on one shared repository.",
+   "B1"
+  ],
+  [
+   "unit test",
+   "n.",
+   "單元測試",
+   "Write a unit test for every new function.",
+   "B1"
+  ],
+  [
+   "integration test",
+   "n.",
+   "整合測試",
+   "The integration test checks the API and the database together.",
+   "B2"
+  ],
+  [
+   "regression test",
+   "n.",
+   "回歸測試",
+   "Run the regression test before every release.",
+   "B2"
+  ],
+  [
+   "test case",
+   "n.",
+   "測試案例",
+   "Add a test case for an empty input file.",
+   "A2"
+  ],
+  [
+   "test coverage",
+   "n.",
+   "測試覆蓋率",
+   "Our test coverage dropped to 65 percent last month.",
+   "B2"
+  ],
+  [
+   "debug",
+   "v.",
+   "除錯",
+   "I debugged the upload script for two hours.",
+   "B1"
+  ],
+  [
+   "debugger",
+   "n.",
+   "除錯器",
+   "Step through the loop in the debugger.",
+   "B2"
+  ],
+  [
+   "breakpoint",
+   "n.",
+   "中斷點",
+   "Set a breakpoint on line 42 and run it again.",
+   "B2"
+  ],
+  [
+   "stack trace",
+   "n.",
+   "堆疊追蹤",
+   "Send me the full stack trace, not just the last line.",
+   "B1"
+  ],
+  [
+   "log",
+   "n.",
+   "日誌；記錄檔",
+   "Check the log for timeout errors.",
+   "A2"
+  ],
+  [
+   "log level",
+   "n.",
+   "日誌等級",
+   "Set the log level to debug while you test.",
+   "B2"
+  ],
+  [
+   "reproduce",
+   "v.",
+   "重現",
+   "Can you reproduce the bug on another station?",
+   "B1"
+  ],
+  [
+   "root cause",
+   "n.",
+   "根本原因",
+   "We found the root cause: a wrong timeout value.",
+   "B1"
+  ],
+  [
+   "workaround",
+   "n.",
+   "暫時解法",
+   "Use this workaround until the fix is released.",
+   "B1"
+  ],
+  [
+   "crash",
+   "v.",
+   "當機；崩潰",
+   "The app crashes when the input file is empty.",
+   "A2"
+  ],
+  [
+   "edge case",
+   "n.",
+   "邊界情況",
+   "Test the edge case where the list is empty.",
+   "B1"
+  ],
+  [
+   "mock",
+   "n.",
+   "模擬物件",
+   "Use a mock instead of the real database in unit tests.",
+   "B2"
+  ],
+  [
+   "assertion",
+   "n.",
+   "斷言",
+   "The assertion failed because the value was zero.",
+   "B2"
+  ],
+  [
+   "test-driven development",
+   "n.",
+   "測試驅動開發",
+   "Our team uses TDD for all new modules.",
+   "C1",
+   "TDD"
+  ],
+  [
+   "flaky test",
+   "n.",
+   "不穩定的測試",
+   "Fix the flaky test before it blocks more builds.",
+   "B2"
+  ],
+  [
+   "false positive",
+   "n.",
+   "誤報",
+   "The scanner reported a false positive on this file.",
+   "B2"
+  ],
+  [
+   "smoke test",
+   "n.",
+   "冒煙測試",
+   "Run a quick smoke test after each deployment.",
+   "B2"
+  ],
+  [
+   "end-to-end test",
+   "n.",
+   "端到端測試",
+   "The end-to-end test covers login, upload and report.",
+   "B2"
+  ],
+  [
+   "quality assurance",
+   "n.",
+   "品質保證",
+   "QA found three new issues in the beta version.",
+   "B1",
+   "QA"
+  ],
+  [
+   "user acceptance testing",
+   "n.",
+   "使用者驗收測試",
+   "The customer will start UAT next Monday.",
+   "B2",
+   "UAT"
+  ],
+  [
+   "severity",
+   "n.",
+   "嚴重程度",
+   "Set the bug severity to high and assign it to Tom.",
+   "B2"
+  ],
+  [
+   "intermittent",
+   "adj.",
+   "間歇性的",
+   "The failure is intermittent, so it is hard to reproduce.",
+   "C1"
+  ],
+  [
+   "troubleshoot",
+   "v.",
+   "疑難排解",
+   "I spent the morning troubleshooting the network issue.",
+   "B2"
+  ],
+  [
+   "continuous integration",
+   "n.",
+   "持續整合",
+   "CI runs all tests on every pull request.",
+   "B2",
+   "CI"
+  ],
+  [
+   "continuous delivery",
+   "n.",
+   "持續交付",
+   "With CD, every passing build is ready to release.",
+   "C1",
+   "CD"
+  ],
+  [
+   "pipeline",
+   "n.",
+   "管線；流程",
+   "The pipeline failed at the test stage.",
+   "B1"
+  ],
+  [
+   "build",
+   "n.",
+   "建置",
+   "The nightly build broke after your commit.",
+   "A2"
+  ],
+  [
+   "release",
+   "n.",
+   "發行版本；發布",
+   "The next release is planned for Friday.",
+   "A2"
+  ],
+  [
+   "rollback",
+   "n.",
+   "回復舊版；還原至前一版",
+   "We did a rollback after the error rate jumped.",
+   "B2"
+  ],
+  [
+   "staging environment",
+   "n.",
+   "預備環境",
+   "Test the change in the staging environment first.",
+   "B2"
+  ],
+  [
+   "production",
+   "n.",
+   "正式環境",
+   "Never test new code directly in production.",
+   "B1"
+  ],
+  [
+   "build artifact",
+   "n.",
+   "建置產物",
+   "The pipeline uploads the build artifact to the file server.",
+   "C1"
+  ],
+  [
+   "infrastructure as code",
+   "n.",
+   "基礎設施即程式碼",
+   "We manage all lab servers with IaC.",
+   "C1",
+   "IaC"
+  ],
+  [
+   "automate",
+   "v.",
+   "自動化",
+   "We automated the release process last quarter.",
+   "B1"
+  ],
+  [
+   "deployment",
+   "n.",
+   "部署",
+   "The deployment took only five minutes.",
+   "B1"
+  ],
+  [
+   "downtime",
+   "n.",
+   "停機時間",
+   "The upgrade needs thirty minutes of downtime.",
+   "B1"
+  ],
+  [
+   "uptime",
+   "n.",
+   "正常運作時間",
+   "Our service had 99.9 percent uptime last month.",
+   "B2"
+  ],
+  [
+   "monitoring",
+   "n.",
+   "監控",
+   "Set up monitoring for disk usage and CPU load.",
+   "B1"
+  ],
+  [
+   "alert",
+   "n.",
+   "警示",
+   "I got an alert at 3 a.m. about a full disk.",
+   "A2"
+  ],
+  [
+   "on-call",
+   "adj.",
+   "待命的；值班的",
+   "Who is on-call this weekend?",
+   "B2"
+  ],
+  [
+   "incident",
+   "n.",
+   "事件；事故",
+   "We wrote a report for last night's incident.",
+   "B1"
+  ],
+  [
+   "postmortem",
+   "n.",
+   "事後檢討",
+   "The postmortem showed that a bad config caused the outage.",
+   "B2"
+  ],
+  [
+   "outage",
+   "n.",
+   "服務中斷",
+   "The outage lasted two hours and affected three factories.",
+   "B1"
+  ],
+  [
+   "blue-green deployment",
+   "n.",
+   "藍綠部署",
+   "Blue-green deployment lets us switch back in seconds.",
+   "C1"
+  ],
+  [
+   "canary release",
+   "n.",
+   "金絲雀發布",
+   "We sent the canary release to five percent of users.",
+   "C1"
+  ],
+  [
+   "feature flag",
+   "n.",
+   "功能開關",
+   "Turn off the feature flag if the new page has errors.",
+   "B2"
+  ],
+  [
+   "service level agreement",
+   "n.",
+   "服務水準協議",
+   "The SLA promises a response within four hours.",
+   "B2",
+   "SLA"
+  ],
+  [
+   "metrics",
+   "n.",
+   "指標",
+   "Check the metrics before and after the release.",
+   "B1"
+  ],
+  [
+   "dashboard",
+   "n.",
+   "儀表板",
+   "The dashboard shows yield and test time for each line.",
+   "A2"
+  ],
+  [
+   "hotfix",
+   "n.",
+   "緊急更新",
+   "We shipped a hotfix for the login bug.",
+   "B1"
+  ],
+  [
+   "scalable",
+   "adj.",
+   "可擴展的",
+   "The new design is more scalable than the old one.",
+   "B2"
+  ],
+  [
+   "runbook",
+   "n.",
+   "操作手冊",
+   "Follow the runbook when the database goes down.",
+   "B2"
+  ],
+  [
+   "DevOps",
+   "n.",
+   "開發維運",
+   "Our DevOps team owns the build pipeline.",
+   "B1"
+  ],
+  [
+   "terminal",
+   "n.",
+   "終端機",
+   "Open a terminal and type the command.",
+   "A2"
+  ],
+  [
+   "shell",
+   "n.",
+   "殼層；命令列環境",
+   "Write a shell script to clean old logs.",
+   "B1"
+  ],
+  [
+   "directory",
+   "n.",
+   "目錄",
+   "Move the logs to the backup directory.",
+   "A2"
+  ],
+  [
+   "file path",
+   "n.",
+   "檔案路徑",
+   "The file path must not contain spaces.",
+   "A2"
+  ],
+  [
+   "permission",
+   "n.",
+   "權限",
+   "You don't have permission to edit this file.",
+   "A2"
+  ],
+  [
+   "root",
+   "n.",
+   "最高權限使用者",
+   "Don't log in as root for daily work.",
+   "B1"
+  ],
+  [
+   "process",
+   "n.",
+   "行程；處理程序",
+   "Find the process that uses the most memory.",
+   "B1"
+  ],
+  [
+   "daemon",
+   "n.",
+   "背景服務程式",
+   "The logging daemon starts when the system boots.",
+   "C1"
+  ],
+  [
+   "kernel",
+   "n.",
+   "核心",
+   "Update the kernel to fix the driver issue.",
+   "B2"
+  ],
+  [
+   "distribution",
+   "n.",
+   "發行版",
+   "Which Linux distribution do you use on the server?",
+   "B2"
+  ],
+  [
+   "package manager",
+   "n.",
+   "套件管理工具",
+   "Use the package manager to install Python.",
+   "B1"
+  ],
+  [
+   "cron job",
+   "n.",
+   "排程工作",
+   "A cron job deletes old logs every night.",
+   "B2"
+  ],
+  [
+   "boot",
+   "v.",
+   "開機",
+   "The server boots in about two minutes.",
+   "A2"
+  ],
+  [
+   "reboot",
+   "v.",
+   "重新開機",
+   "Reboot the server after the kernel update.",
+   "A2"
+  ],
+  [
+   "mount",
+   "v.",
+   "掛載",
+   "Mount the USB drive before copying the files.",
+   "B2"
+  ],
+  [
+   "disk space",
+   "n.",
+   "磁碟空間",
+   "The build failed because we ran out of disk space.",
+   "A2"
+  ],
+  [
+   "backup",
+   "n.",
+   "備份",
+   "We keep daily backups for thirty days.",
+   "A2"
+  ],
+  [
+   "restore",
+   "v.",
+   "還原",
+   "We restored the database from last night's backup.",
+   "B1"
+  ],
+  [
+   "secure shell",
+   "n.",
+   "安全殼層（遠端登入協定）",
+   "Connect to the test server with SSH.",
+   "B1",
+   "SSH"
+  ],
+  [
+   "IP address",
+   "n.",
+   "IP 位址",
+   "What is the IP address of the test server?",
+   "A2"
+  ],
+  [
+   "port",
+   "n.",
+   "連接埠",
+   "The web service listens on port 8080.",
+   "B1"
+  ],
+  [
+   "firewall",
+   "n.",
+   "防火牆",
+   "Open port 443 on the firewall for the dashboard.",
+   "B1"
+  ],
+  [
+   "system administrator",
+   "n.",
+   "系統管理員",
+   "Ask the system administrator to add your account.",
+   "B1"
+  ],
+  [
+   "log rotation",
+   "n.",
+   "日誌輪替",
+   "Enable log rotation so the disk doesn't fill up.",
+   "B2"
+  ],
+  [
+   "symbolic link",
+   "n.",
+   "符號連結",
+   "Create a symbolic link to the latest build folder.",
+   "B2",
+   "symlink"
+  ],
+  [
+   "patch",
+   "n.",
+   "更新程式；補強程式",
+   "Apply the security patch to all servers this week.",
+   "B1"
+  ],
+  [
+   "load average",
+   "n.",
+   "平均負載",
+   "The load average is over 20, so check which process is busy.",
+   "C1"
+  ],
+  [
+   "standard output",
+   "n.",
+   "標準輸出",
+   "Redirect stdout to a log file for later review.",
+   "B2",
+   "stdout"
+  ],
+  [
+   "virtual machine",
+   "n.",
+   "虛擬機器",
+   "We run each test tool in its own VM.",
+   "B1",
+   "VM"
+  ],
+  [
+   "cloud computing",
+   "n.",
+   "雲端運算",
+   "Cloud computing lets us add servers in minutes.",
+   "B1"
+  ],
+  [
+   "image",
+   "n.",
+   "映像檔",
+   "Build a new image after you update the driver.",
+   "B1"
+  ],
+  [
+   "orchestration",
+   "n.",
+   "編排；協調管理",
+   "Kubernetes handles container orchestration for us.",
+   "C1"
+  ],
+  [
+   "cluster",
+   "n.",
+   "叢集",
+   "The cluster has twelve worker nodes.",
+   "B1"
+  ],
+  [
+   "node",
+   "n.",
+   "節點",
+   "One node in the cluster is not responding.",
+   "B1"
+  ],
+  [
+   "load balancer",
+   "n.",
+   "負載平衡器",
+   "The load balancer spreads traffic across three servers.",
+   "B2"
+  ],
+  [
+   "scale out",
+   "phr. v.",
+   "橫向擴展",
+   "We can scale out by adding more nodes.",
+   "B2"
+  ],
+  [
+   "auto-scaling",
+   "n.",
+   "自動擴展",
+   "Auto-scaling adds servers when traffic is high.",
+   "B2"
+  ],
+  [
+   "region",
+   "n.",
+   "區域（雲端資料中心）",
+   "Deploy the service in two regions for safety.",
+   "B1"
+  ],
+  [
+   "availability zone",
+   "n.",
+   "可用區域",
+   "Spread the servers across three availability zones.",
+   "B2"
+  ],
+  [
+   "serverless",
+   "adj.",
+   "無伺服器的",
+   "The report job runs as a serverless function.",
+   "B2"
+  ],
+  [
+   "microservice",
+   "n.",
+   "微服務",
+   "Each microservice has its own database.",
+   "B2"
+  ],
+  [
+   "object storage",
+   "n.",
+   "物件式儲放空間",
+   "We keep old logs in cheap object storage.",
+   "B2"
+  ],
+  [
+   "latency",
+   "n.",
+   "延遲",
+   "Moving the server closer to users cut latency by half.",
+   "B1"
+  ],
+  [
+   "bandwidth",
+   "n.",
+   "頻寬",
+   "Video uploads use most of the office bandwidth.",
+   "B1"
+  ],
+  [
+   "provision",
+   "v.",
+   "佈建；配置",
+   "The script provisions ten new servers in five minutes.",
+   "C1"
+  ],
+  [
+   "vendor lock-in",
+   "n.",
+   "廠商綁定",
+   "Open standards help us avoid vendor lock-in.",
+   "C1"
+  ],
+  [
+   "multi-cloud",
+   "adj.",
+   "多雲的",
+   "We use a multi-cloud setup with two providers.",
+   "C1"
+  ],
+  [
+   "pod",
+   "n.",
+   "Pod（Kubernetes 最小部署單位）",
+   "The pod keeps restarting because of a bad config.",
+   "C1"
+  ],
+  [
+   "volume",
+   "n.",
+   "磁碟區；資料卷",
+   "Mount a volume so the container keeps its data.",
+   "B2"
+  ],
+  [
+   "container registry",
+   "n.",
+   "容器映像檔倉庫",
+   "Push the image to the company container registry.",
+   "B2"
+  ],
+  [
+   "pay-as-you-go",
+   "adj.",
+   "用多少付多少的",
+   "The pay-as-you-go plan is cheaper for small tests.",
+   "B2"
+  ],
+  [
+   "on-premises",
+   "adj.",
+   "地端的；自建機房的",
+   "Some customers still require an on-premises solution.",
+   "B2",
+   "on-prem"
+  ],
+  [
+   "software as a service",
+   "n.",
+   "軟體即服務",
+   "We pay a monthly fee for the SaaS tool.",
+   "B1",
+   "SaaS"
+  ],
+  [
+   "hybrid cloud",
+   "n.",
+   "混合雲",
+   "A hybrid cloud keeps sensitive data on our own servers.",
+   "B2"
+  ],
+  [
+   "spin up",
+   "phr. v.",
+   "快速啟動（伺服器）",
+   "We can spin up a test server in two minutes.",
+   "B2"
+  ],
+  [
+   "cloud provider",
+   "n.",
+   "雲端服務供應商",
+   "Our cloud provider bills us by the hour.",
+   "B1"
+  ],
+  [
+   "query",
+   "n.",
+   "查詢",
+   "This query takes too long to run.",
+   "B1"
+  ],
+  [
+   "table",
+   "n.",
+   "資料表",
+   "Add the new results to the test table.",
+   "A2"
+  ],
+  [
+   "column",
+   "n.",
+   "欄位",
+   "Add a column for the firmware version.",
+   "A2"
+  ],
+  [
+   "row",
+   "n.",
+   "列；資料列",
+   "The table has over a million rows.",
+   "A2"
+  ],
+  [
+   "primary key",
+   "n.",
+   "主鍵",
+   "The serial number is the primary key of this table.",
+   "B1"
+  ],
+  [
+   "foreign key",
+   "n.",
+   "外鍵",
+   "The foreign key links each result to a product.",
+   "B2"
+  ],
+  [
+   "schema",
+   "n.",
+   "結構描述；綱要",
+   "We changed the schema to add a new field.",
+   "C1"
+  ],
+  [
+   "structured query language",
+   "n.",
+   "結構化查詢語言",
+   "Can you write SQL to count yesterday's failures?",
+   "B1",
+   "SQL"
+  ],
+  [
+   "transaction",
+   "n.",
+   "交易（資料庫）",
+   "Wrap both updates in one transaction.",
+   "B2"
+  ],
+  [
+   "data pipeline",
+   "n.",
+   "資料管線",
+   "The data pipeline loads test logs into the warehouse every hour.",
+   "B2"
+  ],
+  [
+   "extract transform load",
+   "n.",
+   "擷取、轉換、載入",
+   "The ETL job runs every night at midnight.",
+   "B2",
+   "ETL"
+  ],
+  [
+   "data warehouse",
+   "n.",
+   "資料倉儲",
+   "All test results go into the data warehouse.",
+   "B2"
+  ],
+  [
+   "data lake",
+   "n.",
+   "資料湖",
+   "Raw logs are stored in the data lake.",
+   "B2"
+  ],
+  [
+   "NoSQL",
+   "adj.",
+   "非關聯式的",
+   "We use a NoSQL database for the log documents.",
+   "C1"
+  ],
+  [
+   "relational database",
+   "n.",
+   "關聯式資料庫",
+   "A relational database fits our product data well.",
+   "B2"
+  ],
+  [
+   "migration",
+   "n.",
+   "遷移",
+   "The database migration will run this weekend.",
+   "B2"
+  ],
+  [
+   "replication",
+   "n.",
+   "複寫",
+   "Replication keeps a copy of the data on a second server.",
+   "C1"
+  ],
+  [
+   "data cleaning",
+   "n.",
+   "資料清理",
+   "Data cleaning took longer than the analysis itself.",
+   "B2"
+  ],
+  [
+   "duplicate",
+   "n.",
+   "重複項",
+   "Remove the duplicates before you count the units.",
+   "B1"
+  ],
+  [
+   "missing value",
+   "n.",
+   "缺失值",
+   "Replace each missing value with the average.",
+   "B2"
+  ],
+  [
+   "comma-separated values",
+   "n.",
+   "逗號分隔值（檔案格式）",
+   "Export the test results as a CSV file.",
+   "B1",
+   "CSV"
+  ],
+  [
+   "JavaScript Object Notation",
+   "n.",
+   "JSON 資料格式",
+   "The API returns all results in JSON.",
+   "B1",
+   "JSON"
+  ],
+  [
+   "batch processing",
+   "n.",
+   "批次處理",
+   "We use batch processing for the nightly reports.",
+   "B2"
+  ],
+  [
+   "real-time",
+   "adj.",
+   "即時的",
+   "The dashboard shows real-time yield for each line.",
+   "B1"
+  ],
+  [
+   "aggregate",
+   "v.",
+   "彙總",
+   "Aggregate the results by station and shift.",
+   "C1"
+  ],
+  [
+   "normalize",
+   "v.",
+   "正規化",
+   "Normalize the table to avoid duplicate data.",
+   "C1"
+  ],
+  [
+   "data integrity",
+   "n.",
+   "資料完整性",
+   "Foreign keys help protect data integrity.",
+   "C1"
+  ],
+  [
+   "record",
+   "n.",
+   "紀錄；資料筆",
+   "Each record holds one test result.",
+   "A2"
+  ],
+  [
+   "cybersecurity",
+   "n.",
+   "資訊安全",
+   "Cybersecurity training is required for all engineers.",
+   "B1"
+  ],
+  [
+   "authentication",
+   "n.",
+   "身分驗證",
+   "The API uses token authentication.",
+   "B2"
+  ],
+  [
+   "authorization",
+   "n.",
+   "授權",
+   "Authorization decides what each user can access.",
+   "B2"
+  ],
+  [
+   "two-factor authentication",
+   "n.",
+   "雙因素驗證",
+   "Turn on 2FA for your GitHub account today.",
+   "B1",
+   "2FA"
+  ],
+  [
+   "encryption",
+   "n.",
+   "加密",
+   "All customer data must use encryption at rest.",
+   "B1"
+  ],
+  [
+   "decrypt",
+   "v.",
+   "解密",
+   "Only the server can decrypt the file.",
+   "B2"
+  ],
+  [
+   "vulnerability",
+   "n.",
+   "漏洞",
+   "The scanner found a critical vulnerability in an old library.",
+   "B1"
+  ],
+  [
+   "malware",
+   "n.",
+   "惡意軟體",
+   "The email attachment contained malware.",
+   "B1"
+  ],
+  [
+   "phishing",
+   "n.",
+   "網路釣魚",
+   "Report any phishing email to the IT team.",
+   "B1"
+  ],
+  [
+   "access control",
+   "n.",
+   "權限控管",
+   "Strict access control protects the production servers.",
+   "B2"
+  ],
+  [
+   "least privilege",
+   "n.",
+   "最小權限原則",
+   "Follow least privilege when you create service accounts.",
+   "C1"
+  ],
+  [
+   "secret",
+   "n.",
+   "機密資訊（金鑰、密碼等）",
+   "Never commit secrets to the repository.",
+   "B2"
+  ],
+  [
+   "API key",
+   "n.",
+   "API 金鑰",
+   "Store the API key in a vault, not in the code.",
+   "B1"
+  ],
+  [
+   "certificate",
+   "n.",
+   "憑證",
+   "The SSL certificate on the dashboard expires next month.",
+   "B2"
+  ],
+  [
+   "Hypertext Transfer Protocol Secure",
+   "n.",
+   "安全超文字傳輸協定",
+   "All internal tools must use HTTPS.",
+   "B1",
+   "HTTPS"
+  ],
+  [
+   "penetration test",
+   "n.",
+   "滲透測試",
+   "An outside firm runs a penetration test every year.",
+   "C1"
+  ],
+  [
+   "zero-day",
+   "adj.",
+   "零時差的",
+   "Attackers used a zero-day flaw in the VPN gateway.",
+   "C1"
+  ],
+  [
+   "SQL injection",
+   "n.",
+   "SQL 注入攻擊",
+   "Use query parameters to prevent SQL injection.",
+   "C1"
+  ],
+  [
+   "cross-site scripting",
+   "n.",
+   "跨站腳本攻擊",
+   "Escape all user input to block XSS.",
+   "C1",
+   "XSS"
+  ],
+  [
+   "distributed denial of service",
+   "n.",
+   "分散式阻斷服務攻擊",
+   "The website went down during a DDoS attack.",
+   "B2",
+   "DDoS"
+  ],
+  [
+   "data breach",
+   "n.",
+   "資料外洩",
+   "The data breach exposed customer emails.",
+   "B1"
+  ],
+  [
+   "audit log",
+   "n.",
+   "稽核日誌",
+   "The audit log records every admin action.",
+   "B2"
+  ],
+  [
+   "compliance",
+   "n.",
+   "法規遵循",
+   "Security compliance is checked every quarter.",
+   "B2"
+  ],
+  [
+   "hash",
+   "v.",
+   "雜湊",
+   "Passwords are hashed before they are stored.",
+   "C1"
+  ],
+  [
+   "threat model",
+   "n.",
+   "威脅模型",
+   "Update the threat model when you add a new service.",
+   "C2"
+  ],
+  [
+   "zero trust",
+   "n.",
+   "零信任",
+   "Our network follows a zero trust approach.",
+   "C1"
+  ],
+  [
+   "virtual private network",
+   "n.",
+   "虛擬私人網路",
+   "Connect to the VPN before you access the lab.",
+   "A2",
+   "VPN"
+  ],
+  [
+   "social engineering",
+   "n.",
+   "社交工程",
+   "Social engineering tricks people into giving away passwords.",
+   "C1"
+  ],
+  [
+   "antivirus",
+   "n.",
+   "防毒軟體",
+   "The antivirus blocked the unknown file.",
+   "A2"
+  ],
+  [
+   "machine learning",
+   "n.",
+   "機器學習",
+   "We use machine learning to predict test failures.",
+   "B1",
+   "ML"
+  ],
+  [
+   "deep learning",
+   "n.",
+   "深度學習",
+   "Deep learning needs a lot of data and GPU time.",
+   "B1"
+  ],
+  [
+   "artificial intelligence",
+   "n.",
+   "人工智慧",
+   "Our team uses AI to review test logs.",
+   "A2",
+   "AI"
+  ],
+  [
+   "neural network",
+   "n.",
+   "神經網路",
+   "The neural network has twelve layers.",
+   "B1"
+  ],
+  [
+   "training data",
+   "n.",
+   "訓練資料",
+   "Bad training data leads to a bad model.",
+   "B1"
+  ],
+  [
+   "train",
+   "v.",
+   "訓練（模型）",
+   "We trained the model on two years of logs.",
+   "B1"
+  ],
+  [
+   "feature",
+   "n.",
+   "特徵；功能",
+   "Test time is a strong feature for predicting failures.",
+   "B2"
+  ],
+  [
+   "label",
+   "n.",
+   "標籤（資料標註）",
+   "Each image needs a correct label.",
+   "B1"
+  ],
+  [
+   "supervised learning",
+   "n.",
+   "監督式學習",
+   "Supervised learning needs labeled examples.",
+   "B2"
+  ],
+  [
+   "unsupervised learning",
+   "n.",
+   "非監督式學習",
+   "We used unsupervised learning to group similar failures.",
+   "C1"
+  ],
+  [
+   "classification",
+   "n.",
+   "分類",
+   "This is a simple classification task: pass or fail.",
+   "B2"
+  ],
+  [
+   "regression",
+   "n.",
+   "迴歸",
+   "We used linear regression to predict test time.",
+   "C1"
+  ],
+  [
+   "overfitting",
+   "n.",
+   "過度擬合",
+   "The model is overfitting; it does well only on training data.",
+   "C1"
+  ],
+  [
+   "accuracy",
+   "n.",
+   "準確率",
+   "The model reached 95 percent accuracy on new data.",
+   "B1"
+  ],
+  [
+   "precision",
+   "n.",
+   "精確率",
+   "High precision means few false alarms.",
+   "B2"
+  ],
+  [
+   "recall",
+   "n.",
+   "召回率",
+   "We need high recall so no defect is missed.",
+   "C1"
+  ],
+  [
+   "validation set",
+   "n.",
+   "驗證集",
+   "Keep a validation set to check the model during training.",
+   "B2"
+  ],
+  [
+   "test set",
+   "n.",
+   "測試集",
+   "Never use the test set to tune the model.",
+   "B2"
+  ],
+  [
+   "epoch",
+   "n.",
+   "訓練週期",
+   "Training stopped after twenty epochs.",
+   "C1"
+  ],
+  [
+   "loss function",
+   "n.",
+   "損失函數",
+   "The loss function measures how wrong the model is.",
+   "C1"
+  ],
+  [
+   "gradient descent",
+   "n.",
+   "梯度下降",
+   "Gradient descent updates the weights step by step.",
+   "C2"
+  ],
+  [
+   "weight",
+   "n.",
+   "權重",
+   "Save the model weights after each epoch.",
+   "B2"
+  ],
+  [
+   "hyperparameter",
+   "n.",
+   "超參數",
+   "Tune each hyperparameter on the validation set.",
+   "C1"
+  ],
+  [
+   "learning rate",
+   "n.",
+   "學習率",
+   "A learning rate that is too high makes training unstable.",
+   "C1"
+  ],
+  [
+   "graphics processing unit",
+   "n.",
+   "圖形處理器",
+   "Training runs on eight GPUs for three days.",
+   "B1",
+   "GPU"
+  ],
+  [
+   "convolutional neural network",
+   "n.",
+   "卷積神經網路",
+   "We use a CNN to inspect solder joints in photos.",
+   "C1",
+   "CNN"
+  ],
+  [
+   "anomaly detection",
+   "n.",
+   "異常偵測",
+   "Anomaly detection flags strange test results early.",
+   "B2"
+  ],
+  [
+   "predict",
+   "v.",
+   "預測",
+   "The model predicts which units will fail.",
+   "B1"
+  ],
+  [
+   "bias",
+   "n.",
+   "偏差",
+   "Check the data for bias before training.",
+   "B2"
+  ],
+  [
+   "data augmentation",
+   "n.",
+   "資料擴增",
+   "Data augmentation gave us more training images.",
+   "C1"
+  ],
+  [
+   "backpropagation",
+   "n.",
+   "反向傳播",
+   "Backpropagation computes the gradient for each weight.",
+   "C2"
+  ],
+  [
+   "transfer learning",
+   "n.",
+   "遷移學習",
+   "Transfer learning lets us start from a pretrained model.",
+   "C1"
+  ],
+  [
+   "large language model",
+   "n.",
+   "大型語言模型",
+   "The LLM summarizes each failure report.",
+   "B1",
+   "LLM"
+  ],
+  [
+   "generative AI",
+   "n.",
+   "生成式 AI",
+   "Generative AI can draft test plans in minutes.",
+   "B1"
+  ],
+  [
+   "context window",
+   "n.",
+   "上下文視窗",
+   "The manual is too long for the context window.",
+   "B2"
+  ],
+  [
+   "system prompt",
+   "n.",
+   "系統提示詞",
+   "The system prompt tells the model to answer in English.",
+   "B2"
+  ],
+  [
+   "prompt engineering",
+   "n.",
+   "提示工程",
+   "Good prompt engineering cut the error rate in half.",
+   "B2"
+  ],
+  [
+   "chatbot",
+   "n.",
+   "聊天機器人",
+   "The chatbot answers common questions about test tools.",
+   "A2"
+  ],
+  [
+   "multimodal",
+   "adj.",
+   "多模態的",
+   "A multimodal model can read both text and images.",
+   "C1"
+  ],
+  [
+   "tool use",
+   "n.",
+   "工具使用",
+   "With tool use, the model can call our test API.",
+   "B2"
+  ],
+  [
+   "function calling",
+   "n.",
+   "函式呼叫",
+   "Function calling lets the model query the database.",
+   "B2"
+  ],
+  [
+   "vector database",
+   "n.",
+   "向量資料庫",
+   "We store document embeddings in a vector database.",
+   "B2"
+  ],
+  [
+   "semantic search",
+   "n.",
+   "語意搜尋",
+   "Semantic search finds answers even without exact keywords.",
+   "B2"
+  ],
+  [
+   "chunk",
+   "n.",
+   "區塊（文件切段）",
+   "Split each manual into chunks of 500 tokens.",
+   "C1"
+  ],
+  [
+   "guardrail",
+   "n.",
+   "防護機制",
+   "Add a guardrail so the agent cannot delete files.",
+   "C1"
+  ],
+  [
+   "jailbreak",
+   "n.",
+   "越獄攻擊",
+   "The red team tried a jailbreak to bypass the rules.",
+   "C1"
+  ],
+  [
+   "prompt injection",
+   "n.",
+   "提示注入攻擊",
+   "Prompt injection can trick an agent into leaking data.",
+   "C1"
+  ],
+  [
+   "agentic",
+   "adj.",
+   "代理式的",
+   "Agentic workflows let AI finish tasks with little help.",
+   "C2"
+  ],
+  [
+   "orchestrator",
+   "n.",
+   "協調者；編排器",
+   "The orchestrator assigns tasks to three sub-agents.",
+   "C1"
+  ],
+  [
+   "workflow",
+   "n.",
+   "工作流程",
+   "We automated the review workflow with an AI agent.",
+   "B1"
+  ],
+  [
+   "autonomous",
+   "adj.",
+   "自主的",
+   "The agent is autonomous but asks before it deletes anything.",
+   "B2"
+  ],
+  [
+   "human-in-the-loop",
+   "adj.",
+   "需人工確認的；人機協作的",
+   "Keep a human-in-the-loop step before any release.",
+   "C1"
+  ],
+  [
+   "evaluation",
+   "n.",
+   "評估",
+   "We run an evaluation on 200 sample questions.",
+   "B2"
+  ],
+  [
+   "benchmark",
+   "n.",
+   "基準測試",
+   "The new model scored higher on the coding benchmark.",
+   "B2"
+  ],
+  [
+   "temperature",
+   "n.",
+   "溫度（控制生成隨機程度的參數）",
+   "Set the temperature to zero for stable answers.",
+   "B2"
+  ],
+  [
+   "few-shot",
+   "adj.",
+   "少樣本的",
+   "A few-shot prompt with three examples works best.",
+   "C1"
+  ],
+  [
+   "chain of thought",
+   "n.",
+   "思維鏈",
+   "Chain of thought helps the model solve math problems.",
+   "C1"
+  ],
+  [
+   "grounding",
+   "n.",
+   "事實依據；接地",
+   "Grounding answers in our documents reduces hallucinations.",
+   "C1"
+  ],
+  [
+   "open-weight",
+   "adj.",
+   "開放權重的",
+   "We run an open-weight model on our own GPUs.",
+   "C1"
+  ],
+  [
+   "Model Context Protocol",
+   "n.",
+   "模型上下文協定",
+   "We connected the agent to Jira through MCP.",
+   "C1",
+   "MCP"
+  ],
+  [
+   "reasoning",
+   "n.",
+   "推理",
+   "The new model shows stronger reasoning on code.",
+   "B2"
+  ],
+  [
+   "alignment",
+   "n.",
+   "對齊（使 AI 符合人類意圖）",
+   "Alignment research tries to keep AI helpful and safe.",
+   "C2"
+  ],
+  [
+   "distillation",
+   "n.",
+   "蒸餾（模型壓縮）",
+   "Distillation turned the large model into a smaller one.",
+   "C2"
+  ],
+  [
+   "knowledge cutoff",
+   "n.",
+   "知識截止日",
+   "The model does not know events after its knowledge cutoff.",
+   "B2"
+  ],
+  [
+   "rate limit",
+   "n.",
+   "速率限制",
+   "We hit the API rate limit during the batch job.",
+   "B2"
+  ],
+  [
+   "copilot",
+   "n.",
+   "AI 輔助工具；副駕駛",
+   "The coding copilot suggests the next line of code.",
+   "B1"
+  ]
+ ],
+ "listening": [
+  {
+   "title": "CI 管線不穩定測試的檢討會議",
+   "type": "meeting",
+   "cefr": "B1",
+   "speakers": {
+    "A": "Kevin, DevOps engineer",
+    "B": "Lisa, QA lead",
+    "C": "Tom, backend developer"
+   },
+   "lines": [
+    [
+     "A",
+     "Let's start. Our CI pipeline failed eleven times this week, and most failures came from the same three tests."
+    ],
+    [
+     "B",
+     "Yes, they are flaky tests. They pass on my laptop but fail randomly on the build server."
+    ],
+    [
+     "C",
+     "I checked one of them. It calls the real database instead of a mock, so it depends on network latency."
+    ],
+    [
+     "A",
+     "That explains why it fails more often during the nightly build. The database is busy with backups then."
+    ],
+    [
+     "B",
+     "Can we just turn those tests off for now? The team is losing time on every pull request."
+    ],
+    [
+     "A",
+     "I'd rather not. If we skip them, we lose test coverage on the login module."
+    ],
+    [
+     "C",
+     "How about this: I replace the database call with a mock today, and we keep the test running."
+    ],
+    [
+     "B",
+     "That works for me. What about the other two tests?"
+    ],
+    [
+     "A",
+     "They have a timeout of only two seconds. I'll raise it to ten and add a retry, but only one retry."
+    ],
+    [
+     "B",
+     "Okay. And let's tag flaky tests in the issue tracker, so we can see the trend every week."
+    ],
+    [
+     "C",
+     "Good idea. I'll open a ticket for each one and link the stack traces."
+    ],
+    [
+     "A",
+     "Great. Tom fixes the mock today, I change the timeouts, and Lisa reviews the results on Friday."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "What is the main problem discussed in the meeting?",
+     "opts": [
+      "The build server ran out of disk space",
+      "Three flaky tests keep failing the CI pipeline",
+      "The login module has a security bug",
+      "The team needs a new database"
+     ],
+     "a": 1,
+     "why": "Kevin 一開始就說 CI 失敗多半來自同樣三個測試，Lisa 也稱它們為 flaky tests（不穩定的測試）。"
+    },
+    {
+     "q": "Why does one test fail more often during the nightly build?",
+     "opts": [
+      "The test server reboots at night",
+      "Nobody watches the pipeline at night",
+      "The database is busy with backups at that time",
+      "The nightly build uses an old version"
+     ],
+     "a": 2,
+     "why": "那個測試直接連真實資料庫，而夜間建置時資料庫正在跑備份，所以更容易受延遲影響而失敗。"
+    },
+    {
+     "q": "Why does Kevin not want to turn the tests off?",
+     "opts": [
+      "They would lose test coverage on the login module",
+      "The customer requires those tests",
+      "Turning them off needs manager approval",
+      "The tests run very quickly"
+     ],
+     "a": 0,
+     "why": "Kevin 說如果跳過這些測試，登入模組的測試覆蓋率就會下降。"
+    },
+    {
+     "q": "What will Kevin do with the other two tests?",
+     "opts": [
+      "Delete them from the pipeline",
+      "Move them to the staging environment",
+      "Rewrite them with a new framework",
+      "Raise the timeout and add one retry"
+     ],
+     "a": 3,
+     "why": "Kevin 說會把逾時從 2 秒調到 10 秒，並只加一次重試。"
+    },
+    {
+     "q": "Who will review the results on Friday?",
+     "opts": [
+      "Kevin",
+      "Tom",
+      "Lisa",
+      "The customer"
+     ],
+     "a": 2,
+     "why": "最後 Kevin 分配工作時說由 Lisa 在週五檢視結果。"
+    }
+   ]
+  },
+  {
+   "title": "深夜服務中斷的值班電話",
+   "type": "phone",
+   "cefr": "B2",
+   "speakers": {
+    "A": "Mike, on-call engineer",
+    "B": "Grace, engineering manager"
+   },
+   "lines": [
+    [
+     "A",
+     "Hi Grace, sorry to call so late. The test data dashboard has been down for about twenty minutes."
+    ],
+    [
+     "B",
+     "No problem, that's what on-call is for. Do you know what's causing the outage?"
+    ],
+    [
+     "A",
+     "I think so. We deployed version 3.2 at ten o'clock, and the error rate jumped right after the deployment."
+    ],
+    [
+     "B",
+     "What do the logs say?"
+    ],
+    [
+     "A",
+     "The API service crashes with a database connection error. It looks like the new release changed the connection pool settings."
+    ],
+    [
+     "B",
+     "Can you roll back to 3.1, or does the release include a database migration?"
+    ],
+    [
+     "A",
+     "There is a small schema change, but it is backward compatible, so version 3.1 can still read the table."
+    ],
+    [
+     "B",
+     "Then do the rollback now. Getting the factories back online is more important than finding the root cause tonight."
+    ],
+    [
+     "A",
+     "Understood. The rollback takes about five minutes. I'll post updates in the incident channel."
+    ],
+    [
+     "B",
+     "Good. Also turn off the feature flag for the new report page, just to be safe."
+    ],
+    [
+     "A",
+     "Will do. Should I tell the factory teams in Taoyuan?"
+    ],
+    [
+     "B",
+     "Yes, send them a short message now and another one when the service is back. We'll do the postmortem tomorrow at ten."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "When did the problem start?",
+     "opts": [
+      "Right after version 3.2 was deployed",
+      "During the nightly backup",
+      "When the factory teams logged in",
+      "After a database server rebooted"
+     ],
+     "a": 0,
+     "why": "Mike 說 10 點部署 3.2 版之後錯誤率立刻上升，問題就是從那次部署開始的。"
+    },
+    {
+     "q": "Why is it safe to go back to version 3.1?",
+     "opts": [
+      "Version 3.1 has no database",
+      "The schema change is backward compatible",
+      "The customer approved it earlier",
+      "Version 3.2 was never fully deployed"
+     ],
+     "a": 1,
+     "why": "Mike 說資料表結構變更是向下相容的，所以 3.1 版仍能讀取資料表，可以安全回復舊版。"
+    },
+    {
+     "q": "What does Grace think is most important tonight?",
+     "opts": [
+      "Finding the root cause",
+      "Writing the postmortem report",
+      "Getting the factories back online",
+      "Fixing the connection pool settings"
+     ],
+     "a": 2,
+     "why": "Grace 說今晚讓工廠恢復上線比找出根本原因更重要。"
+    },
+    {
+     "q": "What else does Grace ask Mike to do?",
+     "opts": [
+      "Restart all the factory servers",
+      "Call the database vendor",
+      "Delete the new report page",
+      "Turn off the feature flag for the new report page"
+     ],
+     "a": 3,
+     "why": "Grace 要 Mike 為了保險起見，把新報表頁面的功能開關關掉。"
+    }
+   ]
+  },
+  {
+   "title": "AI 代理分析測試日誌的專案成果簡報",
+   "type": "presentation",
+   "cefr": "C1",
+   "speakers": {
+    "A": "Daniel, AI project lead"
+   },
+   "lines": [
+    [
+     "A",
+     "Good afternoon, everyone. Today I'll share the results of our three-month pilot using an AI agent to analyze functional test logs."
+    ],
+    [
+     "A",
+     "Before the pilot, engineers spent about forty minutes per failure reading logs and searching old tickets for similar cases."
+    ],
+    [
+     "A",
+     "We built an agent on top of a large language model. It reads the failing log, retrieves similar past failures from a vector database, and drafts a root cause summary."
+    ],
+    [
+     "A",
+     "The agent can also call our test API through tool use, so it checks the station configuration without a human logging in."
+    ],
+    [
+     "A",
+     "Now, the results. Average analysis time dropped from forty minutes to twelve, and engineers accepted seventy-eight percent of the agent's summaries without major edits."
+    ],
+    [
+     "A",
+     "However, the agent is not perfect. In about eight percent of cases it produced a confident but wrong answer, which is a classic hallucination."
+    ],
+    [
+     "A",
+     "To reduce that risk, we added grounding: every claim in the summary must link to a specific log line or ticket."
+    ],
+    [
+     "A",
+     "We also kept a human-in-the-loop step. The agent can suggest a fix, but it cannot change any test script or close a ticket by itself."
+    ],
+    [
+     "A",
+     "Security was another concern. Because logs may contain customer data, we run an open-weight model on our own GPU server rather than sending data to the cloud."
+    ],
+    [
+     "A",
+     "Next quarter, we plan to expand the pilot from two product lines to six and build a proper evaluation set of five hundred real failures."
+    ],
+    [
+     "A",
+     "Thank you. I'm happy to take questions."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "How long did engineers spend on each failure before the pilot?",
+     "opts": [
+      "About twelve minutes",
+      "About forty minutes",
+      "About eight minutes",
+      "About three hours"
+     ],
+     "a": 1,
+     "why": "Daniel 說試行前工程師每個失敗案例大約要花 40 分鐘讀日誌、找舊工單。"
+    },
+    {
+     "q": "What does the agent use the vector database for?",
+     "opts": [
+      "Storing new test scripts",
+      "Backing up the station configuration",
+      "Retrieving similar past failures",
+      "Sending alerts to engineers"
+     ],
+     "a": 2,
+     "why": "代理會從向量資料庫中檢索過去類似的失敗案例，再擬出根本原因摘要。"
+    },
+    {
+     "q": "How did the team reduce the risk of hallucination?",
+     "opts": [
+      "Every claim must link to a log line or ticket",
+      "They used a larger cloud model",
+      "They removed the vector database",
+      "They raised the model temperature"
+     ],
+     "a": 0,
+     "why": "他們加入 grounding（事實依據）：摘要中每項說法都必須連結到特定日誌行或工單。"
+    },
+    {
+     "q": "Why does the team run an open-weight model on its own server?",
+     "opts": [
+      "It is faster than any cloud model",
+      "The cloud provider refused the contract",
+      "It needs no GPU",
+      "Logs may contain customer data"
+     ],
+     "a": 3,
+     "why": "因為日誌可能含有客戶資料，所以在自家 GPU 伺服器上跑開放權重模型，不把資料送上雲端。"
+    },
+    {
+     "q": "What is NOT allowed for the agent?",
+     "opts": [
+      "Calling the test API",
+      "Drafting a root cause summary",
+      "Closing a ticket by itself",
+      "Suggesting a fix"
+     ],
+     "a": 2,
+     "why": "Daniel 說保留人工確認步驟：代理可以建議改善做法，但不能自行更動測試腳本或關閉工單。"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "title": "分支與程式碼審查作業規範",
+   "type": "spec",
+   "cefr": "B2",
+   "text": "Software Change Procedure SW-OP-012, Revision C\n\n1. Scope. This procedure applies to all test scripts, tools and services stored in the department Git server.\n\n2. Branching. The main branch must always build and pass all automated tests. Developers must not push directly to main. Each change is made on a feature branch named with the ticket number, for example feature/TA-1234.\n\n3. Commits. Each commit should contain one logical change. The commit message must start with the ticket number and explain why the change was made. Secrets such as passwords or API keys must never be committed; use environment variables or the company vault instead.\n\n4. Pull requests. Before opening a pull request, rebase the feature branch on the latest main and run the unit tests locally. The CI pipeline must pass before review starts.\n\n5. Code review. At least one reviewer is required for normal changes and two reviewers for changes to production stations. Reviewers check readability, test coverage and error handling. A reviewer may not approve their own change.\n\n6. Hotfixes. In an emergency, the on-call engineer may merge a hotfix with one reviewer. A follow-up ticket must be opened within one working day to add missing tests.",
+   "questions": [
+    {
+     "q": "What must be true of the main branch at all times?",
+     "opts": [
+      "It must be reviewed by the manager",
+      "It must build and pass all automated tests",
+      "It must contain only hotfixes",
+      "It must be rebased every day"
+     ],
+     "a": 1,
+     "why": "第 2 條寫明主分支必須隨時能建置並通過所有自動化測試。"
+    },
+    {
+     "q": "Where should a password be stored?",
+     "opts": [
+      "In the commit message",
+      "In a feature branch",
+      "In an environment variable or the company vault",
+      "In the pull request description"
+     ],
+     "a": 2,
+     "why": "第 3 條規定密碼、API 金鑰等機密不能提交，要改用環境變數或公司的金鑰保管庫。"
+    },
+    {
+     "q": "How many reviewers are needed for a change to a production station?",
+     "opts": [
+      "Two",
+      "One",
+      "None",
+      "Three"
+     ],
+     "a": 0,
+     "why": "第 5 條：一般變更至少 1 位審查者，正式產線站點的變更需要 2 位。"
+    },
+    {
+     "q": "What must happen after an emergency hotfix?",
+     "opts": [
+      "The hotfix must be reverted",
+      "The on-call engineer must write a postmortem",
+      "The CI pipeline must be turned off",
+      "A follow-up ticket must be opened within one working day"
+     ],
+     "a": 3,
+     "why": "第 6 條：緊急更新合併後，須在一個工作天內開後續工單補上缺少的測試。"
+    }
+   ],
+   "glossary": [
+    {
+     "en": "feature branch",
+     "zh": "功能分支"
+    },
+    {
+     "en": "commit message",
+     "zh": "提交訊息"
+    },
+    {
+     "en": "secret",
+     "zh": "機密資訊"
+    },
+    {
+     "en": "rebase",
+     "zh": "重定基底"
+    },
+    {
+     "en": "pull request",
+     "zh": "合併請求"
+    },
+    {
+     "en": "reviewer",
+     "zh": "審查者"
+    },
+    {
+     "en": "hotfix",
+     "zh": "緊急更新"
+    },
+    {
+     "en": "on-call engineer",
+     "zh": "值班工程師"
+    }
+   ]
+  },
+  {
+   "title": "資料庫遷移與停機通知信",
+   "type": "email",
+   "cefr": "B1",
+   "text": "Subject: Test Results Database Migration on Saturday, January 10\n\nHi all,\n\nWe will move the test results database from the old on-premises server to our new cloud cluster this Saturday, January 10. The migration will start at 9:00 p.m. and should finish by 1:00 a.m. on Sunday.\n\nDuring this time, the dashboard and the upload API will be offline. Test stations will keep running and save results in a local cache. When the new database is ready, the stations will upload the cached results automatically, so you do not need to do anything.\n\nPlease note two changes after the migration:\n\n1. The database address will change. If your own scripts connect to the database directly, update the connection string. The new address is in the README of the shared repository.\n\n2. Read-only accounts will use two-factor authentication. Please set up 2FA before Friday, or you will not be able to log in on Monday.\n\nWe tested the migration twice in the staging environment, and we have a full backup. If anything goes wrong, we will roll back to the old server.\n\nIf you have questions, reply to this email or open a ticket.\n\nThanks,\nJessica\nData Platform Team",
+   "questions": [
+    {
+     "q": "What is the main purpose of this email?",
+     "opts": [
+      "To announce a new dashboard design",
+      "To inform users about a database migration and downtime",
+      "To ask engineers to test the new cloud cluster",
+      "To report a data breach"
+     ],
+     "a": 1,
+     "why": "信件主旨與第一段都在說明週六要把資料庫搬到新的雲端叢集，以及期間的停機安排。"
+    },
+    {
+     "q": "What will test stations do while the database is offline?",
+     "opts": [
+      "Stop testing until Sunday",
+      "Send results by email",
+      "Save results in a local cache and upload them later",
+      "Write results to the staging database"
+     ],
+     "a": 2,
+     "why": "第二段說測試站會繼續運作，先把結果放在本地快取，資料庫好了再自動上傳。"
+    },
+    {
+     "q": "Who needs to update the connection string?",
+     "opts": [
+      "People whose scripts connect to the database directly",
+      "All test station operators",
+      "Only the Data Platform Team",
+      "Customers who use the dashboard"
+     ],
+     "a": 0,
+     "why": "第 1 點：只有自己的腳本直接連資料庫的人，需要更新連線字串。"
+    },
+    {
+     "q": "What will happen if the migration fails?",
+     "opts": [
+      "The dashboard will stay offline for a week",
+      "Users must restore their own data",
+      "The migration will be repeated on Sunday",
+      "The team will roll back to the old server"
+     ],
+     "a": 3,
+     "why": "信末說已有完整備份，若出問題就退回舊伺服器。"
+    }
+   ],
+   "glossary": [
+    {
+     "en": "migration",
+     "zh": "遷移"
+    },
+    {
+     "en": "on-premises",
+     "zh": "地端的"
+    },
+    {
+     "en": "cluster",
+     "zh": "叢集"
+    },
+    {
+     "en": "offline",
+     "zh": "離線的"
+    },
+    {
+     "en": "cache",
+     "zh": "快取"
+    },
+    {
+     "en": "connection string",
+     "zh": "連線字串"
+    },
+    {
+     "en": "two-factor authentication",
+     "zh": "雙因素驗證"
+    },
+    {
+     "en": "staging environment",
+     "zh": "預備環境"
+    }
+   ]
+  },
+  {
+   "title": "服務中斷事後檢討報告",
+   "type": "report",
+   "cefr": "C1",
+   "text": "Incident Postmortem: Test Dashboard Outage, December 3\n\nSummary. On December 3, the test data dashboard and upload API were unavailable for 74 minutes, from 22:06 to 23:20. Test stations in two factories continued running, but engineers could not see real-time yield, and 1,200 results were delayed. No data was lost.\n\nTimeline. Version 3.2 was deployed at 22:00. At 22:06, monitoring raised an alert for a high error rate. The on-call engineer confirmed the issue at 22:15 and started a rollback to version 3.1 at 22:40 after checking that the schema change was backward compatible. Service was fully restored at 23:20.\n\nRoot cause. Version 3.2 reduced the database connection pool from 50 to 5 because of a copy error in a configuration file. Under normal factory load, requests waited for a free connection, timed out, and crashed the API service.\n\nWhy it was not caught. The staging environment receives very little traffic, so the small pool never ran out during testing. In addition, the configuration file was not included in the code review because it was stored outside the repository.\n\nAction items. (1) Move all service configuration into version control so it is reviewed like code. (2) Add a load test to the CI pipeline that simulates factory traffic. (3) Add a canary release step that sends new versions to one factory first. (4) Shorten the decision time for rollback; the 25 minutes between confirmation and rollback should be under 10.\n\nThis review is blameless. Its goal is to improve the system, not to find fault with individuals.",
+   "questions": [
+    {
+     "q": "How long was the service unavailable?",
+     "opts": [
+      "25 minutes",
+      "40 minutes",
+      "74 minutes",
+      "1,200 minutes"
+     ],
+     "a": 2,
+     "why": "摘要寫明儀表板與上傳 API 中斷了 74 分鐘（22:06 至 23:20）。"
+    },
+    {
+     "q": "What was the root cause of the outage?",
+     "opts": [
+      "A wrong value in the connection pool configuration",
+      "A hardware failure in the database server",
+      "A security attack on the API",
+      "A network problem in the factories"
+     ],
+     "a": 0,
+     "why": "Root cause 段落說明 3.2 版因設定檔複製錯誤，把資料庫連線池從 50 降到 5。"
+    },
+    {
+     "q": "Why did testing in the staging environment miss the problem?",
+     "opts": [
+      "The staging tests were turned off",
+      "Staging uses a different database",
+      "Nobody reviewed the code",
+      "Staging has very little traffic"
+     ],
+     "a": 3,
+     "why": "預備環境流量很小，連線池從未用盡，所以測試時沒有發現問題。"
+    },
+    {
+     "q": "Which action item helps catch similar problems before release?",
+     "opts": [
+      "Hiring more on-call engineers",
+      "Adding a load test that simulates factory traffic to CI",
+      "Removing the feature flag system",
+      "Moving the dashboard to a new cloud provider"
+     ],
+     "a": 1,
+     "why": "第 (2) 項：在 CI 管線加入模擬工廠流量的負載測試，可在發布前抓到同類問題。"
+    },
+    {
+     "q": "What does \"blameless\" mean in the last paragraph?",
+     "opts": [
+      "The incident had no impact",
+      "Nobody knows who caused the outage",
+      "The review focuses on improving the system, not blaming people",
+      "The manager takes all the blame"
+     ],
+     "a": 2,
+     "why": "最後一句說明此檢討目標是改善系統，而不是追究個人責任，這就是 blameless 的意思。"
+    }
+   ],
+   "glossary": [
+    {
+     "en": "postmortem",
+     "zh": "事後檢討"
+    },
+    {
+     "en": "outage",
+     "zh": "服務中斷"
+    },
+    {
+     "en": "rollback",
+     "zh": "回復舊版"
+    },
+    {
+     "en": "backward compatible",
+     "zh": "向下相容的"
+    },
+    {
+     "en": "connection pool",
+     "zh": "連線池"
+    },
+    {
+     "en": "load test",
+     "zh": "負載測試"
+    },
+    {
+     "en": "canary release",
+     "zh": "金絲雀發布"
+    },
+    {
+     "en": "blameless",
+     "zh": "不究責的"
+    },
+    {
+     "en": "action item",
+     "zh": "待辦行動項目"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "title": "請同事幫忙審查合併請求",
+   "type": "message",
+   "cefr": "B1",
+   "task": "你剛在公司 Git 伺服器開了一個合併請求（pull request），解決上傳腳本在檔名有空白時會當掉的問題。請用英文寫一則即時訊息給同事 Tom，請他幫忙審查。",
+   "points": [
+    "說明這個合併請求解決了什麼問題",
+    "說明你已經加了單元測試並通過 CI",
+    "請他今天下班前幫忙審查"
+   ],
+   "minWords": 40,
+   "sample": "Hi Tom, could you review my pull request when you have a moment? It fixes the bug where the upload script crashed if a file name had spaces in it. I added two unit tests for file names with spaces, and the CI pipeline has passed. Could you take a look before the end of today? I would like to merge it before the nightly build. Thanks a lot!"
+  },
+  {
+   "title": "向工具供應商回報軟體錯誤",
+   "type": "email",
+   "cefr": "B2",
+   "task": "你的團隊使用一家廠商的測試資料分析軟體。升級到 5.4 版後，匯出 CSV 報表時，超過 10 萬筆的資料會少掉最後幾筆。請用英文寫一封 email 給廠商技術支援，回報這個錯誤。",
+   "points": [
+    "說明軟體版本、作業環境與問題現象",
+    "提供重現步驟，並說明 5.3 版沒有這個問題",
+    "說明你們目前的暫時解法與對業務的影響",
+    "請對方提供更正版本的時程，並附上日誌檔"
+   ],
+   "minWords": 110,
+   "sample": "Subject: CSV export loses rows in version 5.4\n\nHello Support Team,\n\nWe upgraded your analysis tool from version 5.3 to 5.4 last week, and we found a bug in the CSV export. Our environment is Windows Server 2022 with the PostgreSQL connector.\n\nWhen a report has more than 100,000 rows, the exported CSV file is missing the last few rows. You can reproduce it with these steps: open any project with over 100,000 test results, select all records, and export them to CSV. Then compare the row count with the count shown on the screen. Version 5.3 does not have this problem.\n\nFor now, our workaround is to export the data in smaller batches, but this takes extra time and our engineers worry about missing data in customer reports.\n\nCould you tell us when a fix will be available? I have attached the application log and a sample file.\n\nBest regards,\nAustin"
+  },
+  {
+   "title": "撰寫 AI 代理導入評估報告摘要",
+   "type": "report",
+   "cefr": "C1",
+   "task": "部門試行用 AI 代理（以大型語言模型為基礎）分析測試失敗日誌三個月。請用英文寫一份給主管看的評估報告摘要，說明成果、風險與下一步建議。",
+   "points": [
+    "說明試行範圍與 AI 代理的運作方式",
+    "用具體數字說明成效（例如分析時間、接受率）",
+    "說明主要風險（如幻覺、資料安全）與已採取的對策",
+    "提出下一步的擴大計畫與需要主管支持的事項"
+   ],
+   "minWords": 150,
+   "sample": "AI Log Analysis Pilot: Evaluation Summary\n\nScope. From September to November, we tested an AI agent on functional test logs for two product lines. The agent is based on an open-weight large language model running on our own GPU server. For each failure, it reads the log, retrieves similar past cases from a vector database, and drafts a root cause summary for an engineer to review.\n\nResults. Average analysis time per failure fell from 40 minutes to 12 minutes. Engineers accepted 78 percent of the summaries without major edits, and new team members said the summaries helped them learn faster.\n\nRisks and controls. In about 8 percent of cases, the agent gave a confident but wrong answer. We now require every claim to link to a specific log line or ticket, and an engineer must approve each conclusion. Because logs can contain customer data, no data leaves our network.\n\nNext steps. We recommend expanding the pilot to six product lines next quarter and building an evaluation set of 500 real failures to measure accuracy over time. To do this, we need one additional GPU server and two weeks of support from the IT security team for a formal review."
+  }
+ ]
+}

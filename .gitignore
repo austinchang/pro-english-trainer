@@ -1,0 +1,24 @@
+# 相依套件與暫存
+node_modules/
+.npm/
+*.log
+npm-debug.log*
+
+# 系統與編輯器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# 絕對不要提交金鑰或個人設定
+.env
+.env.*
+*.key
+*.pem
+secrets/
+
+# 打包輸出
+*.zip
+dist/

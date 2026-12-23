@@ -1,0 +1,25 @@
+{
+  "name": "pro-english-trainer",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Workplace English trainer for Taiwanese professionals: 4,000+ CEFR-tagged words in 10 fields, listening, reading, AI-graded writing, grammar and AI role-play. Static site, no build step.",
+  "license": "MIT",
+  "author": "Austin Chang",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node tests/app.test.js && node tests/sdk.test.mjs",
+    "check": "node scripts/py.mjs scripts/build-data.py --check && node scripts/py.mjs scripts/validate_all.py && npm test && node scripts/py.mjs scripts/scan_sensitive.py",
+    "build:data": "node scripts/py.mjs scripts/build-data.py",
+    "build:sdk": "node scripts/build-vendor.mjs",
+    "validate": "node scripts/py.mjs scripts/validate_all.py",
+    "scan": "node scripts/py.mjs scripts/scan_sensitive.py",
+    "serve": "node scripts/py.mjs -m http.server 8080"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "1.25.0",
+    "esbuild": "0.24.2",
+    "jsdom": "24.1.3"
+  }
+}

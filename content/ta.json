@@ -1,0 +1,3724 @@
+{
+ "id": "ta",
+ "old_cefr": [
+  "B1",
+  "A2",
+  "A2",
+  "A2",
+  "B1",
+  "B1",
+  "A2",
+  "B1",
+  "B1",
+  "A2",
+  "B1",
+  "B2",
+  "B2",
+  "B1",
+  "B2",
+  "B1",
+  "B2",
+  "C1",
+  "B2",
+  "B2",
+  "B2",
+  "B2",
+  "C1",
+  "B1",
+  "B2",
+  "B2",
+  "C1",
+  "C1",
+  "B2",
+  "B2",
+  "B2",
+  "C1",
+  "B2",
+  "C1",
+  "B2",
+  "C1"
+ ],
+ "words": [
+  [
+   "surface-mount technology",
+   "n.",
+   "表面黏著技術",
+   "The new SMT line can place 80,000 components per hour.",
+   "B2",
+   "SMT"
+  ],
+  [
+   "dual in-line package",
+   "n.",
+   "雙列直插封裝；插件製程",
+   "Large capacitors are inserted on the DIP line after SMT.",
+   "C1",
+   "DIP"
+  ],
+  [
+   "through-hole",
+   "adj.",
+   "穿孔式（插件）的",
+   "Through-hole parts are soldered on the wave soldering line.",
+   "B2"
+  ],
+  [
+   "pick-and-place machine",
+   "n.",
+   "取放機；置件機",
+   "The pick-and-place machine dropped several tiny resistors.",
+   "B2"
+  ],
+  [
+   "solder paste",
+   "n.",
+   "錫膏",
+   "Store the solder paste in the fridge before use.",
+   "B1"
+  ],
+  [
+   "stencil",
+   "n.",
+   "鋼板（印刷錫膏用）",
+   "Clean the stencil every ten boards to avoid bridging.",
+   "B2"
+  ],
+  [
+   "reflow oven",
+   "n.",
+   "回焊爐",
+   "The reflow oven was set up for the new BGA.",
+   "B2"
+  ],
+  [
+   "reflow profile",
+   "n.",
+   "回焊溫度曲線",
+   "Engineering approved the new reflow profile yesterday.",
+   "B2"
+  ],
+  [
+   "wave soldering",
+   "n.",
+   "波峰焊",
+   "Wave soldering left solder bridges on the connector pins.",
+   "B2"
+  ],
+  [
+   "solder joint",
+   "n.",
+   "焊點",
+   "The X-ray image shows a cracked solder joint.",
+   "B1"
+  ],
+  [
+   "solder bridge",
+   "n.",
+   "錫橋；連錫短路",
+   "A solder bridge between two pins caused the short.",
+   "B2"
+  ],
+  [
+   "cold solder joint",
+   "n.",
+   "冷焊",
+   "Vibration can make a cold solder joint fail later.",
+   "C1"
+  ],
+  [
+   "tombstoning",
+   "n.",
+   "立碑（元件一端翹起）",
+   "Uneven heating caused tombstoning on small capacitors.",
+   "C1"
+  ],
+  [
+   "void",
+   "n.",
+   "空洞（焊點氣泡）",
+   "Voids under the BGA must be less than 25 percent.",
+   "C1"
+  ],
+  [
+   "solder paste inspection",
+   "n.",
+   "錫膏檢查",
+   "SPI found insufficient paste on pad 12.",
+   "C1",
+   "SPI"
+  ],
+  [
+   "automated optical inspection",
+   "n.",
+   "自動光學檢查",
+   "AOI flagged a missing resistor on the top side.",
+   "B2",
+   "AOI"
+  ],
+  [
+   "automated X-ray inspection",
+   "n.",
+   "自動X光檢查",
+   "We use AXI to check hidden BGA joints.",
+   "C1",
+   "AXI"
+  ],
+  [
+   "printed circuit board",
+   "n.",
+   "印刷電路板",
+   "Each printed circuit board carries a laser-marked serial number.",
+   "B1",
+   "PCB"
+  ],
+  [
+   "printed circuit board assembly",
+   "n.",
+   "電路板組裝；組裝完成的板子",
+   "The PCBA arrived from the SMT line this morning.",
+   "B2",
+   "PCBA"
+  ],
+  [
+   "component",
+   "n.",
+   "元件；零件",
+   "One component on the board was placed upside down.",
+   "A2"
+  ],
+  [
+   "reel",
+   "n.",
+   "料盤；捲盤",
+   "Load a new reel of capacitors onto feeder 5.",
+   "B1"
+  ],
+  [
+   "feeder",
+   "n.",
+   "供料器；飛達",
+   "The feeder jammed and stopped the machine.",
+   "B2"
+  ],
+  [
+   "nozzle",
+   "n.",
+   "吸嘴",
+   "A dirty nozzle can drop small parts.",
+   "B2"
+  ],
+  [
+   "polarity",
+   "n.",
+   "極性",
+   "Check the polarity of the diode before soldering.",
+   "B1"
+  ],
+  [
+   "rework",
+   "n.",
+   "重工",
+   "The board went to rework after the AOI failure.",
+   "B1"
+  ],
+  [
+   "conformal coating",
+   "n.",
+   "三防漆塗佈",
+   "Conformal coating protects the board from humidity.",
+   "C1"
+  ],
+  [
+   "underfill",
+   "n.",
+   "底部填充膠",
+   "Underfill improves the drop resistance of the BGA.",
+   "C1"
+  ],
+  [
+   "ball grid array",
+   "n.",
+   "球柵陣列封裝",
+   "Removing a BGA requires a special hot-air station.",
+   "B2",
+   "BGA"
+  ],
+  [
+   "panel",
+   "n.",
+   "拼板",
+   "Each panel contains four boards.",
+   "B1"
+  ],
+  [
+   "depaneling",
+   "n.",
+   "分板",
+   "Depaneling stress can crack nearby capacitors.",
+   "C1"
+  ],
+  [
+   "assembly line",
+   "n.",
+   "組裝線",
+   "The assembly line runs two shifts a day.",
+   "A2"
+  ],
+  [
+   "torque",
+   "n.",
+   "扭力",
+   "Set the screwdriver torque to 4 kgf-cm.",
+   "B1"
+  ],
+  [
+   "screwdriver",
+   "n.",
+   "螺絲起子",
+   "The electric screwdriver logs every torque value.",
+   "A2"
+  ],
+  [
+   "thermal paste",
+   "n.",
+   "散熱膏",
+   "Apply a thin layer of thermal paste on the chip.",
+   "B1"
+  ],
+  [
+   "heat sink",
+   "n.",
+   "散熱片",
+   "The heat sink was installed with the wrong screws.",
+   "B1"
+  ],
+  [
+   "cable routing",
+   "n.",
+   "線材走線",
+   "Bad cable routing blocked the airflow inside the chassis.",
+   "B2"
+  ],
+  [
+   "chassis",
+   "n.",
+   "機殼；機箱",
+   "Install the motherboard into the chassis.",
+   "B1"
+  ],
+  [
+   "packaging",
+   "n.",
+   "包裝",
+   "Packaging must pass the drop test before shipment.",
+   "A2"
+  ],
+  [
+   "carton",
+   "n.",
+   "紙箱",
+   "Each carton holds two servers.",
+   "A2"
+  ],
+  [
+   "pallet",
+   "n.",
+   "棧板",
+   "Stack no more than four cartons on each pallet.",
+   "A2"
+  ],
+  [
+   "label",
+   "n.",
+   "標籤",
+   "The carton label shows the model and serial number.",
+   "A2"
+  ],
+  [
+   "electrostatic discharge",
+   "n.",
+   "靜電放電",
+   "Wear a wrist strap to prevent ESD damage.",
+   "B2",
+   "ESD"
+  ],
+  [
+   "wrist strap",
+   "n.",
+   "靜電手環",
+   "Test your wrist strap at the checker before each shift.",
+   "B1"
+  ],
+  [
+   "moisture sensitivity level",
+   "n.",
+   "濕敏等級",
+   "Check the MSL before you open the component bag.",
+   "C1",
+   "MSL"
+  ],
+  [
+   "baking",
+   "n.",
+   "烘烤",
+   "The boards need baking for eight hours before reflow.",
+   "B1"
+  ],
+  [
+   "work order",
+   "n.",
+   "工單",
+   "Open a new work order for the 500 units.",
+   "B1"
+  ],
+  [
+   "bill of materials",
+   "n.",
+   "物料清單",
+   "The BOM lists 1,200 parts for this board.",
+   "B1",
+   "BOM"
+  ],
+  [
+   "engineering change order",
+   "n.",
+   "工程變更單",
+   "The ECO changes the resistor value on R105.",
+   "B2",
+   "ECO"
+  ],
+  [
+   "approved vendor list",
+   "n.",
+   "合格供應商清單",
+   "The new capacitor is not on the AVL yet.",
+   "C1",
+   "AVL"
+  ],
+  [
+   "second source",
+   "n.",
+   "第二供應來源",
+   "We qualified a second source for the power IC.",
+   "B2"
+  ],
+  [
+   "kitting",
+   "n.",
+   "備料；配料",
+   "Kitting for tomorrow's work order is complete.",
+   "C1"
+  ],
+  [
+   "shortage",
+   "n.",
+   "缺料",
+   "A memory shortage stopped the line for two hours.",
+   "B1"
+  ],
+  [
+   "line stop",
+   "n.",
+   "停線",
+   "A line stop costs us about 300 units per hour.",
+   "B1"
+  ],
+  [
+   "changeover",
+   "n.",
+   "換線",
+   "The changeover to the new model took 45 minutes.",
+   "B2"
+  ],
+  [
+   "takt time",
+   "n.",
+   "節拍時間",
+   "Our takt time is 90 seconds per unit.",
+   "C1"
+  ],
+  [
+   "throughput",
+   "n.",
+   "產出量；吞吐量",
+   "Adding a second tester doubled the throughput.",
+   "B2"
+  ],
+  [
+   "bottleneck",
+   "n.",
+   "瓶頸",
+   "The burn-in room is our current bottleneck.",
+   "B2"
+  ],
+  [
+   "capacity",
+   "n.",
+   "產能",
+   "We need more test capacity for the Q3 ramp.",
+   "B1"
+  ],
+  [
+   "units per hour",
+   "n.",
+   "每小時產出數",
+   "The line now reaches 120 UPH.",
+   "B1",
+   "UPH"
+  ],
+  [
+   "work in process",
+   "n.",
+   "在製品",
+   "Too much WIP is piling up before the FCT station.",
+   "B2",
+   "WIP"
+  ],
+  [
+   "shift",
+   "n.",
+   "班別；輪班",
+   "The night shift reported three fixture alarms.",
+   "A2"
+  ],
+  [
+   "handover",
+   "n.",
+   "交接",
+   "Write the open issues in the shift handover report.",
+   "B1"
+  ],
+  [
+   "work instruction",
+   "n.",
+   "作業指導書",
+   "Follow the work instruction for cable assembly.",
+   "B1",
+   "WI"
+  ],
+  [
+   "standard operating procedure",
+   "n.",
+   "標準作業程序",
+   "The SOP explains how to load the fixture.",
+   "B1",
+   "SOP"
+  ],
+  [
+   "first article inspection",
+   "n.",
+   "首件檢查",
+   "FAI must be signed before mass production starts.",
+   "B2",
+   "FAI"
+  ],
+  [
+   "mass production",
+   "n.",
+   "量產",
+   "Mass production starts after the PVT build.",
+   "B1",
+   "MP"
+  ],
+  [
+   "functional circuit test",
+   "n.",
+   "功能電路測試",
+   "FCT checks power rails, clocks and interfaces.",
+   "B2",
+   "FCT"
+  ],
+  [
+   "system test",
+   "n.",
+   "系統測試",
+   "The system test runs with the full chassis assembled.",
+   "B1"
+  ],
+  [
+   "final test",
+   "n.",
+   "終測；最終測試",
+   "Final test includes a cosmetic check and a label scan.",
+   "B1"
+  ],
+  [
+   "hi-pot test",
+   "n.",
+   "耐壓測試",
+   "The hi-pot test applies 1,500 volts to the power supply.",
+   "B2"
+  ],
+  [
+   "insulation resistance",
+   "n.",
+   "絕緣阻抗",
+   "Insulation resistance must be above 100 megohms.",
+   "C1"
+  ],
+  [
+   "ground bond test",
+   "n.",
+   "接地導通測試",
+   "The ground bond test checks the safety earth connection.",
+   "C1"
+  ],
+  [
+   "leakage current",
+   "n.",
+   "漏電流",
+   "The leakage current was too high on two units.",
+   "C1"
+  ],
+  [
+   "ongoing reliability test",
+   "n.",
+   "持續可靠度測試",
+   "ORT samples five units from every lot each week.",
+   "C1",
+   "ORT"
+  ],
+  [
+   "reliability",
+   "n.",
+   "可靠度",
+   "Reliability testing found a weak fan bearing.",
+   "B2"
+  ],
+  [
+   "environmental stress screening",
+   "n.",
+   "環境應力篩選",
+   "ESS uses thermal cycling to catch early failures.",
+   "C1",
+   "ESS"
+  ],
+  [
+   "thermal cycling",
+   "n.",
+   "溫度循環",
+   "Thermal cycling cracked several solder joints.",
+   "B2"
+  ],
+  [
+   "thermal chamber",
+   "n.",
+   "溫箱；恆溫恆濕箱",
+   "Put the units in the thermal chamber at 45 degrees.",
+   "B2"
+  ],
+  [
+   "vibration test",
+   "n.",
+   "振動測試",
+   "The server passed the vibration test with no loose screws.",
+   "B1"
+  ],
+  [
+   "drop test",
+   "n.",
+   "落摔測試",
+   "The carton was damaged in the drop test.",
+   "A2"
+  ],
+  [
+   "run-in",
+   "n.",
+   "運轉測試；老化運轉",
+   "The rack runs a four-hour run-in before shipment.",
+   "B2"
+  ],
+  [
+   "stress test",
+   "n.",
+   "壓力測試",
+   "The CPU stress test runs at full load for two hours.",
+   "B1"
+  ],
+  [
+   "power cycling",
+   "n.",
+   "電源開關循環測試",
+   "Power cycling 500 times exposed a boot hang.",
+   "B2"
+  ],
+  [
+   "boot test",
+   "n.",
+   "開機測試",
+   "The boot test checks the BIOS and the operating system.",
+   "A2"
+  ],
+  [
+   "power-on self-test",
+   "n.",
+   "開機自我檢測",
+   "The POST error points to a memory problem.",
+   "B2",
+   "POST"
+  ],
+  [
+   "flash",
+   "v.",
+   "燒錄（韌體）",
+   "We flash the BIOS at the first station.",
+   "B1"
+  ],
+  [
+   "firmware",
+   "n.",
+   "韌體",
+   "Update the firmware to version 2.1 before testing.",
+   "B1"
+  ],
+  [
+   "programming station",
+   "n.",
+   "燒錄站",
+   "The programming station writes the MAC address.",
+   "B2"
+  ],
+  [
+   "MAC address",
+   "n.",
+   "網卡實體位址",
+   "Each port gets a unique MAC address from the database.",
+   "B1"
+  ],
+  [
+   "loopback",
+   "n.",
+   "迴路回送（測試）",
+   "Insert a loopback plug into each network port.",
+   "B2"
+  ],
+  [
+   "eye diagram",
+   "n.",
+   "眼圖",
+   "The eye diagram shows too much jitter on lane 3.",
+   "C1"
+  ],
+  [
+   "bit error rate",
+   "n.",
+   "位元錯誤率",
+   "The BER must be lower than ten to the minus twelve.",
+   "C1",
+   "BER"
+  ],
+  [
+   "link training",
+   "n.",
+   "連結訓練",
+   "PCIe link training failed at Gen5 speed.",
+   "C1"
+  ],
+  [
+   "traffic test",
+   "n.",
+   "流量測試",
+   "The traffic test sends packets through all 64 ports.",
+   "B2"
+  ],
+  [
+   "packet loss",
+   "n.",
+   "封包遺失",
+   "We saw packet loss on port 17 during the traffic test.",
+   "B1"
+  ],
+  [
+   "optical module",
+   "n.",
+   "光模組",
+   "Clean the optical module connector before plugging it in.",
+   "B2"
+  ],
+  [
+   "golden unit",
+   "n.",
+   "標準機；黃金機",
+   "Verify the tester with the golden unit every morning.",
+   "B2"
+  ],
+  [
+   "correlation",
+   "n.",
+   "相關性；機台間比對",
+   "Do a correlation study between the two testers.",
+   "B2"
+  ],
+  [
+   "test plan",
+   "n.",
+   "測試計畫",
+   "The test plan lists all stations and test items.",
+   "A2"
+  ],
+  [
+   "test item",
+   "n.",
+   "測試項目",
+   "We added a new test item for the fan speed.",
+   "A2"
+  ],
+  [
+   "test limit",
+   "n.",
+   "測試上下限",
+   "The upper test limit for the 12V rail is 12.6 volts.",
+   "B2"
+  ],
+  [
+   "upper specification limit",
+   "n.",
+   "規格上限",
+   "The reading exceeded the USL by 0.2 volts.",
+   "C1",
+   "USL"
+  ],
+  [
+   "lower specification limit",
+   "n.",
+   "規格下限",
+   "Set the LSL to 11.4 volts for this rail.",
+   "C1",
+   "LSL"
+  ],
+  [
+   "pass/fail criteria",
+   "n.",
+   "判定標準",
+   "Define clear pass/fail criteria for every test item.",
+   "B2"
+  ],
+  [
+   "test sequence",
+   "n.",
+   "測試流程；測試順序",
+   "Change the test sequence so the fan test runs first.",
+   "B1"
+  ],
+  [
+   "test report",
+   "n.",
+   "測試報告",
+   "Attach the test report to the shipment.",
+   "A2"
+  ],
+  [
+   "sampling",
+   "n.",
+   "抽樣",
+   "Sampling inspection checks 32 units from each lot.",
+   "B1"
+  ],
+  [
+   "acceptable quality level",
+   "n.",
+   "允收品質水準",
+   "The AQL for cosmetic defects is 0.65.",
+   "C1",
+   "AQL"
+  ],
+  [
+   "outgoing quality control",
+   "n.",
+   "出貨品質管制",
+   "OQC rejected the lot because of a scratched cover.",
+   "B2",
+   "OQC"
+  ],
+  [
+   "incoming quality control",
+   "n.",
+   "進料品質管制",
+   "IQC found bent pins on the new connectors.",
+   "B2",
+   "IQC"
+  ],
+  [
+   "in-process quality control",
+   "n.",
+   "製程品質管制",
+   "IPQC checks the torque settings every two hours.",
+   "B2",
+   "IPQC"
+  ],
+  [
+   "cosmetic inspection",
+   "n.",
+   "外觀檢查",
+   "Cosmetic inspection found a scratch on the front panel.",
+   "B1"
+  ],
+  [
+   "visual inspection",
+   "n.",
+   "目視檢查",
+   "Visual inspection is done under a magnifier lamp.",
+   "B1"
+  ],
+  [
+   "scratch",
+   "n.",
+   "刮傷",
+   "Customers reject units with any scratch on the cover.",
+   "A2"
+  ],
+  [
+   "dent",
+   "n.",
+   "凹痕",
+   "The chassis has a small dent near the handle.",
+   "A2"
+  ],
+  [
+   "burr",
+   "n.",
+   "毛邊",
+   "A sharp burr on the bracket cut the cable.",
+   "C1"
+  ],
+  [
+   "bed-of-nails fixture",
+   "n.",
+   "針床治具",
+   "The bed-of-nails fixture has 1,200 test probes.",
+   "C1"
+  ],
+  [
+   "pogo pin",
+   "n.",
+   "彈簧探針",
+   "Replace worn pogo pins every 50,000 cycles.",
+   "B2"
+  ],
+  [
+   "test probe",
+   "n.",
+   "測試探針",
+   "A bent test probe caused contact failures.",
+   "B1"
+  ],
+  [
+   "contact resistance",
+   "n.",
+   "接觸阻抗",
+   "Dirty pins increase contact resistance.",
+   "B2"
+  ],
+  [
+   "test point",
+   "n.",
+   "測試點",
+   "The new layout removed two test points.",
+   "B1"
+  ],
+  [
+   "pneumatic",
+   "adj.",
+   "氣動的",
+   "The pneumatic fixture closes in two seconds.",
+   "C1"
+  ],
+  [
+   "clamp",
+   "v.",
+   "夾緊；固定",
+   "The fixture clamps the board before testing.",
+   "B1"
+  ],
+  [
+   "jig",
+   "n.",
+   "治具；夾具",
+   "Use the alignment jig to install the bracket.",
+   "B2"
+  ],
+  [
+   "interface board",
+   "n.",
+   "轉接板",
+   "The interface board connects the fixture to the tester.",
+   "B2"
+  ],
+  [
+   "adapter card",
+   "n.",
+   "轉接卡",
+   "Plug the adapter card into the PCIe slot.",
+   "B1"
+  ],
+  [
+   "cable harness",
+   "n.",
+   "線束",
+   "A damaged cable harness caused random resets.",
+   "B2"
+  ],
+  [
+   "connector",
+   "n.",
+   "連接器",
+   "The connector was not fully seated.",
+   "A2"
+  ],
+  [
+   "mating cycles",
+   "n.",
+   "插拔次數",
+   "This connector is rated for 500 mating cycles.",
+   "C1"
+  ],
+  [
+   "wear-out",
+   "n.",
+   "磨耗；耗損",
+   "Track the wear-out of test cables in the MES.",
+   "C1"
+  ],
+  [
+   "consumable",
+   "n.",
+   "耗材",
+   "Pogo pins and cables are consumables, so keep spares.",
+   "B2"
+  ],
+  [
+   "spare part",
+   "n.",
+   "備品",
+   "Keep two spare parts for each fixture.",
+   "A2"
+  ],
+  [
+   "oscilloscope",
+   "n.",
+   "示波器",
+   "Measure the power-on sequence with an oscilloscope.",
+   "B1"
+  ],
+  [
+   "multimeter",
+   "n.",
+   "三用電錶",
+   "Use a multimeter to check the voltage on TP5.",
+   "B1"
+  ],
+  [
+   "power supply",
+   "n.",
+   "電源供應器",
+   "Set the power supply to 12 volts and 20 amps.",
+   "A2"
+  ],
+  [
+   "electronic load",
+   "n.",
+   "電子負載",
+   "The electronic load draws 30 amps from the power supply.",
+   "B2"
+  ],
+  [
+   "data acquisition",
+   "n.",
+   "資料擷取",
+   "The DAQ card reads 32 temperature channels.",
+   "C1",
+   "DAQ"
+  ],
+  [
+   "thermocouple",
+   "n.",
+   "熱電偶",
+   "Attach a thermocouple to the CPU heat sink.",
+   "C1"
+  ],
+  [
+   "network analyzer",
+   "n.",
+   "網路分析儀",
+   "We check the cable loss with a network analyzer.",
+   "C1"
+  ],
+  [
+   "traffic generator",
+   "n.",
+   "流量產生器",
+   "The traffic generator sends line-rate packets to each port.",
+   "B2"
+  ],
+  [
+   "instrument",
+   "n.",
+   "儀器",
+   "All instruments must have a valid calibration label.",
+   "B1"
+  ],
+  [
+   "general purpose interface bus",
+   "n.",
+   "通用介面匯流排",
+   "The old meter is still controlled over GPIB.",
+   "C2",
+   "GPIB"
+  ],
+  [
+   "standard commands for programmable instruments",
+   "n.",
+   "可程式儀器標準指令",
+   "Send a SCPI command to read the voltage.",
+   "C2",
+   "SCPI"
+  ],
+  [
+   "serial console",
+   "n.",
+   "序列埠主控台",
+   "Connect to the serial console to watch the boot log.",
+   "B2"
+  ],
+  [
+   "baud rate",
+   "n.",
+   "鮑率",
+   "Set the baud rate to 115200 for the console.",
+   "B2"
+  ],
+  [
+   "terminal server",
+   "n.",
+   "終端伺服器",
+   "The terminal server gives remote access to 48 consoles.",
+   "B2"
+  ],
+  [
+   "baseboard management controller",
+   "n.",
+   "基板管理控制器",
+   "Read the sensor values from the BMC.",
+   "C1",
+   "BMC"
+  ],
+  [
+   "intelligent platform management interface",
+   "n.",
+   "智慧平台管理介面",
+   "Use IPMI to power cycle the server remotely.",
+   "C1",
+   "IPMI"
+  ],
+  [
+   "test rack",
+   "n.",
+   "測試機櫃",
+   "Each test rack holds sixteen servers for burn-in.",
+   "B1"
+  ],
+  [
+   "test slot",
+   "n.",
+   "測試槽位",
+   "Slot 7 has a higher failure rate than other test slots.",
+   "B1"
+  ],
+  [
+   "tester",
+   "n.",
+   "測試機",
+   "We need three more testers for the new product.",
+   "A2"
+  ],
+  [
+   "automatic test equipment",
+   "n.",
+   "自動測試設備",
+   "The ATE runs 400 test items in 90 seconds.",
+   "B2",
+   "ATE"
+  ],
+  [
+   "maintenance",
+   "n.",
+   "保養；維護",
+   "The fixture needs maintenance every week.",
+   "B1"
+  ],
+  [
+   "preventive maintenance",
+   "n.",
+   "預防保養",
+   "Preventive maintenance reduced fixture downtime by 30 percent.",
+   "B2",
+   "PM"
+  ],
+  [
+   "downtime",
+   "n.",
+   "停機時間",
+   "Tester downtime was four hours last week.",
+   "B1"
+  ],
+  [
+   "uptime",
+   "n.",
+   "稼動時間；正常運作時間",
+   "Our goal is 98 percent uptime for all testers.",
+   "B1"
+  ],
+  [
+   "overall equipment effectiveness",
+   "n.",
+   "整體設備效率",
+   "OEE dropped because of long changeovers.",
+   "C1",
+   "OEE"
+  ],
+  [
+   "gauge repeatability and reproducibility",
+   "n.",
+   "量測系統重複性與再現性",
+   "The Gauge R&R result for the new fixture is 8 percent.",
+   "C1",
+   "Gauge R&R"
+  ],
+  [
+   "measurement system analysis",
+   "n.",
+   "量測系統分析",
+   "Do an MSA before you trust the new fixture.",
+   "C1",
+   "MSA"
+  ],
+  [
+   "accuracy",
+   "n.",
+   "準確度",
+   "The meter's accuracy is plus or minus 0.1 percent.",
+   "B1"
+  ],
+  [
+   "precision",
+   "n.",
+   "精密度",
+   "High precision does not always mean high accuracy.",
+   "B2"
+  ],
+  [
+   "tolerance",
+   "n.",
+   "公差；容許誤差",
+   "The resistor has a tolerance of one percent.",
+   "B2"
+  ],
+  [
+   "offset",
+   "n.",
+   "偏移量；補償值",
+   "Add a 0.05 volt offset to correct the cable loss.",
+   "B2"
+  ],
+  [
+   "drift",
+   "n.",
+   "飄移",
+   "SPC charts show a slow drift in the fan speed.",
+   "B2"
+  ],
+  [
+   "noise",
+   "n.",
+   "雜訊",
+   "Long cables add noise to the measurement.",
+   "A2"
+  ],
+  [
+   "ground loop",
+   "n.",
+   "接地迴路",
+   "A ground loop caused noise on the oscilloscope.",
+   "C1"
+  ],
+  [
+   "traceable",
+   "adj.",
+   "可追溯的",
+   "Our reference standards are traceable to a national lab.",
+   "B2"
+  ],
+  [
+   "calibration certificate",
+   "n.",
+   "校正證書",
+   "Keep the calibration certificate with each instrument.",
+   "B2"
+  ],
+  [
+   "Tool Command Language",
+   "n.",
+   "Tcl 指令碼語言",
+   "Our test framework is written in Tcl.",
+   "B2",
+   "Tcl"
+  ],
+  [
+   "parse",
+   "v.",
+   "解析",
+   "The script parses the log and extracts the error code.",
+   "B2"
+  ],
+  [
+   "regular expression",
+   "n.",
+   "正規表示式",
+   "Use a regular expression to find the serial number in the log.",
+   "B2",
+   "regex"
+  ],
+  [
+   "variable",
+   "n.",
+   "變數",
+   "Store the port count in a variable.",
+   "B1"
+  ],
+  [
+   "function",
+   "n.",
+   "函式；功能",
+   "Write a function to read the temperature sensors.",
+   "B1"
+  ],
+  [
+   "procedure",
+   "n.",
+   "程序；（Tcl）proc",
+   "Each Tcl procedure handles one test item.",
+   "B2",
+   "proc"
+  ],
+  [
+   "library",
+   "n.",
+   "函式庫",
+   "Put common functions in a shared library.",
+   "B1"
+  ],
+  [
+   "framework",
+   "n.",
+   "框架",
+   "The test framework loads the DUT configuration file.",
+   "B2"
+  ],
+  [
+   "configuration file",
+   "n.",
+   "設定檔",
+   "Each product has its own configuration file.",
+   "B1"
+  ],
+  [
+   "parameter",
+   "n.",
+   "參數",
+   "Pass the port number as a parameter.",
+   "B1"
+  ],
+  [
+   "argument",
+   "n.",
+   "引數",
+   "The script takes the serial number as an argument.",
+   "B2"
+  ],
+  [
+   "return code",
+   "n.",
+   "回傳碼",
+   "A return code of zero means the test passed.",
+   "B2"
+  ],
+  [
+   "exception",
+   "n.",
+   "例外",
+   "Catch the exception and write it to the log.",
+   "B2"
+  ],
+  [
+   "timeout",
+   "n.",
+   "逾時",
+   "The ping test failed with a timeout after 30 seconds.",
+   "A2"
+  ],
+  [
+   "retry",
+   "v.",
+   "重試",
+   "The script retries the link test three times.",
+   "A2"
+  ],
+  [
+   "loop",
+   "n.",
+   "迴圈",
+   "The loop reads all 64 ports one by one.",
+   "B1"
+  ],
+  [
+   "hard-code",
+   "v.",
+   "寫死（在程式中）",
+   "Don't hard-code the IP address in the script.",
+   "B2"
+  ],
+  [
+   "refactor",
+   "v.",
+   "重構",
+   "We refactored the test script to remove duplicate code.",
+   "C1"
+  ],
+  [
+   "version control",
+   "n.",
+   "版本控制",
+   "Keep all test scripts under version control.",
+   "B1"
+  ],
+  [
+   "repository",
+   "n.",
+   "程式庫",
+   "Clone the repository to the test server.",
+   "B2",
+   "repo"
+  ],
+  [
+   "commit",
+   "v.",
+   "提交（程式變更）",
+   "Commit your changes with a clear message.",
+   "B2"
+  ],
+  [
+   "branch",
+   "n.",
+   "分支",
+   "Create a new branch for the EVT test changes.",
+   "B1"
+  ],
+  [
+   "merge",
+   "v.",
+   "合併",
+   "Merge the fix into the main branch after review.",
+   "B1"
+  ],
+  [
+   "pull request",
+   "n.",
+   "合併請求",
+   "Open a pull request so the team can review the change.",
+   "B2",
+   "PR"
+  ],
+  [
+   "code review",
+   "n.",
+   "程式碼審查",
+   "The code review found a wrong voltage limit.",
+   "B1"
+  ],
+  [
+   "continuous integration",
+   "n.",
+   "持續整合",
+   "CI runs the regression tests on every commit.",
+   "B2",
+   "CI"
+  ],
+  [
+   "pipeline",
+   "n.",
+   "管線；自動化流程",
+   "The Jenkins pipeline deploys the script to all testers.",
+   "B2"
+  ],
+  [
+   "build",
+   "n.",
+   "建置版本；試產梯次",
+   "The Jenkins build failed because of a syntax error.",
+   "B1"
+  ],
+  [
+   "deploy",
+   "v.",
+   "部署",
+   "Deploy the new test image to all stations tonight.",
+   "B2"
+  ],
+  [
+   "rollback",
+   "n.",
+   "還原至前一版",
+   "If the new script fails, do a rollback to version 1.4.",
+   "B2"
+  ],
+  [
+   "container",
+   "n.",
+   "容器",
+   "Each station runs the test tools inside a Docker container.",
+   "B2"
+  ],
+  [
+   "image",
+   "n.",
+   "映像檔",
+   "Build a new image after updating the drivers.",
+   "B2"
+  ],
+  [
+   "virtual machine",
+   "n.",
+   "虛擬機器",
+   "The test server runs four virtual machines.",
+   "B2",
+   "VM"
+  ],
+  [
+   "dashboard",
+   "n.",
+   "儀表板",
+   "The yield dashboard updates every five minutes.",
+   "B1"
+  ],
+  [
+   "automation",
+   "n.",
+   "自動化",
+   "Automation cut the manual test steps by half.",
+   "B1"
+  ],
+  [
+   "automate",
+   "v.",
+   "使自動化",
+   "We automated the label check with a camera.",
+   "B1"
+  ],
+  [
+   "manual",
+   "adj.",
+   "手動的；人工的",
+   "Manual testing takes too long for high volume.",
+   "A2"
+  ],
+  [
+   "semi-automatic",
+   "adj.",
+   "半自動的",
+   "The semi-automatic fixture still needs an operator to load boards.",
+   "B2"
+  ],
+  [
+   "robot arm",
+   "n.",
+   "機械手臂",
+   "A robot arm loads boards into the tester.",
+   "B1"
+  ],
+  [
+   "conveyor",
+   "n.",
+   "輸送帶",
+   "The conveyor carries units to the next station.",
+   "B1"
+  ],
+  [
+   "vision system",
+   "n.",
+   "視覺系統",
+   "The vision system checks the LED colors.",
+   "B2"
+  ],
+  [
+   "scheduled job",
+   "n.",
+   "排程工作",
+   "The scheduled job uploads logs every hour.",
+   "B1"
+  ],
+  [
+   "syntax error",
+   "n.",
+   "語法錯誤",
+   "A syntax error stopped the script at line 42.",
+   "B1"
+  ],
+  [
+   "bug",
+   "n.",
+   "程式錯誤；臭蟲",
+   "We found a bug in the fan speed calculation.",
+   "A2"
+  ],
+  [
+   "patch",
+   "n.",
+   "更新檔；補丁",
+   "Apply the patch before the next build.",
+   "B2"
+  ],
+  [
+   "release note",
+   "n.",
+   "版本說明",
+   "Read the release note before updating the tester software.",
+   "B1"
+  ],
+  [
+   "test case",
+   "n.",
+   "測試案例",
+   "Write a test case for each new feature.",
+   "B1"
+  ],
+  [
+   "unit test",
+   "n.",
+   "單元測試",
+   "Unit tests check each function in the test library.",
+   "B2"
+  ],
+  [
+   "mock",
+   "v.",
+   "模擬（替代物件）",
+   "We mock the instrument to test the script offline.",
+   "C1"
+  ],
+  [
+   "dry run",
+   "n.",
+   "預跑；演練",
+   "Do a dry run of the new script on the golden unit.",
+   "B2"
+  ],
+  [
+   "remote access",
+   "n.",
+   "遠端連線",
+   "Remote access lets engineers debug testers from the office.",
+   "B1"
+  ],
+  [
+   "secure shell",
+   "n.",
+   "安全殼層協定",
+   "Log in to the tester over SSH.",
+   "B2",
+   "SSH"
+  ],
+  [
+   "IP address",
+   "n.",
+   "IP 位址",
+   "Each tester has a fixed IP address.",
+   "A2"
+  ],
+  [
+   "timestamp",
+   "n.",
+   "時間戳記",
+   "Every line in the log has a timestamp.",
+   "B1"
+  ],
+  [
+   "checksum",
+   "n.",
+   "檢查碼",
+   "Verify the checksum of the firmware file before flashing.",
+   "B2"
+  ],
+  [
+   "database",
+   "n.",
+   "資料庫",
+   "Test results are saved to the database.",
+   "A2"
+  ],
+  [
+   "query",
+   "v.",
+   "查詢",
+   "Query the MES for the unit's test history.",
+   "B2"
+  ],
+  [
+   "upload",
+   "v.",
+   "上傳",
+   "The script uploads the result to the server.",
+   "A2"
+  ],
+  [
+   "manufacturing execution system",
+   "n.",
+   "製造執行系統",
+   "The MES blocks units that skipped a station.",
+   "B2",
+   "MES"
+  ],
+  [
+   "shop floor information system",
+   "n.",
+   "現場資訊系統",
+   "SFIS checks the route before each test starts.",
+   "C1",
+   "SFIS"
+  ],
+  [
+   "routing",
+   "n.",
+   "途程；站別流程",
+   "The routing sends failed units to the analysis station.",
+   "B2"
+  ],
+  [
+   "scan in",
+   "phr. v.",
+   "刷入（過站）",
+   "Scan in the unit before you start the test.",
+   "B1"
+  ],
+  [
+   "hold",
+   "n.",
+   "扣留；鎖定",
+   "Quality put a hold on the lot until the analysis is done.",
+   "B1"
+  ],
+  [
+   "quarantine",
+   "v.",
+   "隔離",
+   "Quarantine all units built with the bad capacitors.",
+   "B2"
+  ],
+  [
+   "lot",
+   "n.",
+   "批次；Lot",
+   "Lot 2315 failed the ORT sampling.",
+   "B1"
+  ],
+  [
+   "date code",
+   "n.",
+   "製造日期碼",
+   "Record the date code of the failed component.",
+   "B2"
+  ],
+  [
+   "key part",
+   "n.",
+   "關鍵零件",
+   "Scan every key part into the MES during assembly.",
+   "B1"
+  ],
+  [
+   "genealogy",
+   "n.",
+   "產品組成履歷",
+   "The genealogy shows which CPU went into each server.",
+   "C2"
+  ],
+  [
+   "data collection",
+   "n.",
+   "資料收集",
+   "Automatic data collection removes typing errors.",
+   "B1"
+  ],
+  [
+   "test history",
+   "n.",
+   "測試履歷",
+   "Check the test history before you retest the unit.",
+   "A2"
+  ],
+  [
+   "first pass yield",
+   "n.",
+   "首次通過率",
+   "First pass yield improved to 97 percent this week.",
+   "B2",
+   "FPY"
+  ],
+  [
+   "rolled throughput yield",
+   "n.",
+   "直通率",
+   "The RTY across all six stations is 89 percent.",
+   "C1",
+   "RTY"
+  ],
+  [
+   "parts per million",
+   "n.",
+   "百萬分之一（不良率單位）",
+   "The customer target is below 200 ppm.",
+   "B2",
+   "ppm"
+  ],
+  [
+   "failure rate",
+   "n.",
+   "失效率；不良率",
+   "The failure rate of the fan doubled last month.",
+   "B1"
+  ],
+  [
+   "fallout",
+   "n.",
+   "（測試）不良品數",
+   "Most of the fallout comes from the PCIe test.",
+   "C1"
+  ],
+  [
+   "Pareto chart",
+   "n.",
+   "柏拉圖",
+   "The Pareto chart shows the top five failure modes.",
+   "B2"
+  ],
+  [
+   "failure mode",
+   "n.",
+   "失效模式",
+   "Fan noise is the top failure mode this month.",
+   "B1"
+  ],
+  [
+   "control chart",
+   "n.",
+   "管制圖",
+   "The control chart shows two points above the limit.",
+   "B2"
+  ],
+  [
+   "control limit",
+   "n.",
+   "管制界限",
+   "Control limits come from process data, not from specs.",
+   "C1"
+  ],
+  [
+   "process capability index",
+   "n.",
+   "製程能力指標",
+   "The Cpk for the 12V rail is 1.8.",
+   "C1",
+   "Cpk"
+  ],
+  [
+   "standard deviation",
+   "n.",
+   "標準差",
+   "A smaller standard deviation means a more stable process.",
+   "B2"
+  ],
+  [
+   "mean",
+   "n.",
+   "平均值",
+   "The mean fan speed was 8,200 rpm.",
+   "B1"
+  ],
+  [
+   "distribution",
+   "n.",
+   "分布",
+   "The distribution of the test time has two peaks.",
+   "B2"
+  ],
+  [
+   "outlier",
+   "n.",
+   "離群值",
+   "Remove the outlier before you calculate the mean.",
+   "B2"
+  ],
+  [
+   "histogram",
+   "n.",
+   "直方圖",
+   "Plot a histogram of the voltage readings.",
+   "B2"
+  ],
+  [
+   "trend",
+   "n.",
+   "趨勢",
+   "The trend shows yield dropping since Monday.",
+   "A2"
+  ],
+  [
+   "sample size",
+   "n.",
+   "樣本數",
+   "A sample size of five is too small for a decision.",
+   "B1"
+  ],
+  [
+   "confidence level",
+   "n.",
+   "信賴水準",
+   "We need a 90 percent confidence level for the reliability claim.",
+   "B2"
+  ],
+  [
+   "mean time between failures",
+   "n.",
+   "平均故障間隔",
+   "The MTBF target for the power supply is 200,000 hours.",
+   "C1",
+   "MTBF"
+  ],
+  [
+   "bathtub curve",
+   "n.",
+   "浴缸曲線",
+   "Burn-in removes failures at the start of the bathtub curve.",
+   "C2"
+  ],
+  [
+   "infant mortality",
+   "n.",
+   "早期失效",
+   "Burn-in screens out infant mortality failures.",
+   "C1"
+  ],
+  [
+   "escape",
+   "n.",
+   "漏測；不良流出",
+   "A test escape let a bad unit reach the customer.",
+   "C1"
+  ],
+  [
+   "dead on arrival",
+   "n.",
+   "到貨即故障",
+   "The customer reported two DOA units this week.",
+   "B2",
+   "DOA"
+  ],
+  [
+   "field failure",
+   "n.",
+   "客戶端失效；市場不良",
+   "Field failures cost ten times more than factory failures.",
+   "B2"
+  ],
+  [
+   "no fault found",
+   "n.",
+   "未發現故障",
+   "Forty percent of the returns were NFF.",
+   "B2",
+   "NFF"
+  ],
+  [
+   "could not duplicate",
+   "n.",
+   "無法重現",
+   "The analysis center marked the unit as CND.",
+   "C1",
+   "CND"
+  ],
+  [
+   "new product introduction",
+   "n.",
+   "新產品導入",
+   "NPI meetings happen every Tuesday.",
+   "B2",
+   "NPI"
+  ],
+  [
+   "engineering verification test",
+   "n.",
+   "工程驗證測試",
+   "We found three design bugs during EVT.",
+   "B2",
+   "EVT"
+  ],
+  [
+   "design verification test",
+   "n.",
+   "設計驗證測試",
+   "DVT includes reliability and safety tests.",
+   "B2",
+   "DVT"
+  ],
+  [
+   "production verification test",
+   "n.",
+   "生產驗證測試",
+   "PVT proves the line can build at full speed.",
+   "B2",
+   "PVT"
+  ],
+  [
+   "pilot run",
+   "n.",
+   "試產",
+   "The pilot run built 50 units on the real line.",
+   "B1"
+  ],
+  [
+   "build plan",
+   "n.",
+   "試產計畫",
+   "The build plan shows 200 units for DVT.",
+   "B2"
+  ],
+  [
+   "design for testability",
+   "n.",
+   "可測試性設計",
+   "The DFT review asked for more test points on the board.",
+   "C1",
+   "DFT"
+  ],
+  [
+   "design for manufacturability",
+   "n.",
+   "可製造性設計",
+   "The DFM report flagged parts too close to the board edge.",
+   "C1",
+   "DFM"
+  ],
+  [
+   "test strategy",
+   "n.",
+   "測試策略",
+   "Our test strategy moves most checks to ICT.",
+   "B2"
+  ],
+  [
+   "milestone",
+   "n.",
+   "里程碑",
+   "PVT exit is the next milestone.",
+   "B2"
+  ],
+  [
+   "exit criteria",
+   "n.",
+   "出關條件",
+   "DVT exit criteria include 95 percent yield.",
+   "B2"
+  ],
+  [
+   "sign-off",
+   "n.",
+   "簽核；核准",
+   "We need the customer's sign-off before mass production.",
+   "B2"
+  ],
+  [
+   "schedule",
+   "n.",
+   "時程",
+   "The new fixture is behind schedule.",
+   "A2"
+  ],
+  [
+   "lead time",
+   "n.",
+   "交期",
+   "The lead time for a new fixture is six weeks.",
+   "B1"
+  ],
+  [
+   "prototype",
+   "n.",
+   "原型機；樣品",
+   "The first prototypes arrive next week.",
+   "B1"
+  ],
+  [
+   "sample",
+   "n.",
+   "樣品",
+   "Send ten samples to the customer for validation.",
+   "A2"
+  ],
+  [
+   "validation",
+   "n.",
+   "確效；驗證",
+   "Fixture validation must finish before PVT.",
+   "B2"
+  ],
+  [
+   "qualification",
+   "n.",
+   "認證；（零件）承認",
+   "The new fan is still in qualification.",
+   "B2"
+  ],
+  [
+   "lessons learned",
+   "n.",
+   "經驗教訓",
+   "Share the lessons learned from EVT with the whole team.",
+   "B2"
+  ],
+  [
+   "kick-off meeting",
+   "n.",
+   "專案啟動會議",
+   "The NPI kick-off meeting is on Monday.",
+   "B1"
+  ],
+  [
+   "test requirement",
+   "n.",
+   "測試需求",
+   "The customer added a new test requirement for the optical ports.",
+   "B1"
+  ],
+  [
+   "specification",
+   "n.",
+   "規格（書）",
+   "Check the specification for the allowed voltage range.",
+   "B1",
+   "spec"
+  ],
+  [
+   "tooling",
+   "n.",
+   "工裝治具（統稱）",
+   "Tooling cost for the new product is 40,000 dollars.",
+   "C1"
+  ],
+  [
+   "failure symptom",
+   "n.",
+   "失效症狀",
+   "Write the failure symptom clearly in the analysis log.",
+   "B2"
+  ],
+  [
+   "reproduce",
+   "v.",
+   "重現",
+   "We could not reproduce the failure on the bench.",
+   "B1"
+  ],
+  [
+   "isolate",
+   "v.",
+   "隔離；找出故障範圍",
+   "Swap the cards to isolate the failure.",
+   "B2"
+  ],
+  [
+   "swap",
+   "v.",
+   "交換；對調",
+   "Swap the memory modules between slots A and B.",
+   "B1"
+  ],
+  [
+   "troubleshoot",
+   "v.",
+   "故障排除",
+   "Troubleshoot the fan error before replacing the board.",
+   "B1"
+  ],
+  [
+   "replace",
+   "v.",
+   "更換",
+   "Replace the faulty power supply with a new one.",
+   "A2"
+  ],
+  [
+   "faulty",
+   "adj.",
+   "故障的；有缺陷的",
+   "The faulty cable caused the link errors.",
+   "B1"
+  ],
+  [
+   "open circuit",
+   "n.",
+   "開路",
+   "ICT detected an open circuit on the reset line.",
+   "B2"
+  ],
+  [
+   "short circuit",
+   "n.",
+   "短路",
+   "A short circuit burned the fuse.",
+   "B1"
+  ],
+  [
+   "cross-section",
+   "n.",
+   "切片（分析）",
+   "The lab did a cross-section of the BGA joint.",
+   "C1"
+  ],
+  [
+   "dye and pry",
+   "n.",
+   "染色拉拔試驗",
+   "Dye and pry showed cracks under four solder balls.",
+   "C2"
+  ],
+  [
+   "scanning electron microscope",
+   "n.",
+   "掃描式電子顯微鏡",
+   "The SEM image shows a crack in the copper trace.",
+   "C1",
+   "SEM"
+  ],
+  [
+   "fishbone diagram",
+   "n.",
+   "魚骨圖",
+   "Use a fishbone diagram to list possible causes.",
+   "B2"
+  ],
+  [
+   "five whys",
+   "n.",
+   "五個為什麼分析法",
+   "Use the five whys to find the real root cause.",
+   "B2"
+  ],
+  [
+   "8D report",
+   "n.",
+   "8D 問題解決報告",
+   "The customer asked for an 8D report within two weeks.",
+   "B2"
+  ],
+  [
+   "containment",
+   "n.",
+   "圍堵措施",
+   "Containment includes screening all units in the warehouse.",
+   "B2"
+  ],
+  [
+   "preventive action",
+   "n.",
+   "預防措施",
+   "The preventive action updates the fixture checklist.",
+   "B2"
+  ],
+  [
+   "corrective and preventive action",
+   "n.",
+   "矯正與預防措施",
+   "Close the CAPA before the customer audit.",
+   "C1",
+   "CAPA"
+  ],
+  [
+   "failure mode and effects analysis",
+   "n.",
+   "失效模式與效應分析",
+   "The process FMEA lists the risks of each station.",
+   "C1",
+   "FMEA"
+  ],
+  [
+   "risk priority number",
+   "n.",
+   "風險優先數",
+   "Fix the items with the highest RPN first.",
+   "C2",
+   "RPN"
+  ],
+  [
+   "nonconforming",
+   "adj.",
+   "不符合規格的",
+   "Put nonconforming parts in the red bin.",
+   "C1"
+  ],
+  [
+   "material review board",
+   "n.",
+   "物料審查委員會",
+   "The MRB decided to scrap the damaged boards.",
+   "C1",
+   "MRB"
+  ],
+  [
+   "scrap",
+   "v.",
+   "報廢",
+   "We scrapped twelve boards with burnt components.",
+   "B1"
+  ],
+  [
+   "use as is",
+   "phr.",
+   "照原樣使用；特採允收",
+   "The customer agreed to use as is for the scratched covers.",
+   "C1"
+  ],
+  [
+   "audit",
+   "n.",
+   "稽核",
+   "The customer audit is scheduled for next Thursday.",
+   "B1"
+  ],
+  [
+   "finding",
+   "n.",
+   "稽核發現；缺失",
+   "The audit had two major findings on ESD control.",
+   "B2"
+  ],
+  [
+   "continuous improvement",
+   "n.",
+   "持續改善",
+   "Continuous improvement is part of every team goal.",
+   "B2"
+  ],
+  [
+   "kaizen",
+   "n.",
+   "改善活動",
+   "The kaizen event cut cable assembly time by 20 percent.",
+   "C1"
+  ],
+  [
+   "poka-yoke",
+   "n.",
+   "防呆",
+   "Add a poka-yoke so the board fits only one way.",
+   "C1"
+  ],
+  [
+   "foolproof",
+   "adj.",
+   "防呆的；萬無一失的",
+   "The new connector design is foolproof.",
+   "B2"
+  ],
+  [
+   "Six Sigma",
+   "n.",
+   "六標準差",
+   "Our team uses Six Sigma tools to reduce variation.",
+   "C1"
+  ],
+  [
+   "variation",
+   "n.",
+   "變異",
+   "Reduce the variation between fixtures.",
+   "B2"
+  ],
+  [
+   "quality assurance",
+   "n.",
+   "品質保證",
+   "QA must approve the new test limits.",
+   "B1",
+   "QA"
+  ],
+  [
+   "escalate",
+   "v.",
+   "上報；升級處理",
+   "Escalate the issue to the customer if yield stays below 90 percent.",
+   "B2"
+  ],
+  [
+   "workaround",
+   "n.",
+   "暫時解法",
+   "The workaround is to retest at a lower speed.",
+   "B1"
+  ],
+  [
+   "permanent fix",
+   "n.",
+   "永久對策",
+   "The permanent fix is a new fixture design.",
+   "B2"
+  ],
+  [
+   "interim",
+   "adj.",
+   "暫時的；過渡的",
+   "We sent an interim report while the analysis continues.",
+   "B2"
+  ],
+  [
+   "action item",
+   "n.",
+   "待辦事項",
+   "Each action item needs an owner and a due date.",
+   "B1"
+  ],
+  [
+   "owner",
+   "n.",
+   "負責人",
+   "Who is the owner of the fixture issue?",
+   "A2"
+  ],
+  [
+   "due date",
+   "n.",
+   "截止日",
+   "The due date for the 8D report is Friday.",
+   "A2"
+  ],
+  [
+   "personal protective equipment",
+   "n.",
+   "個人防護裝備",
+   "Wear PPE when you work in the hi-pot area.",
+   "B2",
+   "PPE"
+  ],
+  [
+   "safety glasses",
+   "n.",
+   "護目鏡",
+   "Safety glasses are required near the soldering station.",
+   "A2"
+  ],
+  [
+   "lockout/tagout",
+   "n.",
+   "上鎖掛牌",
+   "Follow lockout/tagout before opening the machine.",
+   "C1",
+   "LOTO"
+  ],
+  [
+   "emergency stop",
+   "n.",
+   "緊急停止按鈕",
+   "Press the emergency stop if the robot moves unexpectedly.",
+   "B1",
+   "E-stop"
+  ],
+  [
+   "interlock",
+   "n.",
+   "安全連鎖裝置",
+   "The door interlock cuts the high voltage when opened.",
+   "C1"
+  ],
+  [
+   "high voltage",
+   "n.",
+   "高壓電",
+   "Only trained staff can work on high voltage testers.",
+   "A2"
+  ],
+  [
+   "hazard",
+   "n.",
+   "危害；危險源",
+   "Loose cables on the floor are a trip hazard.",
+   "B2"
+  ],
+  [
+   "fire extinguisher",
+   "n.",
+   "滅火器",
+   "Check the fire extinguisher pressure every month.",
+   "B1"
+  ],
+  [
+   "fume extractor",
+   "n.",
+   "排煙機",
+   "Turn on the fume extractor before soldering.",
+   "B2"
+  ],
+  [
+   "5S",
+   "n.",
+   "5S 整理整頓",
+   "Our 5S audit score improved after the cleanup.",
+   "B1"
+  ],
+  [
+   "housekeeping",
+   "n.",
+   "環境整理",
+   "Good housekeeping prevents lost parts.",
+   "B2"
+  ],
+  [
+   "headcount",
+   "n.",
+   "人力；人數",
+   "We need four more headcount for the night shift.",
+   "B1"
+  ],
+  [
+   "overtime",
+   "n.",
+   "加班",
+   "The team worked overtime to meet the shipment.",
+   "A2"
+  ],
+  [
+   "training",
+   "n.",
+   "教育訓練",
+   "New operators need two days of training.",
+   "A2"
+  ],
+  [
+   "certification",
+   "n.",
+   "認證；上崗資格",
+   "Only operators with certification can run the hi-pot test.",
+   "B2"
+  ],
+  [
+   "skill matrix",
+   "n.",
+   "技能矩陣",
+   "Update the skill matrix after each training.",
+   "B2"
+  ],
+  [
+   "line leader",
+   "n.",
+   "線長",
+   "Ask the line leader before changing the station order.",
+   "A2"
+  ],
+  [
+   "supervisor",
+   "n.",
+   "主管；領班",
+   "The supervisor signs the daily production report.",
+   "A2"
+  ],
+  [
+   "daily output",
+   "n.",
+   "日產量",
+   "Daily output reached 800 units yesterday.",
+   "A2"
+  ],
+  [
+   "production schedule",
+   "n.",
+   "生產排程",
+   "The production schedule changed because of the shortage.",
+   "B1"
+  ],
+  [
+   "forecast",
+   "n.",
+   "預測",
+   "The customer forecast for Q2 is 20,000 units.",
+   "B1"
+  ],
+  [
+   "shipment",
+   "n.",
+   "出貨",
+   "The shipment leaves the factory on Friday.",
+   "A2"
+  ],
+  [
+   "warehouse",
+   "n.",
+   "倉庫",
+   "Move the finished goods to the warehouse.",
+   "A2"
+  ],
+  [
+   "finished goods",
+   "n.",
+   "成品",
+   "Finished goods must have a passing OQC record.",
+   "B1",
+   "FG"
+  ],
+  [
+   "inventory",
+   "n.",
+   "庫存；盤點",
+   "Check the inventory of spare fixtures every month.",
+   "B1"
+  ],
+  [
+   "key performance indicator",
+   "n.",
+   "關鍵績效指標",
+   "First pass yield is our main KPI.",
+   "B2",
+   "KPI"
+  ],
+  [
+   "root cause analysis",
+   "n.",
+   "根本原因分析",
+   "The RCA showed that the fixture was not grounded.",
+   "B2",
+   "RCA"
+  ],
+  [
+   "lean manufacturing",
+   "n.",
+   "精實生產",
+   "Lean manufacturing helped us reduce WIP.",
+   "C1"
+  ],
+  [
+   "ergonomics",
+   "n.",
+   "人因工程",
+   "Better ergonomics reduced operator fatigue.",
+   "C1"
+  ],
+  [
+   "humidity",
+   "n.",
+   "濕度",
+   "Keep the humidity between 40 and 60 percent.",
+   "B1"
+  ],
+  [
+   "grounding",
+   "n.",
+   "接地",
+   "Check the grounding of each workbench every week.",
+   "B2"
+  ],
+  [
+   "ESD-safe",
+   "adj.",
+   "防靜電的",
+   "Use only ESD-safe trays for boards.",
+   "B2"
+  ],
+  [
+   "ionizer",
+   "n.",
+   "離子風扇",
+   "Turn on the ionizer at the packing station.",
+   "C1"
+  ],
+  [
+   "near miss",
+   "n.",
+   "虛驚事件",
+   "Report every near miss to the safety team.",
+   "B2"
+  ],
+  [
+   "incident report",
+   "n.",
+   "事故報告",
+   "File an incident report after any injury on the line.",
+   "B1"
+  ],
+  [
+   "tray",
+   "n.",
+   "托盤；料盤",
+   "Put the tested boards back in the tray.",
+   "A2"
+  ],
+  [
+   "cart",
+   "n.",
+   "推車",
+   "Move the units to burn-in on the cart.",
+   "A2"
+  ],
+  [
+   "bin",
+   "n.",
+   "料盒；分類箱",
+   "Put failed boards in the red bin.",
+   "A2"
+  ],
+  [
+   "tag",
+   "v.",
+   "貼標；標記",
+   "Tag the failed unit with the error code.",
+   "A2"
+  ],
+  [
+   "technician",
+   "n.",
+   "技術員",
+   "The technician replaced the broken pogo pins.",
+   "A2"
+  ],
+  [
+   "test engineer",
+   "n.",
+   "測試工程師",
+   "The test engineer updated the limits.",
+   "A2"
+  ],
+  [
+   "process engineer",
+   "n.",
+   "製程工程師",
+   "The process engineer adjusted the reflow profile.",
+   "B1"
+  ],
+  [
+   "quality engineer",
+   "n.",
+   "品保工程師",
+   "The quality engineer wrote the 8D report.",
+   "B1"
+  ],
+  [
+   "product engineer",
+   "n.",
+   "產品工程師",
+   "The product engineer owns the BOM changes.",
+   "B1"
+  ],
+  [
+   "customer complaint",
+   "n.",
+   "客訴",
+   "We received a customer complaint about loose screws.",
+   "B1"
+  ],
+  [
+   "warranty",
+   "n.",
+   "保固",
+   "The unit is still under warranty.",
+   "B1"
+  ],
+  [
+   "rack integration",
+   "n.",
+   "機櫃整合",
+   "Rack integration includes cabling, power and network setup.",
+   "C1"
+  ],
+  [
+   "rack-level test",
+   "n.",
+   "機櫃層級測試",
+   "The rack-level test checks all 32 servers together.",
+   "B2"
+  ],
+  [
+   "power distribution unit",
+   "n.",
+   "電源分配單元",
+   "Connect each server to both PDUs.",
+   "B2",
+   "PDU"
+  ],
+  [
+   "cabling",
+   "n.",
+   "佈線",
+   "Wrong cabling caused the network test to fail.",
+   "B1"
+  ],
+  [
+   "airflow",
+   "n.",
+   "氣流",
+   "Blocked airflow raised the CPU temperature.",
+   "B1"
+  ],
+  [
+   "temperature sensor",
+   "n.",
+   "溫度感測器",
+   "The temperature sensor reads 85 degrees under load.",
+   "A2"
+  ],
+  [
+   "overheating",
+   "n.",
+   "過熱",
+   "Overheating caused the switch to shut down.",
+   "B1"
+  ],
+  [
+   "thermal throttling",
+   "n.",
+   "過熱降頻",
+   "Thermal throttling lowered the GPU clock during the stress test.",
+   "B2"
+  ],
+  [
+   "voltage rail",
+   "n.",
+   "電壓軌",
+   "Measure every voltage rail during the power test.",
+   "B2"
+  ],
+  [
+   "ripple",
+   "n.",
+   "漣波",
+   "The ripple on the 3.3V rail is 80 millivolts.",
+   "C1"
+  ],
+  [
+   "current",
+   "n.",
+   "電流",
+   "The current draw is higher than normal.",
+   "A2"
+  ],
+  [
+   "power consumption",
+   "n.",
+   "功耗",
+   "Record the power consumption at idle and full load.",
+   "B1"
+  ],
+  [
+   "accelerator card",
+   "n.",
+   "加速卡",
+   "Each accelerator card runs a two-hour stress test.",
+   "B2"
+  ],
+  [
+   "Peripheral Component Interconnect Express",
+   "n.",
+   "PCIe 高速介面",
+   "The PCIe link dropped from x16 to x8.",
+   "C1",
+   "PCIe"
+  ],
+  [
+   "lane",
+   "n.",
+   "通道（傳輸）",
+   "Lane 5 shows a high error count.",
+   "B2"
+  ],
+  [
+   "link speed",
+   "n.",
+   "連結速率",
+   "Check the link speed after the card boots.",
+   "B1"
+  ],
+  [
+   "negotiate",
+   "v.",
+   "協商（速率）",
+   "The port negotiated 100G instead of 400G.",
+   "C1"
+  ],
+  [
+   "port",
+   "n.",
+   "連接埠",
+   "Port 12 failed the traffic test.",
+   "A2"
+  ],
+  [
+   "transceiver",
+   "n.",
+   "收發器",
+   "Replace the transceiver if the optical power is low.",
+   "C1"
+  ],
+  [
+   "optical power",
+   "n.",
+   "光功率",
+   "The optical power on lane 2 is below the limit.",
+   "C1"
+  ],
+  [
+   "inspect",
+   "v.",
+   "檢查；檢驗",
+   "Inspect the connector pins for damage.",
+   "B1"
+  ],
+  [
+   "verify",
+   "v.",
+   "驗證；確認",
+   "Verify the firmware version before shipping.",
+   "B1"
+  ],
+  [
+   "measure",
+   "v.",
+   "量測",
+   "Measure the fan current at full speed.",
+   "A2"
+  ],
+  [
+   "record",
+   "v.",
+   "記錄",
+   "Record the result on the traveler.",
+   "A2"
+  ],
+  [
+   "traveler",
+   "n.",
+   "流程卡；隨件單",
+   "The traveler follows the unit through every station.",
+   "C1"
+  ],
+  [
+   "checklist",
+   "n.",
+   "檢查表",
+   "Follow the daily fixture checklist.",
+   "A2"
+  ],
+  [
+   "approve",
+   "v.",
+   "核准",
+   "The manager approved the new test limit.",
+   "A2"
+  ],
+  [
+   "reject",
+   "v.",
+   "拒收；判退",
+   "OQC rejected 15 units for label errors.",
+   "B1"
+  ],
+  [
+   "recurrence",
+   "n.",
+   "再發",
+   "Add a test step to prevent recurrence.",
+   "B2"
+  ],
+  [
+   "screening",
+   "n.",
+   "篩選；全檢",
+   "We started 100 percent screening of the fans.",
+   "B2"
+  ],
+  [
+   "out of spec",
+   "phr.",
+   "超出規格",
+   "Three readings were out of spec.",
+   "B1"
+  ],
+  [
+   "within spec",
+   "phr.",
+   "在規格內",
+   "All readings are within spec now.",
+   "B1"
+  ],
+  [
+   "marginal",
+   "adj.",
+   "臨界的；接近邊界的",
+   "Marginal units pass at room temperature but fail when hot.",
+   "C1"
+  ],
+  [
+   "guard band",
+   "n.",
+   "保護帶；規格收緊餘量",
+   "We added a guard band to cover meter uncertainty.",
+   "C2"
+  ],
+  [
+   "uncertainty",
+   "n.",
+   "（量測）不確定度",
+   "Measurement uncertainty must be smaller than the tolerance.",
+   "C1"
+  ],
+  [
+   "sanity check",
+   "n.",
+   "合理性檢查",
+   "Do a sanity check on the data before sending the report.",
+   "B1"
+  ],
+  [
+   "verbose",
+   "adj.",
+   "詳細輸出的",
+   "Turn on verbose mode to see each command.",
+   "B2"
+  ],
+  [
+   "command line",
+   "n.",
+   "命令列",
+   "Run the test from the command line with the debug option.",
+   "B1"
+  ],
+  [
+   "shell script",
+   "n.",
+   "Shell 腳本",
+   "A shell script starts all test processes.",
+   "B2"
+  ],
+  [
+   "environment variable",
+   "n.",
+   "環境變數",
+   "Set the environment variable for the station ID.",
+   "B2"
+  ],
+  [
+   "path",
+   "n.",
+   "路徑",
+   "The log path is wrong in the config file.",
+   "A2"
+  ],
+  [
+   "permission",
+   "n.",
+   "權限",
+   "The script failed because of a file permission error.",
+   "B1"
+  ],
+  [
+   "driver",
+   "n.",
+   "驅動程式",
+   "Install the latest network driver on the tester.",
+   "B1"
+  ],
+  [
+   "operating system",
+   "n.",
+   "作業系統",
+   "The test OS is a minimal Linux build.",
+   "A2",
+   "OS"
+  ],
+  [
+   "compile",
+   "v.",
+   "編譯",
+   "Compile the tool before you copy it to the tester.",
+   "B1"
+  ],
+  [
+   "binary",
+   "n.",
+   "執行檔；二進位檔",
+   "Copy the binary to the tools folder on each tester.",
+   "B2"
+  ],
+  [
+   "application programming interface",
+   "n.",
+   "應用程式介面",
+   "The MES API returns the unit's route.",
+   "B2",
+   "API"
+  ],
+  [
+   "alarm",
+   "n.",
+   "警報",
+   "The tester raises an alarm if yield drops below 90 percent.",
+   "A2"
+  ],
+  [
+   "notification",
+   "n.",
+   "通知",
+   "Jenkins sends a notification when a build fails.",
+   "B1"
+  ],
+  [
+   "trigger",
+   "v.",
+   "觸發",
+   "Every commit triggers a regression run.",
+   "B2"
+  ]
+ ],
+ "listening": [
+  {
+   "title": "FCT 良率下降檢討會議",
+   "type": "meeting",
+   "cefr": "B1",
+   "speakers": {
+    "A": "Kevin, test engineer",
+    "B": "Lisa, quality engineer",
+    "C": "Tom, production supervisor"
+   },
+   "lines": [
+    [
+     "B",
+     "Let's start. First pass yield at FCT dropped from 97 to 91 percent this week. Kevin, what do the logs show?"
+    ],
+    [
+     "A",
+     "Most of the fallout is on fixture 3. The failures are contact errors on the 12V rail, and they pass on retest."
+    ],
+    [
+     "B",
+     "So these are false failures, not real defects?"
+    ],
+    [
+     "A",
+     "I think so. The pogo pins on fixture 3 have about 60,000 cycles. Our limit is 50,000, so they are worn out."
+    ],
+    [
+     "C",
+     "That fixture was due for preventive maintenance last Friday, but we skipped it because of the shipment."
+    ],
+    [
+     "B",
+     "Okay. Tom, can you stop fixture 3 today and replace the pins?"
+    ],
+    [
+     "C",
+     "Yes. We can move the load to fixtures 1 and 2 for four hours. Throughput will drop a little, but it's fine."
+    ],
+    [
+     "A",
+     "After the change, I'll run the golden unit ten times to check repeatability before we release it."
+    ],
+    [
+     "B",
+     "Good. Also, I want the MES to track pin cycles, so we don't miss maintenance again."
+    ],
+    [
+     "A",
+     "I can add a counter to the test script and upload it to the MES. I'll have it ready by Thursday."
+    ],
+    [
+     "B",
+     "Great. Let's review the yield again on Friday."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "What was the first pass yield at FCT this week?",
+     "opts": [
+      "97 percent",
+      "60 percent",
+      "91 percent",
+      "50 percent"
+     ],
+     "a": 2,
+     "why": "Lisa 一開始就說 FCT 首次通過率從 97% 掉到 91%。"
+    },
+    {
+     "q": "Why does Kevin think the failures are false failures?",
+     "opts": [
+      "The units pass when they are retested.",
+      "The customer found no defects.",
+      "The 12V rail is out of spec.",
+      "The fixture is brand new."
+     ],
+     "a": 0,
+     "why": "Kevin 說這些失敗是接觸不良，而且重測後就通過，所以判斷是誤判失敗。"
+    },
+    {
+     "q": "Why was the preventive maintenance missed?",
+     "opts": [
+      "The pogo pins were out of stock.",
+      "The team was busy with a shipment.",
+      "Kevin forgot to schedule it.",
+      "The MES did not send an alarm."
+     ],
+     "a": 1,
+     "why": "Tom 說因為要趕出貨，上週五的預防保養被跳過了。"
+    },
+    {
+     "q": "What will Kevin do after the pins are replaced?",
+     "opts": [
+      "Ship the units on hold.",
+      "Move the load to fixture 3.",
+      "Write an 8D report for the customer.",
+      "Test the golden unit ten times."
+     ],
+     "a": 3,
+     "why": "Kevin 說換完探針後會用標準機跑十次，確認重複性再放行。"
+    },
+    {
+     "q": "What will Kevin add by Thursday?",
+     "opts": [
+      "A new fixture design",
+      "A pin cycle counter in the test script",
+      "A second shift for maintenance",
+      "A new test limit for the 12V rail"
+     ],
+     "a": 1,
+     "why": "Kevin 會在測試腳本加入探針次數計數器並上傳到 MES，週四前完成。"
+    }
+   ]
+  },
+  {
+   "title": "客戶來電確認出貨暫停",
+   "type": "phone",
+   "cefr": "B2",
+   "speakers": {
+    "A": "Rachel, customer program manager",
+    "B": "Jason, test engineering lead"
+   },
+   "lines": [
+    [
+     "A",
+     "Hi Jason, it's Rachel. I saw that lot 2315 is on hold in your system. Can you tell me what happened?"
+    ],
+    [
+     "B",
+     "Sure. Two units failed the ongoing reliability test yesterday. Both showed PCIe link errors after thermal cycling."
+    ],
+    [
+     "A",
+     "Is it a design issue, or something on the line?"
+    ],
+    [
+     "B",
+     "We don't know yet. The units passed every station before ORT, so we're treating it as a possible test escape."
+    ],
+    [
+     "A",
+     "How many units are in that lot?"
+    ],
+    [
+     "B",
+     "Four hundred and eighty. We've quarantined all of them, and we're screening them with a longer link test at 45 degrees."
+    ],
+    [
+     "A",
+     "When will the screening finish? We have a shipment planned for Friday."
+    ],
+    [
+     "B",
+     "The screening takes about six hours per rack, so it should finish by Thursday noon. I'll send you an interim report tomorrow."
+    ],
+    [
+     "A",
+     "Okay. And the two failed units?"
+    ],
+    [
+     "B",
+     "They're going to the lab for X-ray and cross-section. We suspect a cracked solder joint under the PCIe switch."
+    ],
+    [
+     "A",
+     "If the root cause is on the board, I'll need an 8D report."
+    ],
+    [
+     "B",
+     "Of course. You'll get the D3 containment actions on Thursday and the full report within two weeks."
+    ],
+    [
+     "A",
+     "Thanks, Jason. Please call me if Friday's shipment is at risk."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Why is lot 2315 on hold?",
+     "opts": [
+      "The customer changed the order.",
+      "Two units failed the ongoing reliability test.",
+      "The MES lost the test history.",
+      "The labels were printed with errors."
+     ],
+     "a": 1,
+     "why": "Jason 說有兩台在 ORT 持續可靠度測試失敗，所以這個批次被扣住。"
+    },
+    {
+     "q": "What is Jason doing with the 480 units?",
+     "opts": [
+      "Shipping them on Friday without testing",
+      "Scrapping them",
+      "Screening them with a longer link test",
+      "Returning them to the supplier"
+     ],
+     "a": 2,
+     "why": "他說已把 480 台全部隔離，並用 45 度、時間較長的連結測試進行篩選。"
+    },
+    {
+     "q": "When should the screening finish?",
+     "opts": [
+      "Tomorrow morning",
+      "Friday noon",
+      "In two weeks",
+      "Thursday noon"
+     ],
+     "a": 3,
+     "why": "每個機櫃約需 6 小時，Jason 預估週四中午完成。"
+    },
+    {
+     "q": "What does Jason suspect is the cause?",
+     "opts": [
+      "A cracked solder joint",
+      "A wrong test limit",
+      "A bad firmware image",
+      "A loose power cable"
+     ],
+     "a": 0,
+     "why": "他說懷疑是 PCIe switch 底下的焊點裂開，要送 X 光和切片分析。"
+    },
+    {
+     "q": "What will Rachel receive on Thursday?",
+     "opts": [
+      "The full 8D report",
+      "The containment actions",
+      "A new shipment schedule from her team",
+      "The cross-section images"
+     ],
+     "a": 1,
+     "why": "Jason 說週四會先提供 D3 圍堵措施，完整 8D 報告兩週內給。"
+    }
+   ]
+  },
+  {
+   "title": "新產品測試策略成果簡報",
+   "type": "presentation",
+   "cefr": "B2",
+   "speakers": {
+    "A": "Daniel, test engineering manager"
+   },
+   "lines": [
+    [
+     "A",
+     "Good morning, everyone. Today I'll share the test results for the new accelerator card, from EVT to PVT."
+    ],
+    [
+     "A",
+     "In EVT, we built 40 units. We found three design bugs, and the DFT review added twelve test points for ICT."
+    ],
+    [
+     "A",
+     "Those test points helped a lot. In DVT, ICT caught most solder defects early, so FCT fallout dropped by half."
+    ],
+    [
+     "A",
+     "Our biggest problem in DVT was cycle time. FCT took 14 minutes per card, but our takt time is only 8 minutes."
+    ],
+    [
+     "A",
+     "We solved this in two ways. First, we ran the memory test and the PCIe test in parallel. Second, we moved firmware flashing to a separate programming station."
+    ],
+    [
+     "A",
+     "As a result, FCT now takes 7.5 minutes, and one tester can handle the full line speed."
+    ],
+    [
+     "A",
+     "For quality, the Gauge R&R on the new fixture is 9 percent, which is below our 10 percent target."
+    ],
+    [
+     "A",
+     "In PVT, we built 600 units on the real line. First pass yield was 96.5 percent, and rolled throughput yield was 94 percent."
+    ],
+    [
+     "A",
+     "Our exit criteria asked for 95 percent first pass yield, so we passed. The customer signed off last Friday."
+    ],
+    [
+     "A",
+     "Next steps: we'll add burn-in data to the dashboard and start mass production on March 2nd. Thank you. Any questions?"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "What did the DFT review add in EVT?",
+     "opts": [
+      "Three design bugs",
+      "A new programming station",
+      "Twelve test points for ICT",
+      "A burn-in rack"
+     ],
+     "a": 2,
+     "why": "Daniel 說 EVT 時 DFT 審查替 ICT 新增了 12 個測試點。"
+    },
+    {
+     "q": "What was the main problem in DVT?",
+     "opts": [
+      "FCT cycle time was longer than the takt time.",
+      "ICT missed solder defects.",
+      "The customer rejected the samples.",
+      "The fixture had poor repeatability."
+     ],
+     "a": 0,
+     "why": "DVT 最大問題是 FCT 每片要 14 分鐘，但節拍時間只有 8 分鐘。"
+    },
+    {
+     "q": "Which change helped reduce FCT time?",
+     "opts": [
+      "Adding a second shift",
+      "Removing the memory test",
+      "Buying three more testers",
+      "Running two tests in parallel"
+     ],
+     "a": 3,
+     "why": "他們把記憶體測試和 PCIe 測試平行執行，並把韌體燒錄移到獨立燒錄站。"
+    },
+    {
+     "q": "Why did the project pass PVT exit?",
+     "opts": [
+      "The Gauge R&R was 9 percent.",
+      "First pass yield was above 95 percent.",
+      "Rolled throughput yield was 96.5 percent.",
+      "Cycle time was 7.5 minutes."
+     ],
+     "a": 1,
+     "why": "出關條件要求首次通過率 95%，PVT 實際為 96.5%，所以通過。"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "title": "耐壓測試站標準作業程序",
+   "type": "spec",
+   "cefr": "B2",
+   "text": "Hi-Pot Test Station: Standard Operating Procedure (SOP-TA-017, Rev. C)\n\n1. Scope. This SOP applies to all power supply units tested at the hi-pot station on Line 2. Only operators with valid hi-pot certification may run this station.\n\n2. Safety. Before each shift, check that the door interlock stops the high voltage when the door is opened. Wear safety glasses and keep both hands outside the test area during the test. If the interlock does not work, press the emergency stop, apply lockout/tagout, and inform the line leader. Do not continue testing.\n\n3. Daily verification. At the start of each shift, test the golden pass sample and the golden fail sample. The tester must pass the first and fail the second. Record both results on the daily checklist.\n\n4. Test steps. Scan in the unit serial number. Connect the AC input cable and the ground clip. Close the door and press Start. The tester applies 1,500 V AC for 3 seconds. The leakage current limit is 5 mA.\n\n5. Results. If the unit passes, the MES moves it to the next station automatically. If the unit fails, tag it with the error code and place it in the red bin. Never retest a hi-pot failure without approval from a quality engineer.",
+   "questions": [
+    {
+     "q": "Who is allowed to run the hi-pot station?",
+     "opts": [
+      "Any operator on Line 2",
+      "Only the line leader",
+      "Operators with valid hi-pot certification",
+      "Quality engineers only"
+     ],
+     "a": 2,
+     "why": "第 1 節寫明只有持有有效耐壓測試認證的作業員才能操作。"
+    },
+    {
+     "q": "What should the operator do if the door interlock does not work?",
+     "opts": [
+      "Continue testing carefully",
+      "Press the emergency stop and stop testing",
+      "Retest the golden samples",
+      "Lower the test voltage"
+     ],
+     "a": 1,
+     "why": "第 2 節要求按下緊急停止、上鎖掛牌、通知線長，並且不得繼續測試。"
+    },
+    {
+     "q": "What is the leakage current limit?",
+     "opts": [
+      "5 mA",
+      "3 seconds",
+      "1,500 V",
+      "15 mA"
+     ],
+     "a": 0,
+     "why": "第 4 節寫出漏電流上限為 5 mA。1,500 V 是電壓、3 秒是時間。"
+    },
+    {
+     "q": "What must happen before a hi-pot failure is retested?",
+     "opts": [
+      "The MES must release it.",
+      "The operator must change the ground clip.",
+      "The unit must go through burn-in.",
+      "A quality engineer must approve it."
+     ],
+     "a": 3,
+     "why": "第 5 節規定未經品保工程師核准，不得重測耐壓失敗的產品。"
+    }
+   ],
+   "glossary": [
+    {
+     "en": "hi-pot test",
+     "zh": "耐壓測試"
+    },
+    {
+     "en": "door interlock",
+     "zh": "門安全連鎖"
+    },
+    {
+     "en": "lockout/tagout",
+     "zh": "上鎖掛牌"
+    },
+    {
+     "en": "golden sample",
+     "zh": "標準樣品"
+    },
+    {
+     "en": "leakage current",
+     "zh": "漏電流"
+    },
+    {
+     "en": "certification",
+     "zh": "上崗認證"
+    },
+    {
+     "en": "red bin",
+     "zh": "不良品紅色料盒"
+    }
+   ]
+  },
+  {
+   "title": "測試腳本部署通知信",
+   "type": "email",
+   "cefr": "B1",
+   "text": "Subject: FCT script v3.2 deployment tonight\n\nHi all,\n\nWe will deploy FCT test script v3.2 to all twelve testers on Line 3 tonight at 10 p.m. The Jenkins pipeline will push the new image automatically, and each tester will restart once. The deployment should take about 20 minutes.\n\nWhat changed:\n- The fan test now retries once before it reports a failure. This should reduce false failures caused by slow fan start-up.\n- The 3.3V rail limit changed from 3.20-3.40 V to 3.18-3.42 V, as approved in ECO-2291.\n- The script now uploads a pogo pin cycle counter to the MES.\n\nWe ran a dry run on the golden unit and on 50 production units yesterday. All results matched v3.1, except for the expected changes above.\n\nAction for the night shift: please do not start new units between 10:00 and 10:30 p.m. After the restart, run the golden unit once on each tester and check that the version on the screen shows v3.2.\n\nIf anything looks wrong, call me directly. We can do a rollback to v3.1 in five minutes.\n\nThanks,\nKevin\nTest Engineering",
+   "questions": [
+    {
+     "q": "Why was a retry added to the fan test?",
+     "opts": [
+      "To meet a new customer requirement",
+      "To reduce false failures from slow fan start-up",
+      "To make the test time shorter",
+      "To test the fans at a higher speed"
+     ],
+     "a": 1,
+     "why": "信中說風扇測試失敗前會重試一次，以減少風扇啟動較慢造成的誤判失敗。"
+    },
+    {
+     "q": "What is the new limit for the 3.3V rail?",
+     "opts": [
+      "3.20-3.40 V",
+      "3.30-3.42 V",
+      "3.18-3.42 V",
+      "3.18-3.40 V"
+     ],
+     "a": 2,
+     "why": "依 ECO-2291，3.3V 電壓軌上下限改為 3.18–3.42 V。"
+    },
+    {
+     "q": "What should the night shift do after the restart?",
+     "opts": [
+      "Run the golden unit on each tester and check the version",
+      "Scan in all units again",
+      "Replace the pogo pins",
+      "Call Kevin to confirm the deployment"
+     ],
+     "a": 0,
+     "why": "信中要求夜班在重新啟動後，每台測試機跑一次標準機並確認畫面顯示 v3.2。"
+    },
+    {
+     "q": "How long does Kevin say a rollback would take?",
+     "opts": [
+      "20 minutes",
+      "30 minutes",
+      "One shift",
+      "Five minutes"
+     ],
+     "a": 3,
+     "why": "最後一段說如有異常，可以在五分鐘內退回 v3.1。"
+    }
+   ],
+   "glossary": [
+    {
+     "en": "deploy",
+     "zh": "部署"
+    },
+    {
+     "en": "pipeline",
+     "zh": "自動化流程"
+    },
+    {
+     "en": "retry",
+     "zh": "重試"
+    },
+    {
+     "en": "false failure",
+     "zh": "誤判失敗"
+    },
+    {
+     "en": "ECO",
+     "zh": "工程變更單"
+    },
+    {
+     "en": "dry run",
+     "zh": "預跑"
+    },
+    {
+     "en": "rollback",
+     "zh": "還原至前一版"
+    }
+   ]
+  },
+  {
+   "title": "每週良率與失效分析報告",
+   "type": "report",
+   "cefr": "C1",
+   "text": "Weekly Yield Report: Switch Product Line, Week 46\n\nSummary. Rolled throughput yield across ICT, FCT and burn-in was 92.8 percent, down from 95.1 percent in Week 45. The drop is almost entirely at burn-in, where first pass yield fell from 98.9 to 96.4 percent.\n\nTop failure modes. The Pareto chart shows that 71 percent of burn-in fallout is caused by link errors on optical ports 49 to 56. A further 14 percent are fan speed alarms, and the remaining 15 percent are spread across nine minor modes.\n\nAnalysis. Correlation with MES data shows that all link-error units used transceivers from a single date code. Swapping these transceivers into passing units moved the failure with the module, which isolates the problem to the transceiver rather than the board. The supplier has confirmed a marginal laser bias setting on that date code.\n\nActions. Containment: all transceivers from the affected date code have been put on hold in the warehouse, and 214 units in WIP have been screened. Corrective action: the supplier will update its final test limit by Week 48. Preventive action: we added an optical power check at FCT so that marginal modules are caught before burn-in.\n\nOutlook. With the new FCT check, we expect burn-in yield to recover to above 98 percent by Week 48.",
+   "questions": [
+    {
+     "q": "At which station did yield drop the most?",
+     "opts": [
+      "ICT",
+      "FCT",
+      "Burn-in",
+      "OQC"
+     ],
+     "a": 2,
+     "why": "報告說良率下滑幾乎全部發生在燒機站，首次通過率從 98.9% 降到 96.4%。"
+    },
+    {
+     "q": "How did the team show that the transceiver caused the failure?",
+     "opts": [
+      "The failure moved with the module when it was swapped.",
+      "The supplier sent a new specification.",
+      "The fan speed alarms stopped.",
+      "The ICT yield went up."
+     ],
+     "a": 0,
+     "why": "把收發器換到良品上後，失效跟著模組走，因此判定問題在收發器而非電路板。"
+    },
+    {
+     "q": "Which item is a preventive action?",
+     "opts": [
+      "Putting transceivers on hold in the warehouse",
+      "Screening 214 units in WIP",
+      "The supplier updating its final test limit",
+      "Adding an optical power check at FCT"
+     ],
+     "a": 3,
+     "why": "報告把在 FCT 新增光功率檢查列為預防措施；倉庫扣料和在製品篩選屬於圍堵措施。"
+    },
+    {
+     "q": "What percentage of burn-in fallout comes from fan speed alarms?",
+     "opts": [
+      "71 percent",
+      "14 percent",
+      "15 percent",
+      "9 percent"
+     ],
+     "a": 1,
+     "why": "Pareto 分析中風扇轉速警報占燒機不良的 14%。"
+    },
+    {
+     "q": "What does the report expect by Week 48?",
+     "opts": [
+      "Burn-in yield above 98 percent",
+      "A new transceiver supplier",
+      "RTY of 92.8 percent",
+      "No more fan alarms"
+     ],
+     "a": 0,
+     "why": "展望段落預期加入 FCT 新檢查後，燒機良率在第 48 週回到 98% 以上。"
+    }
+   ],
+   "glossary": [
+    {
+     "en": "rolled throughput yield",
+     "zh": "直通率"
+    },
+    {
+     "en": "Pareto chart",
+     "zh": "柏拉圖"
+    },
+    {
+     "en": "fallout",
+     "zh": "測試不良品數"
+    },
+    {
+     "en": "date code",
+     "zh": "製造日期碼"
+    },
+    {
+     "en": "isolate",
+     "zh": "找出故障範圍"
+    },
+    {
+     "en": "marginal",
+     "zh": "臨界的"
+    },
+    {
+     "en": "containment",
+     "zh": "圍堵措施"
+    },
+    {
+     "en": "transceiver",
+     "zh": "收發器"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "title": "通知線長治具停機",
+   "type": "message",
+   "cefr": "B1",
+   "task": "你是測試工程師。FCT 站的 3 號治具探針磨耗，造成很多誤判失敗，你要停下來更換探針。請寫一則簡短訊息給產線線長 Tom，說明狀況與替代安排。",
+   "points": [
+    "說明 3 號治具要停機的原因",
+    "說明預計停機時間（約 2 小時）",
+    "請產線先改用 1 號與 2 號治具",
+    "換完後你會用標準機驗證再通知"
+   ],
+   "minWords": 50,
+   "sample": "Hi Tom, fixture 3 at FCT has worn pogo pins, and it is causing a lot of false failures. I need to stop it now to replace the pins. It should take about two hours. Please move the units to fixtures 1 and 2 for now. After the change, I will run the golden unit to verify the fixture and message you when it is ready. Thanks!"
+  },
+  {
+   "title": "回覆客戶 DOA 客訴",
+   "type": "email",
+   "cefr": "B2",
+   "task": "客戶回報收到 2 台開機即故障（DOA）的伺服器。你是品保工程師，請回信給客戶專案經理 Rachel：表示已收到、說明目前的圍堵措施、請客戶寄回不良品，並約定回報時間。",
+   "points": [
+    "感謝通知並確認收到兩台 DOA 的序號",
+    "說明已扣住同一批次的庫存成品並進行篩選",
+    "請客戶申請 RMA 並寄回兩台不良品做失效分析",
+    "承諾 3 個工作天內提供初步報告"
+   ],
+   "minWords": 100,
+   "sample": "Dear Rachel,\n\nThank you for letting us know about the two DOA units. We have confirmed serial numbers SN2315-0042 and SN2315-0117, and we are taking this issue seriously.\n\nAs a first containment step, we have put all finished goods from the same lot on hold in our warehouse. We are screening these units with an extended boot test and power cycling, and we will release them only if they pass.\n\nTo find the root cause, we need the two failed units back. Could you please open an RMA and send them to our failure analysis team? We will check the test history in the MES and compare it with the units' logs.\n\nWe will send you an interim report within three working days. Please let me know if you have any questions.\n\nBest regards,\nLisa\nQuality Engineering"
+  },
+  {
+   "title": "DVT 出關總結報告",
+   "type": "report",
+   "cefr": "C1",
+   "task": "你是測試工程主管。新產品 DVT 階段已結束，請寫一份給客戶與內部主管的出關總結報告，說明測試結果、主要問題與解法、是否符合出關條件，以及 PVT 前的風險與下一步。",
+   "points": [
+    "DVT 數量與首次通過率等關鍵數據",
+    "最主要的失效模式與根本原因",
+    "已完成的矯正與預防措施",
+    "是否符合出關條件",
+    "PVT 前仍需注意的風險與下一步"
+   ],
+   "minWords": 160,
+   "sample": "DVT Exit Summary: Accelerator Card Program\n\nOverview. We built 200 DVT units between May 6 and May 24. First pass yield at FCT was 95.8 percent, and rolled throughput yield across ICT, FCT and burn-in was 93.1 percent. Both results meet the DVT exit criteria of 95 percent and 92 percent.\n\nMain issues. The top failure mode was PCIe link training failure at Gen5 speed, which caused 46 percent of FCT fallout. Eye diagram analysis and swap tests isolated the issue to a marginal retimer setting in the firmware rather than the board. The second failure mode was a fan speed alarm caused by a cable harness that was too short.\n\nActions taken. The firmware team released version 1.3 with an updated retimer setting, and FCT yield on the last 80 units was 99 percent. The mechanical team lengthened the harness, and we added a poka-yoke to the assembly fixture. As a preventive action, we added a link speed check to the regression test suite in our CI pipeline.\n\nConclusion. DVT meets all exit criteria, and we recommend moving to PVT.\n\nRisks and next steps. Fixture capacity is the main risk: we have four FCT testers but need six for the PVT build plan. Two more testers will arrive in Week 25. We will also complete the Gauge R&R study on the new fixtures before the PVT kick-off meeting."
+  }
+ ]
+}

@@ -1,0 +1,3052 @@
+{
+ "id": "fin",
+ "old_cefr": [
+  "A2",
+  "A2",
+  "B1",
+  "B1",
+  "A2",
+  "B1",
+  "B1",
+  "A2",
+  "A2",
+  "B1",
+  "B1",
+  "A2",
+  "B2",
+  "B2",
+  "C1",
+  "B2",
+  "B2",
+  "B1",
+  "C1",
+  "B2",
+  "B2",
+  "B1",
+  "B1",
+  "B2",
+  "C1",
+  "B2",
+  "B2",
+  "C2",
+  "C1",
+  "C1",
+  "C1",
+  "C1",
+  "B2",
+  "B2",
+  "B2",
+  "B2"
+ ],
+ "words": [
+  [
+   "balance sheet",
+   "n.",
+   "資產負債表",
+   "The balance sheet shows total assets of 2 billion dollars.",
+   "B2"
+  ],
+  [
+   "income statement",
+   "n.",
+   "損益表",
+   "Check the income statement for last quarter's net profit.",
+   "B2"
+  ],
+  [
+   "cash flow statement",
+   "n.",
+   "現金流量表",
+   "The cash flow statement shows strong operating cash.",
+   "B2"
+  ],
+  [
+   "profit and loss statement",
+   "n.",
+   "損益表",
+   "Please review the P&L before the board meeting.",
+   "B2",
+   "P&L"
+  ],
+  [
+   "equity",
+   "n.",
+   "股東權益；權益",
+   "Shareholders' equity rose after the capital increase.",
+   "B2"
+  ],
+  [
+   "accounts payable",
+   "n.",
+   "應付帳款",
+   "Accounts payable grew because we delayed some supplier payments.",
+   "B2",
+   "AP"
+  ],
+  [
+   "accrual",
+   "n.",
+   "應計項目",
+   "Please make an accrual for the unpaid utility bill.",
+   "C1"
+  ],
+  [
+   "accrue",
+   "v.",
+   "應計；累積",
+   "Interest accrues daily on the outstanding balance.",
+   "C1"
+  ],
+  [
+   "ledger",
+   "n.",
+   "分類帳",
+   "Post the entry to the general ledger today.",
+   "B2"
+  ],
+  [
+   "journal entry",
+   "n.",
+   "會計分錄",
+   "Each journal entry needs a supporting document.",
+   "B2"
+  ],
+  [
+   "audit",
+   "n.",
+   "稽核；查帳",
+   "The annual audit starts next Monday.",
+   "B1"
+  ],
+  [
+   "auditor",
+   "n.",
+   "會計師；稽核人員",
+   "The auditor asked for all bank statements.",
+   "B2"
+  ],
+  [
+   "bookkeeping",
+   "n.",
+   "記帳",
+   "She handles bookkeeping for three small companies.",
+   "B1"
+  ],
+  [
+   "invoice",
+   "n.",
+   "發票；請款單",
+   "Please send the invoice to our finance department.",
+   "A2"
+  ],
+  [
+   "receipt",
+   "n.",
+   "收據",
+   "Keep the receipt for your expense claim.",
+   "A2"
+  ],
+  [
+   "expense",
+   "n.",
+   "費用；支出",
+   "Travel expenses must be approved by your manager.",
+   "A2"
+  ],
+  [
+   "expense report",
+   "n.",
+   "費用報告",
+   "Submit your expense report within 30 days of the trip.",
+   "B1"
+  ],
+  [
+   "reimbursement",
+   "n.",
+   "費用核退；請款",
+   "Reimbursement takes about two weeks after approval.",
+   "B2"
+  ],
+  [
+   "reimburse",
+   "v.",
+   "核退（費用）；償還",
+   "The company will reimburse your taxi fare.",
+   "B2"
+  ],
+  [
+   "net income",
+   "n.",
+   "淨利",
+   "Net income fell 8% due to higher interest costs.",
+   "B2"
+  ],
+  [
+   "gross profit",
+   "n.",
+   "毛利",
+   "Gross profit is revenue minus cost of goods sold.",
+   "B1"
+  ],
+  [
+   "cost of goods sold",
+   "n.",
+   "銷貨成本",
+   "COGS rose because memory prices went up.",
+   "B2",
+   "COGS"
+  ],
+  [
+   "operating income",
+   "n.",
+   "營業利益",
+   "Operating income improved thanks to lower freight costs.",
+   "B2"
+  ],
+  [
+   "EBITDA",
+   "abbr.",
+   "稅前息前折舊攤銷前獲利",
+   "Our EBITDA margin reached 22% this year.",
+   "C1"
+  ],
+  [
+   "retained earnings",
+   "n.",
+   "保留盈餘",
+   "Retained earnings will fund the new factory.",
+   "C1"
+  ],
+  [
+   "goodwill",
+   "n.",
+   "商譽",
+   "The acquisition created 300 million dollars of goodwill.",
+   "C1"
+  ],
+  [
+   "write-off",
+   "n.",
+   "沖銷；打消（壞帳）",
+   "We recorded a write-off for obsolete materials.",
+   "C1"
+  ],
+  [
+   "bad debt",
+   "n.",
+   "呆帳",
+   "The customer went bankrupt, so we booked a bad debt.",
+   "B2"
+  ],
+  [
+   "provision",
+   "n.",
+   "備抵；準備金",
+   "We set aside a provision for warranty claims.",
+   "C1"
+  ],
+  [
+   "reconciliation",
+   "n.",
+   "對帳；調節",
+   "Bank reconciliation is done at every month end.",
+   "C1"
+  ],
+  [
+   "reconcile",
+   "v.",
+   "對帳；核對",
+   "Please reconcile the vendor statement with our records.",
+   "B2"
+  ],
+  [
+   "month-end closing",
+   "n.",
+   "月結",
+   "Month-end closing usually takes five working days.",
+   "B2"
+  ],
+  [
+   "accounting period",
+   "n.",
+   "會計期間",
+   "Revenue is recorded in the accounting period it is earned.",
+   "B2"
+  ],
+  [
+   "inventory",
+   "n.",
+   "存貨；庫存",
+   "High inventory ties up a lot of cash.",
+   "B1"
+  ],
+  [
+   "fixed asset",
+   "n.",
+   "固定資產",
+   "The new SMT line is booked as a fixed asset.",
+   "B2"
+  ],
+  [
+   "current asset",
+   "n.",
+   "流動資產",
+   "Cash and receivables are current assets.",
+   "B2"
+  ],
+  [
+   "current liability",
+   "n.",
+   "流動負債",
+   "Short-term loans are current liabilities.",
+   "B2"
+  ],
+  [
+   "working capital",
+   "n.",
+   "營運資金",
+   "Tight working capital limits our ability to buy materials.",
+   "B2"
+  ],
+  [
+   "shareholder",
+   "n.",
+   "股東",
+   "Shareholders approved the dividend at the annual meeting.",
+   "B1"
+  ],
+  [
+   "annual report",
+   "n.",
+   "年報",
+   "The annual report is published every March.",
+   "B1"
+  ],
+  [
+   "financial statement",
+   "n.",
+   "財務報表",
+   "The financial statements were audited by an external firm.",
+   "B1"
+  ],
+  [
+   "disclosure",
+   "n.",
+   "揭露",
+   "The notes include a disclosure about a pending lawsuit.",
+   "C1"
+  ],
+  [
+   "International Financial Reporting Standards",
+   "n.",
+   "國際財務報導準則",
+   "Taiwan listed companies report under IFRS.",
+   "C1",
+   "IFRS"
+  ],
+  [
+   "generally accepted accounting principles",
+   "n.",
+   "一般公認會計原則",
+   "US GAAP treats leases slightly differently.",
+   "C1",
+   "GAAP"
+  ],
+  [
+   "accountant",
+   "n.",
+   "會計人員",
+   "Ask the accountant how to record this payment.",
+   "A2"
+  ],
+  [
+   "petty cash",
+   "n.",
+   "零用金",
+   "Use petty cash for small office purchases.",
+   "B1"
+  ],
+  [
+   "deferred revenue",
+   "n.",
+   "遞延收入",
+   "Annual support fees are booked as deferred revenue.",
+   "C1"
+  ],
+  [
+   "prepaid expense",
+   "n.",
+   "預付費用",
+   "Insurance paid in advance is a prepaid expense.",
+   "B2"
+  ],
+  [
+   "impairment",
+   "n.",
+   "減損",
+   "An impairment loss was recognized on the old equipment.",
+   "C2"
+  ],
+  [
+   "consolidated",
+   "adj.",
+   "合併的（報表）",
+   "The consolidated statements include all overseas subsidiaries.",
+   "C1"
+  ],
+  [
+   "subsidiary",
+   "n.",
+   "子公司",
+   "Our Vietnam subsidiary reports in US dollars.",
+   "B2"
+  ],
+  [
+   "quarterly",
+   "adj.",
+   "每季的",
+   "The quarterly results will be released on Friday.",
+   "B1"
+  ],
+  [
+   "year over year",
+   "phr.",
+   "與去年同期相比；年增",
+   "Revenue grew 12% year over year.",
+   "B1",
+   "YoY"
+  ],
+  [
+   "quarter over quarter",
+   "phr.",
+   "與上季相比；季增",
+   "Server shipments rose 5% QoQ.",
+   "B2",
+   "QoQ"
+  ],
+  [
+   "revenue recognition",
+   "n.",
+   "收入認列",
+   "Revenue recognition follows the IFRS 15 standard.",
+   "C1"
+  ],
+  [
+   "capitalize",
+   "v.",
+   "資本化",
+   "We capitalize some software development costs.",
+   "C1"
+  ],
+  [
+   "budget",
+   "n.",
+   "預算",
+   "We are 10% over budget this quarter.",
+   "A2"
+  ],
+  [
+   "cost overrun",
+   "n.",
+   "成本超支",
+   "The cost overrun was caused by extra testing.",
+   "B2"
+  ],
+  [
+   "variance",
+   "n.",
+   "差異",
+   "Please explain any variance larger than 5%.",
+   "B2"
+  ],
+  [
+   "fixed cost",
+   "n.",
+   "固定成本",
+   "Rent is a typical fixed cost.",
+   "B1"
+  ],
+  [
+   "variable cost",
+   "n.",
+   "變動成本",
+   "Materials are our largest variable cost.",
+   "B1"
+  ],
+  [
+   "overhead",
+   "n.",
+   "間接費用",
+   "Factory overhead is allocated by machine hours.",
+   "B2"
+  ],
+  [
+   "allocate",
+   "v.",
+   "分配；分攤",
+   "We allocate IT costs to each department.",
+   "B2"
+  ],
+  [
+   "cost center",
+   "n.",
+   "成本中心",
+   "Charge the travel to your own cost center.",
+   "B2"
+  ],
+  [
+   "unit cost",
+   "n.",
+   "單位成本",
+   "Higher volume lowered the unit cost.",
+   "B1"
+  ],
+  [
+   "labor cost",
+   "n.",
+   "人工成本",
+   "Labor cost in the factory rose 6% this year.",
+   "B1"
+  ],
+  [
+   "cost reduction",
+   "n.",
+   "降低成本",
+   "Our cost reduction plan saved 2 million dollars.",
+   "B1"
+  ],
+  [
+   "spending",
+   "n.",
+   "支出；花費",
+   "Marketing spending was cut in half.",
+   "A2"
+  ],
+  [
+   "expenditure",
+   "n.",
+   "支出；經費",
+   "Total expenditure stayed within the approved budget.",
+   "B2"
+  ],
+  [
+   "headcount",
+   "n.",
+   "人力；員額",
+   "The headcount budget for next year is frozen.",
+   "B2"
+  ],
+  [
+   "cost-effective",
+   "adj.",
+   "符合成本效益的",
+   "Cloud testing is more cost-effective for small batches.",
+   "B2"
+  ],
+  [
+   "budget cut",
+   "n.",
+   "預算削減",
+   "The budget cut delayed two projects.",
+   "B1"
+  ],
+  [
+   "allowance",
+   "n.",
+   "津貼；額度",
+   "Your daily travel allowance is 80 dollars.",
+   "B1"
+  ],
+  [
+   "sunk cost",
+   "n.",
+   "沉沒成本",
+   "Don't continue the project just because of the sunk cost.",
+   "C1"
+  ],
+  [
+   "opportunity cost",
+   "n.",
+   "機會成本",
+   "The opportunity cost of idle equipment is high.",
+   "C1"
+  ],
+  [
+   "standard cost",
+   "n.",
+   "標準成本",
+   "Actual cost was higher than the standard cost.",
+   "B2"
+  ],
+  [
+   "bill of materials",
+   "n.",
+   "物料清單",
+   "Update the BOM cost after the price change.",
+   "B2",
+   "BOM"
+  ],
+  [
+   "total cost of ownership",
+   "n.",
+   "總持有成本",
+   "TCO includes power and maintenance, not just price.",
+   "C1",
+   "TCO"
+  ],
+  [
+   "approve",
+   "v.",
+   "核准",
+   "Finance must approve any purchase over 50,000 dollars.",
+   "A2"
+  ],
+  [
+   "sign off",
+   "phr. v.",
+   "簽核；核可",
+   "The CFO needs to sign off on the budget.",
+   "B1"
+  ],
+  [
+   "rolling forecast",
+   "n.",
+   "滾動式預測",
+   "We update the rolling forecast every month.",
+   "C1"
+  ],
+  [
+   "economies of scale",
+   "n.",
+   "規模經濟",
+   "Economies of scale lowered our unit cost.",
+   "B2"
+  ],
+  [
+   "markup",
+   "n.",
+   "加價；加成",
+   "Distributors usually add a 15% markup.",
+   "B2"
+  ],
+  [
+   "cost-plus",
+   "adj.",
+   "成本加成的",
+   "The contract uses cost-plus pricing.",
+   "C1"
+  ],
+  [
+   "cost estimate",
+   "n.",
+   "成本估算",
+   "Please give me a rough cost estimate.",
+   "B1"
+  ],
+  [
+   "estimate",
+   "v.",
+   "估計",
+   "We estimate the cost at 2 million dollars.",
+   "B1"
+  ],
+  [
+   "net present value",
+   "n.",
+   "淨現值",
+   "The project has a positive NPV at an 8% discount rate.",
+   "C1",
+   "NPV"
+  ],
+  [
+   "internal rate of return",
+   "n.",
+   "內部報酬率",
+   "The IRR of the new line is about 15%.",
+   "C1",
+   "IRR"
+  ],
+  [
+   "discount rate",
+   "n.",
+   "折現率",
+   "Use a 10% discount rate for this analysis.",
+   "B2"
+  ],
+  [
+   "cost of capital",
+   "n.",
+   "資金成本",
+   "The return must exceed our cost of capital.",
+   "C1"
+  ],
+  [
+   "capital structure",
+   "n.",
+   "資本結構",
+   "The CFO wants a more balanced capital structure.",
+   "C1"
+  ],
+  [
+   "leverage",
+   "n.",
+   "財務槓桿",
+   "High leverage increases financial risk.",
+   "C1"
+  ],
+  [
+   "debt-to-equity ratio",
+   "n.",
+   "負債權益比",
+   "Our debt-to-equity ratio is below 0.5.",
+   "C1"
+  ],
+  [
+   "feasibility study",
+   "n.",
+   "可行性研究",
+   "Finish the feasibility study before we invest.",
+   "B2"
+  ],
+  [
+   "business case",
+   "n.",
+   "投資效益評估；商業提案",
+   "Write a business case for the new tester.",
+   "B2"
+  ],
+  [
+   "cost-benefit analysis",
+   "n.",
+   "成本效益分析",
+   "The cost-benefit analysis supports more automation.",
+   "B2"
+  ],
+  [
+   "merger",
+   "n.",
+   "合併",
+   "The merger was approved by regulators.",
+   "B2"
+  ],
+  [
+   "acquisition",
+   "n.",
+   "收購",
+   "The acquisition will expand our server business.",
+   "B2"
+  ],
+  [
+   "due diligence",
+   "n.",
+   "盡職調查；實地查核",
+   "Due diligence on the target company takes six weeks.",
+   "C1"
+  ],
+  [
+   "capital",
+   "n.",
+   "資本；資金",
+   "We need more capital to build a new plant.",
+   "B1"
+  ],
+  [
+   "raise funds",
+   "phr.",
+   "募資；籌措資金",
+   "The startup plans to raise funds next year.",
+   "B1"
+  ],
+  [
+   "venture capital",
+   "n.",
+   "創業投資；創投",
+   "The company is backed by venture capital.",
+   "B2",
+   "VC"
+  ],
+  [
+   "initial public offering",
+   "n.",
+   "首次公開發行；上市",
+   "The IPO raised 200 million dollars.",
+   "B2",
+   "IPO"
+  ],
+  [
+   "stake",
+   "n.",
+   "股份；持股",
+   "They bought a 20% stake in the supplier.",
+   "B2"
+  ],
+  [
+   "funding",
+   "n.",
+   "資金；募資",
+   "The project secured funding from the government.",
+   "B1"
+  ],
+  [
+   "cash reserve",
+   "n.",
+   "現金準備",
+   "Our cash reserve covers six months of expenses.",
+   "B2"
+  ],
+  [
+   "scenario analysis",
+   "n.",
+   "情境分析",
+   "Run a scenario analysis with lower demand.",
+   "C1"
+  ],
+  [
+   "sensitivity analysis",
+   "n.",
+   "敏感度分析",
+   "The sensitivity analysis shows price is the key factor.",
+   "C1"
+  ],
+  [
+   "synergy",
+   "n.",
+   "綜效",
+   "Management expects cost synergies after the merger.",
+   "C1"
+  ],
+  [
+   "spin-off",
+   "n.",
+   "分拆",
+   "The spin-off created a separate chip design company.",
+   "C1"
+  ],
+  [
+   "treasury",
+   "n.",
+   "財務部（資金管理）",
+   "Treasury manages our foreign currency positions.",
+   "C1"
+  ],
+  [
+   "chief financial officer",
+   "n.",
+   "財務長",
+   "The CFO will present the annual results.",
+   "B1",
+   "CFO"
+  ],
+  [
+   "shareholder value",
+   "n.",
+   "股東價值",
+   "The buyback aims to increase shareholder value.",
+   "B2"
+  ],
+  [
+   "share buyback",
+   "n.",
+   "買回庫藏股",
+   "The board approved a share buyback.",
+   "B2"
+  ],
+  [
+   "hurdle rate",
+   "n.",
+   "最低報酬率門檻",
+   "New projects must beat a 12% hurdle rate.",
+   "C2"
+  ],
+  [
+   "weighted average cost of capital",
+   "n.",
+   "加權平均資金成本",
+   "Our WACC is currently around 7%.",
+   "C2",
+   "WACC"
+  ],
+  [
+   "return on equity",
+   "n.",
+   "股東權益報酬率",
+   "ROE improved to 14% this year.",
+   "B2",
+   "ROE"
+  ],
+  [
+   "profitability",
+   "n.",
+   "獲利能力",
+   "Profitability improved after the price increase.",
+   "B2"
+  ],
+  [
+   "profitable",
+   "adj.",
+   "有獲利的",
+   "The new product line became profitable in year two.",
+   "B1"
+  ],
+  [
+   "loss",
+   "n.",
+   "虧損",
+   "The company reported a net loss last year.",
+   "A2"
+  ],
+  [
+   "bankrupt",
+   "adj.",
+   "破產的",
+   "The supplier went bankrupt last month.",
+   "B1"
+  ],
+  [
+   "bankruptcy",
+   "n.",
+   "破產",
+   "The customer filed for bankruptcy in May.",
+   "B2"
+  ],
+  [
+   "bank transfer",
+   "n.",
+   "銀行轉帳",
+   "We paid the deposit by bank transfer.",
+   "A2"
+  ],
+  [
+   "wire transfer",
+   "n.",
+   "電匯；銀行匯款",
+   "International customers usually pay by wire transfer.",
+   "B1"
+  ],
+  [
+   "telegraphic transfer",
+   "n.",
+   "電匯",
+   "Payment terms are 30% T/T in advance.",
+   "B2",
+   "T/T"
+  ],
+  [
+   "deposit",
+   "n.",
+   "訂金；押金；存款",
+   "Please pay a 30% deposit to confirm the order.",
+   "A2"
+  ],
+  [
+   "withdraw",
+   "v.",
+   "提款；撤回",
+   "You can withdraw cash at any ATM.",
+   "A2"
+  ],
+  [
+   "balance",
+   "n.",
+   "餘額",
+   "Check your account balance online.",
+   "A2"
+  ],
+  [
+   "bank statement",
+   "n.",
+   "銀行對帳單",
+   "Attach the bank statement to the report.",
+   "B1"
+  ],
+  [
+   "checking account",
+   "n.",
+   "支票帳戶；活期帳戶",
+   "Salary is paid into a checking account.",
+   "B1"
+  ],
+  [
+   "savings account",
+   "n.",
+   "儲蓄帳戶",
+   "Savings accounts pay very low interest now.",
+   "A2"
+  ],
+  [
+   "interest rate",
+   "n.",
+   "利率",
+   "The central bank raised the interest rate.",
+   "B1"
+  ],
+  [
+   "principal",
+   "n.",
+   "本金",
+   "Monthly payments include principal and interest.",
+   "B2"
+  ],
+  [
+   "installment",
+   "n.",
+   "分期付款；分期款",
+   "You can pay in 12 monthly installments.",
+   "B1"
+  ],
+  [
+   "mortgage",
+   "n.",
+   "房屋貸款",
+   "They have a 20-year mortgage on their apartment.",
+   "B1"
+  ],
+  [
+   "collateral",
+   "n.",
+   "擔保品",
+   "The bank asked for collateral for the loan.",
+   "C1"
+  ],
+  [
+   "credit line",
+   "n.",
+   "信用額度",
+   "We have a 5 million dollar credit line with the bank.",
+   "B2"
+  ],
+  [
+   "overdraft",
+   "n.",
+   "透支",
+   "The overdraft fee is 300 NT dollars.",
+   "B2"
+  ],
+  [
+   "credit score",
+   "n.",
+   "信用評分",
+   "A good credit score helps you get a lower rate.",
+   "B1"
+  ],
+  [
+   "credit card",
+   "n.",
+   "信用卡",
+   "We accept payment by credit card.",
+   "A2"
+  ],
+  [
+   "debit card",
+   "n.",
+   "簽帳金融卡",
+   "Use your debit card to pay at the store.",
+   "A2"
+  ],
+  [
+   "automated teller machine",
+   "n.",
+   "自動提款機",
+   "The ATM near our office was out of cash.",
+   "A2",
+   "ATM"
+  ],
+  [
+   "borrow",
+   "v.",
+   "借（款）",
+   "We borrowed money to buy new equipment.",
+   "A2"
+  ],
+  [
+   "lend",
+   "v.",
+   "借出；貸放",
+   "Banks lend more when rates are low.",
+   "A2"
+  ],
+  [
+   "lender",
+   "n.",
+   "貸方；放款機構",
+   "The lender approved the loan in two weeks.",
+   "B1"
+  ],
+  [
+   "borrower",
+   "n.",
+   "借款人",
+   "The borrower must repay within five years.",
+   "B1"
+  ],
+  [
+   "repay",
+   "v.",
+   "償還",
+   "We will repay the loan by 2028.",
+   "B1"
+  ],
+  [
+   "default",
+   "n.",
+   "違約；倒帳",
+   "The risk of default is low for this customer.",
+   "B2"
+  ],
+  [
+   "refinance",
+   "v.",
+   "再融資；轉貸",
+   "We refinanced the loan at a lower rate.",
+   "C1"
+  ],
+  [
+   "covenant",
+   "n.",
+   "（貸款）契約條款",
+   "We must keep the debt ratio within the loan covenants.",
+   "C2"
+  ],
+  [
+   "guarantor",
+   "n.",
+   "保證人",
+   "A guarantor must also sign the loan agreement.",
+   "C1"
+  ],
+  [
+   "bank fee",
+   "n.",
+   "銀行手續費",
+   "International wires include a bank fee of 15 dollars.",
+   "B1"
+  ],
+  [
+   "SWIFT code",
+   "n.",
+   "SWIFT 銀行國際代碼",
+   "Please include the SWIFT code in the payment details.",
+   "B1"
+  ],
+  [
+   "beneficiary",
+   "n.",
+   "受款人；受益人",
+   "Check the beneficiary name before you send the wire.",
+   "B2"
+  ],
+  [
+   "remittance",
+   "n.",
+   "匯款",
+   "We received your remittance this morning.",
+   "B2"
+  ],
+  [
+   "outstanding",
+   "adj.",
+   "未付清的；未結清的",
+   "Three invoices are still outstanding.",
+   "B1"
+  ],
+  [
+   "overdue",
+   "adj.",
+   "逾期的",
+   "This payment is 15 days overdue.",
+   "B1"
+  ],
+  [
+   "credit limit",
+   "n.",
+   "信用額度上限",
+   "The customer has exceeded the credit limit.",
+   "B1"
+  ],
+  [
+   "central bank",
+   "n.",
+   "中央銀行",
+   "The central bank kept rates unchanged.",
+   "B1"
+  ],
+  [
+   "fixed rate",
+   "n.",
+   "固定利率",
+   "A fixed rate protects you if rates rise.",
+   "B1"
+  ],
+  [
+   "floating rate",
+   "n.",
+   "浮動利率",
+   "Most business loans use a floating rate.",
+   "B2"
+  ],
+  [
+   "annual percentage rate",
+   "n.",
+   "總費用年百分率",
+   "Compare the APR before you take a loan.",
+   "B2",
+   "APR"
+  ],
+  [
+   "bank guarantee",
+   "n.",
+   "銀行保證函",
+   "The tender requires a bank guarantee.",
+   "B2"
+  ],
+  [
+   "salary",
+   "n.",
+   "薪水",
+   "My salary is paid on the fifth of each month.",
+   "A2"
+  ],
+  [
+   "income",
+   "n.",
+   "收入",
+   "Rent should be under a third of your income.",
+   "A2"
+  ],
+  [
+   "savings",
+   "n.",
+   "儲蓄；積蓄",
+   "She keeps six months of savings for emergencies.",
+   "A2"
+  ],
+  [
+   "emergency fund",
+   "n.",
+   "緊急預備金",
+   "Build an emergency fund before you invest.",
+   "B1"
+  ],
+  [
+   "pension",
+   "n.",
+   "退休金",
+   "Employees contribute 6% of salary to their pension.",
+   "B1"
+  ],
+  [
+   "retirement",
+   "n.",
+   "退休",
+   "Start saving for retirement as early as possible.",
+   "A2"
+  ],
+  [
+   "insurance",
+   "n.",
+   "保險",
+   "Health insurance is provided by the company.",
+   "A2"
+  ],
+  [
+   "premium",
+   "n.",
+   "保費；溢價",
+   "The insurance premium went up this year.",
+   "B2"
+  ],
+  [
+   "compound interest",
+   "n.",
+   "複利",
+   "Compound interest grows your money over time.",
+   "B1"
+  ],
+  [
+   "diversify",
+   "v.",
+   "分散（投資）",
+   "Diversify your investments across different markets.",
+   "B2"
+  ],
+  [
+   "personal loan",
+   "n.",
+   "個人信用貸款",
+   "A personal loan usually has a higher rate.",
+   "B1"
+  ],
+  [
+   "debt",
+   "n.",
+   "債務",
+   "Pay off high-interest debt first.",
+   "A2"
+  ],
+  [
+   "pay off",
+   "phr. v.",
+   "還清",
+   "We plan to pay off the mortgage early.",
+   "B1"
+  ],
+  [
+   "afford",
+   "v.",
+   "負擔得起",
+   "We cannot afford new equipment this year.",
+   "A2"
+  ],
+  [
+   "affordable",
+   "adj.",
+   "負擔得起的；平價的",
+   "The new model is affordable for small labs.",
+   "B1"
+  ],
+  [
+   "financial advisor",
+   "n.",
+   "理財顧問",
+   "My financial advisor suggested low-cost index funds.",
+   "B1"
+  ],
+  [
+   "net worth",
+   "n.",
+   "淨資產",
+   "Your net worth is assets minus debts.",
+   "B2"
+  ],
+  [
+   "cost of living",
+   "n.",
+   "生活費用",
+   "The cost of living in Taipei keeps rising.",
+   "B1"
+  ],
+  [
+   "bonus",
+   "n.",
+   "獎金；紅利",
+   "The year-end bonus is paid before Lunar New Year.",
+   "A2"
+  ],
+  [
+   "annuity",
+   "n.",
+   "年金",
+   "An annuity pays a fixed amount every month.",
+   "C1"
+  ],
+  [
+   "passive income",
+   "n.",
+   "被動收入",
+   "Dividends are a good source of passive income.",
+   "B2"
+  ],
+  [
+   "wage",
+   "n.",
+   "工資",
+   "The minimum wage will increase next January.",
+   "A2"
+  ],
+  [
+   "stock market",
+   "n.",
+   "股市",
+   "The stock market fell 2% today.",
+   "A2"
+  ],
+  [
+   "share",
+   "n.",
+   "股份；股票",
+   "Mark bought 1,000 shares of the company.",
+   "B1"
+  ],
+  [
+   "stock exchange",
+   "n.",
+   "證券交易所",
+   "The company is listed on the Taiwan Stock Exchange.",
+   "B1"
+  ],
+  [
+   "listed company",
+   "n.",
+   "上市公司",
+   "Listed companies must publish quarterly reports.",
+   "B1"
+  ],
+  [
+   "investor",
+   "n.",
+   "投資人",
+   "Investors reacted well to the earnings report.",
+   "A2"
+  ],
+  [
+   "bond",
+   "n.",
+   "債券",
+   "Government bonds are considered low risk.",
+   "B1"
+  ],
+  [
+   "yield",
+   "n.",
+   "殖利率；收益率",
+   "The dividend yield is about 4%.",
+   "B2"
+  ],
+  [
+   "mutual fund",
+   "n.",
+   "共同基金",
+   "She invests in a mutual fund every month.",
+   "B1"
+  ],
+  [
+   "exchange-traded fund",
+   "n.",
+   "指數股票型基金",
+   "Many young investors buy ETFs every month.",
+   "B2",
+   "ETF"
+  ],
+  [
+   "index fund",
+   "n.",
+   "指數型基金",
+   "An index fund has low fees.",
+   "B1"
+  ],
+  [
+   "market capitalization",
+   "n.",
+   "市值",
+   "TSMC has the largest market cap in Taiwan.",
+   "B2",
+   "market cap"
+  ],
+  [
+   "bull market",
+   "n.",
+   "多頭市場；牛市",
+   "Tech stocks led the bull market.",
+   "B1"
+  ],
+  [
+   "bear market",
+   "n.",
+   "空頭市場；熊市",
+   "Many investors sold during the bear market.",
+   "B1"
+  ],
+  [
+   "rally",
+   "n.",
+   "反彈；上漲行情",
+   "The market staged a rally after the rate cut.",
+   "B2"
+  ],
+  [
+   "plunge",
+   "v.",
+   "暴跌",
+   "Shares plunged 10% after the profit warning.",
+   "B2"
+  ],
+  [
+   "surge",
+   "v.",
+   "急漲；激增",
+   "Orders surged in the fourth quarter.",
+   "B2"
+  ],
+  [
+   "earnings call",
+   "n.",
+   "法說會",
+   "Analysts asked about margins on the earnings call.",
+   "B2"
+  ],
+  [
+   "analyst",
+   "n.",
+   "分析師",
+   "Analysts expect revenue to grow 15%.",
+   "B1"
+  ],
+  [
+   "broker",
+   "n.",
+   "券商；經紀人",
+   "Place the order through your broker.",
+   "B1"
+  ],
+  [
+   "capital gain",
+   "n.",
+   "資本利得",
+   "Some countries tax capital gains on stocks.",
+   "B2"
+  ],
+  [
+   "price-to-earnings ratio",
+   "n.",
+   "本益比",
+   "The stock trades at a P/E of 20.",
+   "C1",
+   "P/E"
+  ],
+  [
+   "blue-chip",
+   "adj.",
+   "績優的；藍籌的",
+   "Blue-chip stocks are popular with pension funds.",
+   "B2"
+  ],
+  [
+   "risk tolerance",
+   "n.",
+   "風險承受度",
+   "Your risk tolerance depends on your age and goals.",
+   "B2"
+  ],
+  [
+   "asset allocation",
+   "n.",
+   "資產配置",
+   "Review your asset allocation once a year.",
+   "B2"
+  ],
+  [
+   "long-term",
+   "adj.",
+   "長期的",
+   "We take a long-term view on investment.",
+   "B1"
+  ],
+  [
+   "short-term",
+   "adj.",
+   "短期的",
+   "Short-term loans must be repaid within a year.",
+   "B1"
+  ],
+  [
+   "securities",
+   "n.",
+   "有價證券",
+   "The fund holds mainly government securities.",
+   "C1"
+  ],
+  [
+   "futures",
+   "n.",
+   "期貨",
+   "Copper futures rose sharply this week.",
+   "B2"
+  ],
+  [
+   "stock option",
+   "n.",
+   "員工認股權；股票選擇權",
+   "Employees receive stock options after one year.",
+   "B2"
+  ],
+  [
+   "ex-dividend date",
+   "n.",
+   "除息日",
+   "Buy before the ex-dividend date to receive the dividend.",
+   "C1"
+  ],
+  [
+   "underperform",
+   "v.",
+   "表現落後",
+   "Our shares underperformed the index last year.",
+   "C1"
+  ],
+  [
+   "outperform",
+   "v.",
+   "表現優於",
+   "Tech stocks outperformed the market this year.",
+   "B2"
+  ],
+  [
+   "benchmark",
+   "n.",
+   "基準；指標",
+   "The fund beat its benchmark by 3%.",
+   "B2"
+  ],
+  [
+   "speculation",
+   "n.",
+   "投機",
+   "Speculation pushed prices far too high.",
+   "B2"
+  ],
+  [
+   "trading volume",
+   "n.",
+   "成交量",
+   "Trading volume was light before the holiday.",
+   "B2"
+  ],
+  [
+   "income tax",
+   "n.",
+   "所得稅",
+   "Income tax is withheld from your salary.",
+   "B1"
+  ],
+  [
+   "tax return",
+   "n.",
+   "所得稅申報（書）",
+   "File your tax return by the end of May.",
+   "B1"
+  ],
+  [
+   "value-added tax",
+   "n.",
+   "加值型營業稅",
+   "The price includes 5% VAT.",
+   "B1",
+   "VAT"
+  ],
+  [
+   "withholding tax",
+   "n.",
+   "扣繳稅款",
+   "A 20% withholding tax applies to the service fee.",
+   "C1"
+  ],
+  [
+   "tax deduction",
+   "n.",
+   "扣除額",
+   "Insurance premiums qualify for a tax deduction.",
+   "B2"
+  ],
+  [
+   "taxable",
+   "adj.",
+   "應稅的",
+   "Year-end bonuses are taxable income.",
+   "B2"
+  ],
+  [
+   "tax-exempt",
+   "adj.",
+   "免稅的",
+   "Exports are tax-exempt in many cases.",
+   "B2"
+  ],
+  [
+   "tax refund",
+   "n.",
+   "退稅",
+   "I got a tax refund of 8,000 dollars.",
+   "B1"
+  ],
+  [
+   "tax credit",
+   "n.",
+   "租稅抵減",
+   "R&D spending qualifies for a tax credit.",
+   "C1"
+  ],
+  [
+   "tax rate",
+   "n.",
+   "稅率",
+   "The corporate tax rate in Taiwan is 20%.",
+   "B1"
+  ],
+  [
+   "transfer pricing",
+   "n.",
+   "移轉訂價",
+   "Transfer pricing between subsidiaries must follow tax rules.",
+   "C2"
+  ],
+  [
+   "tax incentive",
+   "n.",
+   "租稅優惠",
+   "The government offers tax incentives for green energy.",
+   "B2"
+  ],
+  [
+   "customs duty",
+   "n.",
+   "關稅",
+   "Customs duty is paid when goods enter the country.",
+   "B2"
+  ],
+  [
+   "tariff",
+   "n.",
+   "關稅（稅則）",
+   "New tariffs raised the cost of imported parts.",
+   "B2"
+  ],
+  [
+   "tax evasion",
+   "n.",
+   "逃稅",
+   "Tax evasion can lead to heavy fines.",
+   "B2"
+  ],
+  [
+   "government uniform invoice",
+   "n.",
+   "統一發票",
+   "Please issue a government uniform invoice for this purchase.",
+   "B1"
+  ],
+  [
+   "tax identification number",
+   "n.",
+   "統一編號；稅籍編號",
+   "Please add our tax ID to the invoice.",
+   "B1",
+   "tax ID"
+  ],
+  [
+   "Incoterms",
+   "n.",
+   "國際貿易條規",
+   "Incoterms define who pays freight and insurance.",
+   "B2"
+  ],
+  [
+   "free on board",
+   "n.",
+   "船上交貨（FOB）",
+   "The price is quoted FOB Keelung.",
+   "B2",
+   "FOB"
+  ],
+  [
+   "CIF",
+   "abbr.",
+   "運費保險費在內價（含運保費）",
+   "Our quote is CIF Los Angeles.",
+   "B2"
+  ],
+  [
+   "ex works",
+   "n.",
+   "工廠交貨",
+   "The price is EXW Hsinchu, so you arrange pickup.",
+   "B2",
+   "EXW"
+  ],
+  [
+   "delivered duty paid",
+   "n.",
+   "完稅後交貨",
+   "Under DDP, the seller pays import duties.",
+   "C1",
+   "DDP"
+  ],
+  [
+   "free carrier",
+   "n.",
+   "貨交承運人",
+   "We ship FCA Taoyuan Airport.",
+   "C1",
+   "FCA"
+  ],
+  [
+   "letter of credit",
+   "n.",
+   "信用狀",
+   "The buyer opened an L/C for the full amount.",
+   "B2",
+   "L/C"
+  ],
+  [
+   "issuing bank",
+   "n.",
+   "開狀銀行",
+   "The issuing bank confirmed the L/C terms.",
+   "C1"
+  ],
+  [
+   "advising bank",
+   "n.",
+   "通知銀行",
+   "The advising bank sent us the L/C yesterday.",
+   "C1"
+  ],
+  [
+   "documents against payment",
+   "n.",
+   "付款交單",
+   "We accept D/P terms for this customer.",
+   "C1",
+   "D/P"
+  ],
+  [
+   "bill of lading",
+   "n.",
+   "提單",
+   "Send the original B/L to the bank.",
+   "B2",
+   "B/L"
+  ],
+  [
+   "commercial invoice",
+   "n.",
+   "商業發票",
+   "The commercial invoice must match the packing list.",
+   "B1"
+  ],
+  [
+   "packing list",
+   "n.",
+   "裝箱單",
+   "Attach the packing list to each carton.",
+   "B1"
+  ],
+  [
+   "certificate of origin",
+   "n.",
+   "產地證明書",
+   "Customs requires a certificate of origin.",
+   "B2"
+  ],
+  [
+   "customs clearance",
+   "n.",
+   "通關",
+   "Customs clearance took three days.",
+   "B1"
+  ],
+  [
+   "freight",
+   "n.",
+   "運費；貨運",
+   "Freight costs doubled during the shortage.",
+   "B1"
+  ],
+  [
+   "shipment",
+   "n.",
+   "出貨；貨運",
+   "The shipment leaves Kaohsiung on Monday.",
+   "A2"
+  ],
+  [
+   "consignee",
+   "n.",
+   "收貨人",
+   "Fill in the consignee address on the B/L.",
+   "C1"
+  ],
+  [
+   "payment terms",
+   "n.",
+   "付款條件",
+   "Our standard payment terms are net 30.",
+   "B1"
+  ],
+  [
+   "net 30",
+   "phr.",
+   "發票日後 30 天內付款",
+   "The invoice is due net 30.",
+   "B2"
+  ],
+  [
+   "cash in advance",
+   "n.",
+   "預付貨款",
+   "New customers must pay cash in advance.",
+   "B1"
+  ],
+  [
+   "open account",
+   "n.",
+   "記帳交易；賒帳",
+   "Long-term customers can buy on open account.",
+   "C1"
+  ],
+  [
+   "down payment",
+   "n.",
+   "頭期款；預付款",
+   "We made a 20% down payment.",
+   "B1"
+  ],
+  [
+   "pro forma invoice",
+   "n.",
+   "形式發票；預估發票",
+   "Please send a pro forma invoice for the deposit.",
+   "B2"
+  ],
+  [
+   "export",
+   "v.",
+   "出口",
+   "We export servers to the US and Europe.",
+   "A2"
+  ],
+  [
+   "import",
+   "v.",
+   "進口",
+   "We import memory chips from Korea.",
+   "A2"
+  ],
+  [
+   "trade surplus",
+   "n.",
+   "貿易順差",
+   "Taiwan recorded a large trade surplus with the US.",
+   "B1"
+  ],
+  [
+   "trade deficit",
+   "n.",
+   "貿易逆差",
+   "The trade deficit widened last year.",
+   "B1"
+  ],
+  [
+   "duty-free",
+   "adj.",
+   "免關稅的",
+   "These samples can enter the country duty-free.",
+   "B2"
+  ],
+  [
+   "freight forwarder",
+   "n.",
+   "貨運承攬商",
+   "The freight forwarder will book the flight.",
+   "B1"
+  ],
+  [
+   "currency",
+   "n.",
+   "貨幣；幣別",
+   "Which currency should we invoice in?",
+   "A2"
+  ],
+  [
+   "forward contract",
+   "n.",
+   "遠期外匯合約",
+   "We use forward contracts to lock the rate.",
+   "B2"
+  ],
+  [
+   "foreign exchange",
+   "n.",
+   "外匯",
+   "FX losses hurt our net income.",
+   "B2",
+   "FX"
+  ],
+  [
+   "appreciate",
+   "v.",
+   "升值",
+   "The NT dollar appreciated against the US dollar.",
+   "B2"
+  ],
+  [
+   "depreciate",
+   "v.",
+   "貶值",
+   "The yen depreciated sharply this year.",
+   "B2"
+  ],
+  [
+   "demurrage",
+   "n.",
+   "延滯費",
+   "Late pickup caused demurrage charges at the port.",
+   "C2"
+  ],
+  [
+   "purchase order",
+   "n.",
+   "採購單；訂單",
+   "We will issue the PO today.",
+   "B1",
+   "PO"
+  ],
+  [
+   "request for quotation",
+   "n.",
+   "詢價單",
+   "Send the RFQ to three suppliers.",
+   "B1",
+   "RFQ"
+  ],
+  [
+   "supplier",
+   "n.",
+   "供應商",
+   "We have two suppliers for this part.",
+   "A2"
+  ],
+  [
+   "vendor",
+   "n.",
+   "廠商；供應商",
+   "The vendor needs our tax ID for the invoice.",
+   "B1"
+  ],
+  [
+   "procurement",
+   "n.",
+   "採購",
+   "Procurement will negotiate the contract.",
+   "B2"
+  ],
+  [
+   "purchase",
+   "v.",
+   "購買；採購",
+   "We purchased two new burn-in ovens.",
+   "A2"
+  ],
+  [
+   "negotiate",
+   "v.",
+   "協商；議價",
+   "We negotiated a 3% price cut.",
+   "B1"
+  ],
+  [
+   "lead time",
+   "n.",
+   "交期；前置時間",
+   "Lead time for the PCB is six weeks.",
+   "B1"
+  ],
+  [
+   "minimum order quantity",
+   "n.",
+   "最小訂購量",
+   "The MOQ for this connector is 5,000 pieces.",
+   "B2",
+   "MOQ"
+  ],
+  [
+   "unit price",
+   "n.",
+   "單價",
+   "The unit price drops at higher volume.",
+   "A2"
+  ],
+  [
+   "volume discount",
+   "n.",
+   "數量折扣",
+   "Ask for a volume discount on 10,000 units.",
+   "B1"
+  ],
+  [
+   "bid",
+   "n.",
+   "投標；出價",
+   "Three companies submitted bids for the project.",
+   "B2"
+  ],
+  [
+   "tender",
+   "n.",
+   "標案；招標",
+   "We won the government tender.",
+   "C1"
+  ],
+  [
+   "contract",
+   "n.",
+   "合約",
+   "Sign the contract before production starts.",
+   "A2"
+  ],
+  [
+   "terms and conditions",
+   "n.",
+   "條款與條件",
+   "Please read the terms and conditions carefully.",
+   "B1"
+  ],
+  [
+   "price list",
+   "n.",
+   "價目表",
+   "Here is our latest price list.",
+   "A2"
+  ],
+  [
+   "valid",
+   "adj.",
+   "有效的",
+   "This quotation is valid for 30 days.",
+   "A2"
+  ],
+  [
+   "cost breakdown",
+   "n.",
+   "成本明細",
+   "Could you send a cost breakdown for the module?",
+   "B1"
+  ],
+  [
+   "price increase",
+   "n.",
+   "漲價",
+   "The supplier announced a 5% price increase.",
+   "A2"
+  ],
+  [
+   "approved vendor list",
+   "n.",
+   "合格供應商名單",
+   "The supplier is not on our AVL yet.",
+   "C1",
+   "AVL"
+  ],
+  [
+   "purchase requisition",
+   "n.",
+   "請購單",
+   "Submit a purchase requisition in the ERP system.",
+   "B2",
+   "PR"
+  ],
+  [
+   "sourcing",
+   "n.",
+   "採購尋源",
+   "Sourcing found a cheaper second supplier.",
+   "C1"
+  ],
+  [
+   "second source",
+   "n.",
+   "第二供應來源",
+   "We need a second source to reduce risk.",
+   "B2"
+  ],
+  [
+   "blanket order",
+   "n.",
+   "長期總括訂單",
+   "We placed a blanket order for the whole year.",
+   "C1"
+  ],
+  [
+   "goods receipt",
+   "n.",
+   "收貨；驗收入庫",
+   "Finance pays after the goods receipt is posted.",
+   "B2"
+  ],
+  [
+   "three-way match",
+   "n.",
+   "三方比對（採購單、收貨、發票）",
+   "The invoice failed the three-way match.",
+   "C2"
+  ],
+  [
+   "gross domestic product",
+   "n.",
+   "國內生產毛額",
+   "Taiwan's GDP grew 4% last year.",
+   "B1",
+   "GDP"
+  ],
+  [
+   "consumer price index",
+   "n.",
+   "消費者物價指數",
+   "The CPI rose 2.5% in November.",
+   "B2",
+   "CPI"
+  ],
+  [
+   "unemployment rate",
+   "n.",
+   "失業率",
+   "The unemployment rate fell to 3.4%.",
+   "B1"
+  ],
+  [
+   "recession",
+   "n.",
+   "經濟衰退",
+   "Many firms cut costs during the recession.",
+   "B2"
+  ],
+  [
+   "economic growth",
+   "n.",
+   "經濟成長",
+   "Economic growth slowed in the second half.",
+   "B1"
+  ],
+  [
+   "purchasing managers' index",
+   "n.",
+   "採購經理人指數",
+   "A PMI above 50 shows expansion.",
+   "C1",
+   "PMI"
+  ],
+  [
+   "rate hike",
+   "n.",
+   "升息",
+   "Another rate hike is expected in March.",
+   "B1"
+  ],
+  [
+   "rate cut",
+   "n.",
+   "降息",
+   "The rate cut boosted the stock market.",
+   "B1"
+  ],
+  [
+   "monetary policy",
+   "n.",
+   "貨幣政策",
+   "Monetary policy affects borrowing costs.",
+   "C1"
+  ],
+  [
+   "fiscal policy",
+   "n.",
+   "財政政策",
+   "Fiscal policy includes government spending and tax changes.",
+   "C1"
+  ],
+  [
+   "deflation",
+   "n.",
+   "通貨緊縮",
+   "Deflation can delay consumer spending.",
+   "B2"
+  ],
+  [
+   "stagflation",
+   "n.",
+   "停滯性通膨",
+   "Some economists warned of possible stagflation.",
+   "C2"
+  ],
+  [
+   "supply and demand",
+   "n.",
+   "供需",
+   "Memory prices follow supply and demand.",
+   "B1"
+  ],
+  [
+   "demand",
+   "n.",
+   "需求",
+   "Demand for AI servers is very strong.",
+   "A2"
+  ],
+  [
+   "export order",
+   "n.",
+   "外銷訂單",
+   "Taiwan's export orders hit a record high.",
+   "B1"
+  ],
+  [
+   "leading indicator",
+   "n.",
+   "領先指標",
+   "Export orders are a leading indicator for Taiwan.",
+   "C1"
+  ],
+  [
+   "downturn",
+   "n.",
+   "景氣下滑",
+   "The PC downturn hurt our margins.",
+   "B2"
+  ],
+  [
+   "boom",
+   "n.",
+   "繁榮；熱潮",
+   "The AI boom lifted server demand.",
+   "B1"
+  ],
+  [
+   "outlook",
+   "n.",
+   "前景；展望",
+   "The outlook for next year is cautious.",
+   "B1"
+  ],
+  [
+   "purchasing power",
+   "n.",
+   "購買力",
+   "High inflation reduces our purchasing power.",
+   "B2"
+  ],
+  [
+   "per capita",
+   "adj.",
+   "人均的",
+   "GDP per capita exceeded 33,000 dollars.",
+   "C1"
+  ],
+  [
+   "seasonally adjusted",
+   "adj.",
+   "經季節調整的",
+   "Seasonally adjusted retail sales rose 1.2%.",
+   "C1"
+  ],
+  [
+   "basis point",
+   "n.",
+   "基點",
+   "The Fed raised rates by 25 basis points.",
+   "C1"
+  ],
+  [
+   "cash",
+   "n.",
+   "現金",
+   "We keep enough cash to pay suppliers.",
+   "A2"
+  ],
+  [
+   "fee",
+   "n.",
+   "費用；手續費",
+   "There is no fee for local transfers.",
+   "A2"
+  ],
+  [
+   "charge",
+   "v.",
+   "收費；計費",
+   "The bank charges 1% for currency exchange.",
+   "A2"
+  ],
+  [
+   "refund",
+   "n.",
+   "退款",
+   "The customer asked for a full refund.",
+   "A2"
+  ],
+  [
+   "owe",
+   "v.",
+   "欠（款）",
+   "The customer still owes us 50,000 dollars.",
+   "A2"
+  ],
+  [
+   "earn",
+   "v.",
+   "賺取",
+   "Our bonds earn 3% a year.",
+   "A2"
+  ],
+  [
+   "spend",
+   "v.",
+   "花費",
+   "We spend too much on air freight.",
+   "A2"
+  ],
+  [
+   "save",
+   "v.",
+   "節省；儲蓄",
+   "Automation saves about 1 million dollars a year.",
+   "A2"
+  ],
+  [
+   "financial",
+   "adj.",
+   "財務的；金融的",
+   "The financial results will be released tomorrow.",
+   "A2"
+  ],
+  [
+   "economy",
+   "n.",
+   "經濟",
+   "The global economy is slowing down.",
+   "A2"
+  ],
+  [
+   "collection",
+   "n.",
+   "收款；催收",
+   "Collection of overdue payments is a priority.",
+   "B2"
+  ],
+  [
+   "due date",
+   "n.",
+   "到期日",
+   "The due date for this invoice is May 10.",
+   "A2"
+  ],
+  [
+   "late payment",
+   "n.",
+   "逾期付款",
+   "Late payment may result in an interest charge.",
+   "B1"
+  ],
+  [
+   "billing",
+   "n.",
+   "開立帳單；請款作業",
+   "Billing is done at the end of each month.",
+   "B1"
+  ],
+  [
+   "fund",
+   "n.",
+   "基金；資金",
+   "The pension fund invests mainly in bonds.",
+   "B1"
+  ]
+ ],
+ "listening": [
+  {
+   "title": "預算檢討會議：測試設備超支",
+   "type": "meeting",
+   "cefr": "B1",
+   "speakers": {
+    "A": "Kevin, test engineering manager",
+    "B": "Grace, finance controller",
+    "C": "Daniel, procurement buyer"
+   },
+   "lines": [
+    [
+     "A",
+     "Thanks for joining. Grace, can you start with where we are on the test equipment budget?"
+    ],
+    [
+     "B",
+     "Sure. We planned 12 million NT dollars for the year, but actual spending is already 10.5 million, and we still have one quarter left."
+    ],
+    [
+     "A",
+     "So we're on track to go over budget by about 15 percent?"
+    ],
+    [
+     "B",
+     "Roughly, yes. The main variance comes from the two burn-in chambers we bought in August. They were not in the original budget."
+    ],
+    [
+     "C",
+     "Those were urgent. The customer added a new burn-in requirement, and the lead time was ten weeks, so we couldn't wait."
+    ],
+    [
+     "B",
+     "I understand, but any unplanned capital expenditure over three million needs CFO approval. I couldn't find a signed approval form."
+    ],
+    [
+     "A",
+     "That's my mistake. I'll prepare the business case this week and get it signed off."
+    ],
+    [
+     "C",
+     "Also, I negotiated a 7 percent volume discount, so the final invoice is lower than the original quotation."
+    ],
+    [
+     "B",
+     "Good. Please send me the final invoice so I can update the forecast. Can we move anything else to next year?"
+    ],
+    [
+     "A",
+     "We can push the oscilloscope upgrade to the first quarter. That saves about 1.2 million."
+    ],
+    [
+     "B",
+     "Then we'd finish only about 3 percent over budget. I can accept that if the approval is in place."
+    ],
+    [
+     "A",
+     "Great. Daniel, please hold the oscilloscope purchase order until January."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Why is the test equipment budget expected to go over?",
+     "opts": [
+      "Salaries increased",
+      "Two unplanned burn-in chambers were bought",
+      "Freight costs went up",
+      "The exchange rate changed"
+     ],
+     "a": 1,
+     "why": "Grace 說主要差異來自八月買的兩台 burn-in 設備，原本不在預算內。"
+    },
+    {
+     "q": "What was missing for the burn-in chamber purchase?",
+     "opts": [
+      "A supplier quotation",
+      "A packing list",
+      "A signed CFO approval",
+      "A delivery date"
+     ],
+     "a": 2,
+     "why": "超過三百萬的非預期資本支出需要財務長核准，但 Grace 找不到簽好的核准單。"
+    },
+    {
+     "q": "What did Daniel get from the supplier?",
+     "opts": [
+      "A 7 percent volume discount",
+      "A shorter lead time",
+      "Free shipping",
+      "A longer warranty"
+     ],
+     "a": 0,
+     "why": "Daniel 提到他議到 7% 的數量折扣，所以最終發票金額比報價低。"
+    },
+    {
+     "q": "What will be moved to next year?",
+     "opts": [
+      "The burn-in chambers",
+      "The CFO meeting",
+      "The business case",
+      "The oscilloscope upgrade"
+     ],
+     "a": 3,
+     "why": "Kevin 說可以把示波器升級延到明年第一季，約省 120 萬。"
+    }
+   ]
+  },
+  {
+   "title": "電話確認信用狀文件瑕疵",
+   "type": "phone",
+   "cefr": "B2",
+   "speakers": {
+    "A": "Emma, export sales coordinator",
+    "B": "Brian, trade finance officer at the bank"
+   },
+   "lines": [
+    [
+     "A",
+     "Hi Brian, this is Emma from the export team. I'm calling about the documents we presented under the letter of credit last Friday."
+    ],
+    [
+     "B",
+     "Hi Emma. Yes, I've reviewed them. Unfortunately, we found two discrepancies."
+    ],
+    [
+     "A",
+     "Oh no. What are they?"
+    ],
+    [
+     "B",
+     "First, the description of goods on the commercial invoice doesn't match the L/C exactly. The L/C says network switches, model AS7726, but your invoice only says Ethernet switches."
+    ],
+    [
+     "A",
+     "I see. We can reissue the invoice with the exact wording. What's the second one?"
+    ],
+    [
+     "B",
+     "The bill of lading is dated March 18, but the latest shipment date in the L/C was March 15."
+    ],
+    [
+     "A",
+     "That's a bigger problem. The vessel was delayed by the typhoon. Can we fix that?"
+    ],
+    [
+     "B",
+     "Not by changing the documents. You'll need to ask the buyer to accept the discrepancy, or request an amendment to the L/C."
+    ],
+    [
+     "A",
+     "How long does an amendment usually take?"
+    ],
+    [
+     "B",
+     "It depends on the issuing bank, but usually three to five working days. Also note there's a discrepancy fee of 80 US dollars."
+    ],
+    [
+     "A",
+     "Understood. I'll contact the buyer today and send you the corrected invoice by tomorrow."
+    ],
+    [
+     "B",
+     "Sounds good. Once we receive the amendment, we'll forward the documents to the issuing bank for payment."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Why is Emma calling Brian?",
+     "opts": [
+      "To open a new bank account",
+      "To discuss problems with documents under an L/C",
+      "To ask about today's exchange rate",
+      "To book space on a vessel"
+     ],
+     "a": 1,
+     "why": "Emma 一開始就說她是為了上週五依信用狀提交的文件打來的。"
+    },
+    {
+     "q": "What is wrong with the commercial invoice?",
+     "opts": [
+      "The amount is too high",
+      "It is missing a signature",
+      "The goods description does not match the L/C",
+      "It uses the wrong currency"
+     ],
+     "a": 2,
+     "why": "Brian 指出發票上的貨品描述和信用狀上的文字不完全一致。"
+    },
+    {
+     "q": "Why is the bill of lading a problem?",
+     "opts": [
+      "It is dated after the latest shipment date",
+      "It shows the wrong consignee",
+      "It was lost in the mail",
+      "It is only a copy"
+     ],
+     "a": 0,
+     "why": "提單日期是 3 月 18 日，晚於信用狀規定的最後裝船日 3 月 15 日。"
+    },
+    {
+     "q": "What will Emma do next?",
+     "opts": [
+      "Cancel the order",
+      "Pay the buyer a penalty",
+      "Ship the goods again",
+      "Contact the buyer and send a corrected invoice"
+     ],
+     "a": 3,
+     "why": "Emma 最後說今天會聯絡買方，明天前寄出更正後的發票。"
+    }
+   ]
+  },
+  {
+   "title": "第三季財務結果簡報",
+   "type": "presentation",
+   "cefr": "B2",
+   "speakers": {
+    "A": "Jennifer, finance director"
+   },
+   "lines": [
+    [
+     "A",
+     "Good morning, everyone. Let me walk you through our third-quarter financial results."
+    ],
+    [
+     "A",
+     "Revenue reached 8.6 billion NT dollars, up 18 percent year over year, mainly driven by strong demand for AI servers."
+    ],
+    [
+     "A",
+     "Gross margin was 21.4 percent, down from 23 percent last quarter. The main reason is higher memory and component costs."
+    ],
+    [
+     "A",
+     "Operating expenses were well controlled at 9 percent of revenue, so operating income still grew 12 percent."
+    ],
+    [
+     "A",
+     "Net income was 610 million, and earnings per share came in at 1.85 dollars."
+    ],
+    [
+     "A",
+     "On the balance sheet, inventory increased by 30 percent because we built products ahead of fourth-quarter shipments."
+    ],
+    [
+     "A",
+     "As a result, operating cash flow was negative this quarter, but we expect it to turn positive in the fourth quarter as customers pay."
+    ],
+    [
+     "A",
+     "We also locked in about half of our US dollar receivables with forward contracts to reduce exchange rate risk."
+    ],
+    [
+     "A",
+     "Looking ahead, we expect fourth-quarter revenue to grow 5 to 8 percent quarter over quarter, with gross margin around 21 percent."
+    ],
+    [
+     "A",
+     "Our capital expenditure plan for next year is 1.2 billion, mostly for new test lines. I'm happy to take questions now."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "What mainly drove revenue growth?",
+     "opts": [
+      "Lower selling prices",
+      "Strong demand for AI servers",
+      "A new acquisition",
+      "Exchange rate gains"
+     ],
+     "a": 1,
+     "why": "Jennifer 說營收年增 18%，主要來自 AI 伺服器的強勁需求。"
+    },
+    {
+     "q": "Why did gross margin decline?",
+     "opts": [
+      "Higher memory and component costs",
+      "Higher salaries",
+      "Lower sales volume",
+      "New tax rules"
+     ],
+     "a": 0,
+     "why": "毛利率從 23% 降到 21.4%，主因是記憶體與零組件成本上升。"
+    },
+    {
+     "q": "Why was operating cash flow negative?",
+     "opts": [
+      "A large dividend payment",
+      "An early loan repayment",
+      "Inventory built for fourth-quarter shipments",
+      "A one-time tax payment"
+     ],
+     "a": 2,
+     "why": "為了第四季出貨提前備貨，存貨增加 30%，造成營業現金流為負。"
+    },
+    {
+     "q": "How did the company reduce exchange rate risk?",
+     "opts": [
+      "By moving production overseas",
+      "By invoicing in NT dollars",
+      "By selling its receivables",
+      "By using forward contracts"
+     ],
+     "a": 3,
+     "why": "公司用遠期外匯合約鎖定約一半美元應收帳款的匯率。"
+    },
+    {
+     "q": "What is the revenue outlook for the fourth quarter?",
+     "opts": [
+      "Flat compared with Q3",
+      "A decline of 5 percent",
+      "Growth of 5 to 8 percent quarter over quarter",
+      "Growth of 18 percent year over year"
+     ],
+     "a": 2,
+     "why": "她預估第四季營收季增 5% 到 8%。"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "title": "出差與費用核退辦法摘錄",
+   "type": "spec",
+   "cefr": "B1",
+   "text": "Travel and Expense Reimbursement Policy (Section 4)\n\n4.1 All business trips must be approved by your direct manager before booking. Trips outside Asia also need approval from the department head.\n\n4.2 Employees should book economy class for flights under eight hours. Business class is allowed only for flights longer than eight hours and must be approved in advance.\n\n4.3 The daily meal allowance is 60 US dollars in Asia and 80 US dollars in Europe and North America. Alcohol is not reimbursed.\n\n4.4 Hotel costs are reimbursed up to the limit listed in Appendix B for each city. If the hotel is more expensive, the employee pays the difference unless the manager approves an exception in writing.\n\n4.5 Submit your expense report in the ERP system within 30 days after the trip. Attach an original receipt or a clear scan for every item over 25 US dollars. Reports submitted after 60 days will not be reimbursed.\n\n4.6 Expenses paid in foreign currency are converted at the bank exchange rate on the payment date. Credit card statements may be used as proof of the rate.\n\n4.7 Finance will reimburse approved expenses with the next monthly salary payment.",
+   "questions": [
+    {
+     "q": "Who must approve a trip to Germany?",
+     "opts": [
+      "Only the direct manager",
+      "The direct manager and the department head",
+      "Only the finance team",
+      "The CFO"
+     ],
+     "a": 1,
+     "why": "4.1 規定所有出差需直屬主管核准，亞洲以外的行程還需部門主管核准。"
+    },
+    {
+     "q": "What is the meal allowance per day in Asia?",
+     "opts": [
+      "25 US dollars",
+      "80 US dollars",
+      "60 US dollars",
+      "No allowance"
+     ],
+     "a": 2,
+     "why": "4.3 寫明亞洲每日餐費津貼為 60 美元。"
+    },
+    {
+     "q": "When must receipts be attached?",
+     "opts": [
+      "For every item over 25 US dollars",
+      "Only for hotel costs",
+      "Only for flights",
+      "Only when the manager asks"
+     ],
+     "a": 0,
+     "why": "4.5 要求每筆超過 25 美元的項目都要附收據正本或清楚的掃描檔。"
+    },
+    {
+     "q": "What happens if an expense report is submitted 70 days after the trip?",
+     "opts": [
+      "It is paid with a late fee",
+      "It needs CFO approval",
+      "It is converted at a new rate",
+      "It will not be reimbursed"
+     ],
+     "a": 3,
+     "why": "4.5 最後一句說超過 60 天才提交的報告不予核退。"
+    }
+   ],
+   "glossary": [
+    {
+     "en": "reimbursement",
+     "zh": "費用核退"
+    },
+    {
+     "en": "allowance",
+     "zh": "津貼"
+    },
+    {
+     "en": "receipt",
+     "zh": "收據"
+    },
+    {
+     "en": "expense report",
+     "zh": "費用報告"
+    },
+    {
+     "en": "exchange rate",
+     "zh": "匯率"
+    },
+    {
+     "en": "exception",
+     "zh": "例外"
+    }
+   ]
+  },
+  {
+   "title": "供應商郵件：報價與付款條件調整",
+   "type": "email",
+   "cefr": "B2",
+   "text": "Subject: Revised quotation for PSU modules (RFQ-2611)\n\nDear Kevin,\n\nThank you for your request for quotation dated November 20. Please find our revised quotation attached.\n\nBased on your forecast of 12,000 units per year, we can offer a unit price of 42.50 US dollars, which is 6 percent lower than our previous offer. This price is FOB Kaohsiung and is valid until January 31. The minimum order quantity is 1,000 units per shipment, and the standard lead time is eight weeks.\n\nRegarding payment terms, we understand you would prefer net 60. Unfortunately, because copper and memory prices have risen sharply, we can only offer net 45 at this price. If you can accept 30 percent T/T in advance for the first order, we are willing to move to net 60 from the second order onward.\n\nPlease also note that the price does not include customs duty or VAT at the destination. If you need DDP terms, we can provide a separate quote through our freight forwarder.\n\nWe would be happy to discuss a blanket order for the full year, which would allow us to secure materials and keep the price stable.\n\nBest regards,\nSophie Lin\nSales Manager",
+   "questions": [
+    {
+     "q": "How does the new unit price compare with the previous offer?",
+     "opts": [
+      "It is 6 percent higher",
+      "It is the same",
+      "It is 6 percent lower",
+      "It is 30 percent lower"
+     ],
+     "a": 2,
+     "why": "信中說 42.50 美元比上次報價低 6%。"
+    },
+    {
+     "q": "Under what condition will the supplier accept net 60?",
+     "opts": [
+      "If the buyer orders 12,000 units at once",
+      "If the buyer pays 30 percent in advance on the first order",
+      "If the buyer accepts DDP terms",
+      "If copper prices fall"
+     ],
+     "a": 1,
+     "why": "若第一張訂單先以電匯預付 30%，從第二張訂單起可改為 net 60。"
+    },
+    {
+     "q": "Which cost is NOT included in the quoted price?",
+     "opts": [
+      "Customs duty at the destination",
+      "Packing",
+      "Delivery to the port in Kaohsiung",
+      "Product testing"
+     ],
+     "a": 0,
+     "why": "信中明確說價格不含目的地的關稅與加值稅。"
+    },
+    {
+     "q": "Why does the supplier suggest a blanket order?",
+     "opts": [
+      "To shorten the lead time to two weeks",
+      "To avoid customs clearance",
+      "To change the Incoterms",
+      "To secure materials and keep the price stable"
+     ],
+     "a": 3,
+     "why": "最後一段說年度總括訂單能讓他們先確保材料並維持價格穩定。"
+    }
+   ],
+   "glossary": [
+    {
+     "en": "quotation",
+     "zh": "報價單"
+    },
+    {
+     "en": "unit price",
+     "zh": "單價"
+    },
+    {
+     "en": "FOB",
+     "zh": "船上交貨"
+    },
+    {
+     "en": "minimum order quantity",
+     "zh": "最小訂購量"
+    },
+    {
+     "en": "lead time",
+     "zh": "交期"
+    },
+    {
+     "en": "net 45",
+     "zh": "發票日後 45 天付款"
+    },
+    {
+     "en": "T/T in advance",
+     "zh": "電匯預付"
+    },
+    {
+     "en": "blanket order",
+     "zh": "長期總括訂單"
+    }
+   ]
+  },
+  {
+   "title": "十一月部門預算差異報告",
+   "type": "report",
+   "cefr": "B2",
+   "text": "November Budget Variance Report: Test Engineering Department\n\nSummary\nTotal spending in November was 4.82 million NT dollars against a budget of 4.30 million, an unfavorable variance of 12 percent. Year-to-date spending is 46.1 million, or 3 percent over the annual plan.\n\nKey variances\nCapital expenditure was 0.65 million over budget because two burn-in chambers were delivered earlier than planned. This is a timing difference only; the same amount will not be spent in January.\n\nMaterial and consumable costs were 0.21 million over budget. The main driver was a 20 percent price increase for test sockets, which we did not include in the forecast.\n\nLabor cost was 0.34 million under budget because two open positions have not yet been filled.\n\nOverhead was in line with the budget.\n\nActions\n1. Procurement will ask a second source for test sockets and expects a new quotation by December 15.\n2. Finance will update the rolling forecast to include the new socket price.\n3. The department will keep the hiring plan unchanged, so labor cost is expected to return to budget in the first quarter.\n\nConclusion\nAfter adjusting for timing differences, we expect to finish the year within 1 percent of the approved budget.",
+   "questions": [
+    {
+     "q": "What was the total variance in November?",
+     "opts": [
+      "3 percent favorable",
+      "12 percent unfavorable",
+      "1 percent unfavorable",
+      "20 percent unfavorable"
+     ],
+     "a": 1,
+     "why": "摘要寫十一月支出 482 萬、預算 430 萬，不利差異 12%。"
+    },
+    {
+     "q": "Why was capital expenditure over budget?",
+     "opts": [
+      "Equipment arrived earlier than planned",
+      "The equipment price went up",
+      "Extra equipment was bought",
+      "The exchange rate changed"
+     ],
+     "a": 0,
+     "why": "報告說兩台 burn-in 設備比預定早交貨，只是時間差異。"
+    },
+    {
+     "q": "Why was labor cost under budget?",
+     "opts": [
+      "Salaries were cut",
+      "Overtime was reduced",
+      "Two open positions were not filled",
+      "Contractors were used"
+     ],
+     "a": 2,
+     "why": "人工成本低於預算是因為兩個職缺還沒補人。"
+    },
+    {
+     "q": "What will procurement do about the test sockets?",
+     "opts": [
+      "Cancel the order",
+      "Pay in advance",
+      "Accept the price increase",
+      "Get a quote from a second source"
+     ],
+     "a": 3,
+     "why": "行動項目 1 說採購會向第二供應來源詢價，預計 12 月 15 日前取得新報價。"
+    }
+   ],
+   "glossary": [
+    {
+     "en": "variance",
+     "zh": "差異"
+    },
+    {
+     "en": "unfavorable",
+     "zh": "不利的"
+    },
+    {
+     "en": "year-to-date",
+     "zh": "年初至今"
+    },
+    {
+     "en": "timing difference",
+     "zh": "時間差異"
+    },
+    {
+     "en": "second source",
+     "zh": "第二供應來源"
+    },
+    {
+     "en": "rolling forecast",
+     "zh": "滾動式預測"
+    },
+    {
+     "en": "overhead",
+     "zh": "間接費用"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "title": "向供應商詢價",
+   "type": "email",
+   "cefr": "B1",
+   "task": "你是測試部門的工程師，需要採購 20 套治具用的連接器。請寫一封英文郵件給供應商 David 詢價。",
+   "points": [
+    "說明需要的料號與數量（20 套、每套 4 個）",
+    "詢問單價、交期與最小訂購量",
+    "請對方在下週五前回覆正式報價單"
+   ],
+   "minWords": 60,
+   "sample": "Dear David,\n\nWe are building 20 new test fixtures and need your connector, part number CN-4420. Each fixture uses four connectors, so the total quantity is 80 pieces.\n\nCould you please send us a formal quotation with the unit price, lead time and minimum order quantity? Please also let us know if you offer a volume discount for larger orders in the future.\n\nIt would be great if we could receive your quotation by next Friday, so we can submit the purchase requisition on time.\n\nThank you,\nKevin"
+  },
+  {
+   "title": "提醒客戶逾期款項",
+   "type": "email",
+   "cefr": "B2",
+   "task": "你在公司負責應收帳款。客戶 Northwind 有兩張發票已逾期 20 天。請寫一封禮貌但清楚的英文提醒郵件。",
+   "points": [
+    "列出逾期的兩張發票號碼、金額與到期日",
+    "請對方確認付款日期，或告知是否有問題",
+    "說明若再延遲可能影響後續出貨或信用額度"
+   ],
+   "minWords": 100,
+   "sample": "Dear Ms. Carter,\n\nI hope you are well. According to our records, the following invoices are now 20 days overdue:\n\n- Invoice INV-23088, 48,500 US dollars, due on November 30\n- Invoice INV-23102, 31,200 US dollars, due on December 3\n\nThe total outstanding amount is 79,700 US dollars. If payment has already been made, please send us the remittance advice so we can match it in our system. If there is any problem with the invoices, such as a price or quantity difference, please let me know and I will help resolve it quickly.\n\nCould you please confirm the expected payment date by this Friday? Please note that under our payment terms, further delay may affect your credit limit and could put the next shipment on hold.\n\nThank you for your cooperation.\n\nBest regards,\nEmily Wang\nAccounts Receivable"
+  },
+  {
+   "title": "新測試線投資評估摘要",
+   "type": "report",
+   "cefr": "C1",
+   "task": "主管要你寫一份英文摘要，評估是否購買一條新的自動化測試線（設備 3,600 萬元）。請整理財務分析並提出建議。",
+   "points": [
+    "說明投資金額與預期效益（人力節省、良率提升）",
+    "列出關鍵財務指標：淨現值、內部報酬率、回收期",
+    "說明主要風險與敏感度分析結果",
+    "提出明確建議與下一步"
+   ],
+   "minWords": 150,
+   "sample": "Investment Summary: Automated Test Line for AI Server Boards\n\nProposal\nWe propose investing 36 million NT dollars in a fully automated test line for AI server boards. The line would replace two manual lines and is expected to go live in the second quarter.\n\nExpected benefits\nThe new line would reduce headcount by eight operators, saving about 7.2 million per year in labor cost. Better fixtures and automatic retest logic should also raise first-pass yield from 94 to 97 percent, cutting scrap and rework by around 2.5 million per year.\n\nFinancial analysis\nUsing a 9 percent discount rate and a five-year life, the project has a net present value of 6.8 million and an internal rate of return of 15.6 percent, above our 12 percent hurdle rate. The payback period is 3.4 years.\n\nRisks\nThe main risk is volume. Our sensitivity analysis shows that if demand falls 20 percent below forecast, NPV drops to 1.1 million but stays positive. A one-quarter delay in installation would extend payback by about four months.\n\nRecommendation\nWe recommend approving the investment. Next steps are to finish the supplier evaluation by January 15, negotiate payment terms of 30 percent deposit and 70 percent after acceptance, and present the final business case to the CFO for sign-off."
+  }
+ ]
+}

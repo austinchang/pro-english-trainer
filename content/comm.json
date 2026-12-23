@@ -1,0 +1,4154 @@
+{
+ "id": "comm",
+ "old_cefr": [
+  "A2",
+  "A2",
+  "A2",
+  "A2",
+  "B1",
+  "B1",
+  "B1",
+  "A2",
+  "B1",
+  "A2",
+  "B1",
+  "B1",
+  "B2",
+  "B1",
+  "B2",
+  "B2",
+  "B1",
+  "B2",
+  "B2",
+  "B2",
+  "B2",
+  "B1",
+  "B1",
+  "B2",
+  "C1",
+  "B2",
+  "C1",
+  "C1",
+  "B2",
+  "B2",
+  "B2",
+  "B2",
+  "B2",
+  "B2",
+  "C1",
+  "C1"
+ ],
+ "words": [
+  [
+   "subject line",
+   "n.",
+   "主旨列",
+   "Please use a clear subject line for every test report.",
+   "A2"
+  ],
+  [
+   "carbon copy",
+   "n.",
+   "副本（CC）",
+   "Please keep our QA lead on carbon copy for this thread.",
+   "A2",
+   "CC"
+  ],
+  [
+   "blind carbon copy",
+   "n.",
+   "密件副本（BCC）",
+   "I put the customers in BCC to protect their addresses.",
+   "B1",
+   "BCC"
+  ],
+  [
+   "recipient",
+   "n.",
+   "收件人",
+   "Double-check the recipient list before you hit send.",
+   "B1"
+  ],
+  [
+   "forward",
+   "v.",
+   "轉寄",
+   "Could you forward the email to the factory team?",
+   "A2"
+  ],
+  [
+   "attachment",
+   "n.",
+   "附件",
+   "The attachment is too large for our mail server.",
+   "A2"
+  ],
+  [
+   "enclose",
+   "v.",
+   "隨函附上",
+   "I have enclosed the signed quotation for your review.",
+   "C1"
+  ],
+  [
+   "for your reference",
+   "phr.",
+   "供您參考",
+   "For your reference, the full log is in the shared folder.",
+   "B1"
+  ],
+  [
+   "for your information",
+   "phr.",
+   "供您參考（知悉即可）",
+   "FYI, the lab will be closed on Friday afternoon.",
+   "A2",
+   "FYI"
+  ],
+  [
+   "as soon as possible",
+   "phr.",
+   "儘快",
+   "Please send the updated schedule as soon as possible.",
+   "A2",
+   "ASAP"
+  ],
+  [
+   "end of day",
+   "phr.",
+   "今天下班前",
+   "I'll send you the test results by end of day.",
+   "B1",
+   "EOD"
+  ],
+  [
+   "out of office",
+   "phr.",
+   "不在辦公室；休假中",
+   "I'll be out of office until Monday, January 5.",
+   "A2",
+   "OOO"
+  ],
+  [
+   "auto-reply",
+   "n.",
+   "自動回覆",
+   "I got an auto-reply saying she's on vacation this week.",
+   "B1"
+  ],
+  [
+   "thread",
+   "n.",
+   "郵件串；討論串",
+   "Please keep all updates in this email thread.",
+   "B1"
+  ],
+  [
+   "reply all",
+   "phr. v.",
+   "全部回覆",
+   "Please don't reply all when only I need the answer.",
+   "A2"
+  ],
+  [
+   "draft",
+   "n.",
+   "草稿",
+   "I'll send you a draft of the proposal tomorrow.",
+   "A2"
+  ],
+  [
+   "proofread",
+   "v.",
+   "校對",
+   "Please proofread the email before sending it to the customer.",
+   "B2"
+  ],
+  [
+   "follow up",
+   "phr. v.",
+   "後續追蹤",
+   "I'll follow up with the supplier this afternoon.",
+   "B1"
+  ],
+  [
+   "follow-up",
+   "n.",
+   "後續追蹤（事項）",
+   "This is a quick follow-up on yesterday's call.",
+   "B2"
+  ],
+  [
+   "gentle reminder",
+   "n.",
+   "溫馨提醒",
+   "This is a gentle reminder that the report is due today.",
+   "B1"
+  ],
+  [
+   "kindly",
+   "adv.",
+   "敬請（禮貌用語）",
+   "Kindly confirm the delivery date by Friday.",
+   "B2"
+  ],
+  [
+   "at your earliest convenience",
+   "phr.",
+   "在您方便時儘早",
+   "Please review the contract at your earliest convenience.",
+   "B2"
+  ],
+  [
+   "look forward to",
+   "phr. v.",
+   "期待",
+   "We look forward to working with your team.",
+   "A2"
+  ],
+  [
+   "I hope this email finds you well",
+   "phr.",
+   "希望您一切安好（信件開頭）",
+   "I hope this email finds you well after the long holiday.",
+   "B1"
+  ],
+  [
+   "please be advised",
+   "phr.",
+   "特此通知",
+   "Please be advised that the office will close early today.",
+   "B2"
+  ],
+  [
+   "with regard to",
+   "phr.",
+   "關於",
+   "With regard to your request, we need two more days.",
+   "B2"
+  ],
+  [
+   "regarding",
+   "prep.",
+   "關於",
+   "I'm writing regarding the delayed shipment of test fixtures.",
+   "B2"
+  ],
+  [
+   "further to",
+   "phr.",
+   "承接（先前的聯繫）",
+   "Further to our call, here are the revised prices.",
+   "C1"
+  ],
+  [
+   "in response to",
+   "phr.",
+   "回應",
+   "In response to your question, the fix is ready.",
+   "B1"
+  ],
+  [
+   "as discussed",
+   "phr.",
+   "如先前討論",
+   "As discussed, we will ship the samples on Monday.",
+   "B1"
+  ],
+  [
+   "as per",
+   "phr.",
+   "依照",
+   "As per your request, I've updated the slides.",
+   "B2"
+  ],
+  [
+   "noted with thanks",
+   "phr.",
+   "已收到，謝謝",
+   "Noted with thanks; we will update the drawing today.",
+   "B2"
+  ],
+  [
+   "well received",
+   "phr.",
+   "已順利收到",
+   "Your files were well received, thank you.",
+   "B2"
+  ],
+  [
+   "confirm receipt",
+   "phr.",
+   "確認收到",
+   "Please confirm receipt of the purchase order.",
+   "B1"
+  ],
+  [
+   "respond",
+   "v.",
+   "回應；答覆",
+   "We will respond within two business days.",
+   "B1"
+  ],
+  [
+   "correspondence",
+   "n.",
+   "往來信件",
+   "Please keep all correspondence with the vendor on file.",
+   "C1"
+  ],
+  [
+   "inquiry",
+   "n.",
+   "詢問",
+   "Thank you for your inquiry about our test services.",
+   "B2"
+  ],
+  [
+   "urgent",
+   "adj.",
+   "緊急的",
+   "This is urgent because the line stops if we can't fix it.",
+   "A2"
+  ],
+  [
+   "priority",
+   "n.",
+   "優先事項",
+   "Customer issues are our top priority this week.",
+   "B1"
+  ],
+  [
+   "deadline",
+   "n.",
+   "截止期限",
+   "The deadline for the report is next Wednesday.",
+   "A2"
+  ],
+  [
+   "due",
+   "adj.",
+   "到期的；預定的",
+   "The quarterly report is due on Friday.",
+   "A2"
+  ],
+  [
+   "overdue",
+   "adj.",
+   "逾期的",
+   "Two action items from last month are still overdue.",
+   "B2"
+  ],
+  [
+   "signature",
+   "n.",
+   "簽名檔；簽名",
+   "Please add your phone number to your email signature.",
+   "A2"
+  ],
+  [
+   "salutation",
+   "n.",
+   "稱呼語（信件開頭）",
+   "Use \"Dear Ms. Wang\" as the salutation in formal letters.",
+   "B2"
+  ],
+  [
+   "closing",
+   "n.",
+   "結尾敬語",
+   "\"Best regards\" is a safe closing for business emails.",
+   "B1"
+  ],
+  [
+   "sincerely",
+   "adv.",
+   "敬上（信件結尾）",
+   "Yours sincerely, Kevin Lin, Test Engineering Manager.",
+   "A2"
+  ],
+  [
+   "letterhead",
+   "n.",
+   "印有公司抬頭的信紙",
+   "Please print the certificate on company letterhead.",
+   "C1"
+  ],
+  [
+   "reference number",
+   "n.",
+   "參考編號",
+   "Please quote the reference number in your reply.",
+   "B1"
+  ],
+  [
+   "to whom it may concern",
+   "phr.",
+   "敬啟者",
+   "Start with \"To whom it may concern\" if you don't know the name.",
+   "B2"
+  ],
+  [
+   "Dear Sir or Madam",
+   "phr.",
+   "敬啟者（不知對方姓名時）",
+   "Dear Sir or Madam, we are writing about invoice 2041.",
+   "B1"
+  ],
+  [
+   "yours faithfully",
+   "phr.",
+   "謹上（不知收件人姓名時）",
+   "End with \"Yours faithfully\" after \"Dear Sir or Madam.\"",
+   "C1"
+  ],
+  [
+   "enclosure",
+   "n.",
+   "隨函附件",
+   "The enclosure lists all serial numbers in the shipment.",
+   "C1"
+  ],
+  [
+   "postscript",
+   "n.",
+   "附言（P.S.）",
+   "Add a postscript only for a short, friendly extra note.",
+   "B2"
+  ],
+  [
+   "memo",
+   "n.",
+   "備忘錄；內部公告",
+   "HR sent a memo about the new travel policy.",
+   "B1"
+  ],
+  [
+   "template",
+   "n.",
+   "範本",
+   "Use the standard template for customer reports.",
+   "B1"
+  ],
+  [
+   "bullet point",
+   "n.",
+   "條列重點",
+   "Please list the open issues as bullet points.",
+   "B1"
+  ],
+  [
+   "highlight",
+   "v.",
+   "標示；強調",
+   "I highlighted the key changes in yellow.",
+   "B1"
+  ],
+  [
+   "flag",
+   "v.",
+   "標記；提出（問題）",
+   "Please flag any risks to me early.",
+   "B2"
+  ],
+  [
+   "escalate",
+   "v.",
+   "升級處理；呈報上級",
+   "If the vendor doesn't reply, escalate it to their manager.",
+   "B2"
+  ],
+  [
+   "escalation",
+   "n.",
+   "升級處理（事件）",
+   "The customer escalation reached our vice president yesterday.",
+   "C1"
+  ],
+  [
+   "chase",
+   "v.",
+   "催促",
+   "I'll chase the supplier for the missing documents.",
+   "B2"
+  ],
+  [
+   "nudge",
+   "n.",
+   "輕推提醒",
+   "Could you give Tom a nudge about the drawings?",
+   "B2"
+  ],
+  [
+   "circle back",
+   "phr. v.",
+   "回頭再談",
+   "Let's circle back to this after lunch.",
+   "B2"
+  ],
+  [
+   "keep you posted",
+   "phr.",
+   "隨時告知你最新進度",
+   "I'll keep you posted on the repair status.",
+   "B1"
+  ],
+  [
+   "in the loop",
+   "idiom",
+   "知情；掌握最新狀況",
+   "Please keep me in the loop on schedule changes.",
+   "B2"
+  ],
+  [
+   "out of the loop",
+   "idiom",
+   "不知情；狀況外",
+   "I was out of the loop while I was on leave.",
+   "B2"
+  ],
+  [
+   "get back to",
+   "phr. v.",
+   "回覆（某人）",
+   "I'll get back to you by Thursday.",
+   "A2"
+  ],
+  [
+   "reach out",
+   "phr. v.",
+   "聯繫",
+   "Please reach out if you have any questions about the report.",
+   "B2"
+  ],
+  [
+   "feel free to",
+   "phr.",
+   "請隨時（不用客氣）",
+   "Feel free to call me if anything is unclear.",
+   "B1"
+  ],
+  [
+   "don't hesitate to",
+   "phr.",
+   "請儘管（不要猶豫）",
+   "Please don't hesitate to contact me with any questions.",
+   "B1"
+  ],
+  [
+   "bear with me",
+   "idiom",
+   "請稍候；請耐心等候",
+   "Please bear with me while I find the file.",
+   "B2"
+  ],
+  [
+   "on behalf of",
+   "phr.",
+   "代表",
+   "I'm writing on behalf of our quality team.",
+   "B1"
+  ],
+  [
+   "point of contact",
+   "n.",
+   "聯絡窗口",
+   "Lisa will be your main point of contact for this project.",
+   "B1",
+   "POC"
+  ],
+  [
+   "distribution list",
+   "n.",
+   "郵件群組",
+   "Please add me to the project distribution list.",
+   "B2"
+  ],
+  [
+   "inbox",
+   "n.",
+   "收件匣",
+   "Your message is still sitting in my inbox.",
+   "A2"
+  ],
+  [
+   "unread",
+   "adj.",
+   "未讀的",
+   "I have over 200 unread emails after my trip.",
+   "A2"
+  ],
+  [
+   "archive",
+   "v.",
+   "歸檔（郵件）",
+   "I archive emails once the task is closed.",
+   "B1"
+  ],
+  [
+   "spam",
+   "n.",
+   "垃圾郵件",
+   "Your email went to my spam folder.",
+   "A2"
+  ],
+  [
+   "unsubscribe",
+   "v.",
+   "取消訂閱",
+   "You can unsubscribe from these updates at any time.",
+   "B1"
+  ],
+  [
+   "confidential",
+   "adj.",
+   "機密的",
+   "This document is confidential, so please don't forward it.",
+   "B1"
+  ],
+  [
+   "copy",
+   "v.",
+   "副本給（某人）",
+   "I've copied Emma on this email so she knows the plan.",
+   "B1"
+  ],
+  [
+   "typo",
+   "n.",
+   "打字錯誤",
+   "Sorry, there was a typo in the part number.",
+   "B1"
+  ],
+  [
+   "wordy",
+   "adj.",
+   "冗長的",
+   "The email is too wordy; please cut it in half.",
+   "B2"
+  ],
+  [
+   "clarity",
+   "n.",
+   "清晰度",
+   "Clarity matters more than fancy words in business writing.",
+   "B2"
+  ],
+  [
+   "call to action",
+   "n.",
+   "行動呼籲",
+   "End your email with a clear call to action.",
+   "B2",
+   "CTA"
+  ],
+  [
+   "agenda",
+   "n.",
+   "議程",
+   "I'll send the agenda before the meeting.",
+   "A2"
+  ],
+  [
+   "minutes",
+   "n.",
+   "會議記錄",
+   "Jenny will take the minutes today.",
+   "B1"
+  ],
+  [
+   "chair",
+   "v.",
+   "主持（會議）",
+   "Mark will chair the weekly quality meeting.",
+   "B1"
+  ],
+  [
+   "chairperson",
+   "n.",
+   "會議主席",
+   "The chairperson asked everyone to keep updates short.",
+   "B2"
+  ],
+  [
+   "facilitator",
+   "n.",
+   "引導者；主持人",
+   "A good facilitator keeps the discussion on track.",
+   "C1"
+  ],
+  [
+   "attendee",
+   "n.",
+   "與會者",
+   "Please share the slides with all attendees.",
+   "B1"
+  ],
+  [
+   "participant",
+   "n.",
+   "參與者",
+   "Each participant has five minutes to give an update.",
+   "B2"
+  ],
+  [
+   "quorum",
+   "n.",
+   "法定人數",
+   "We can't vote today because we don't have a quorum.",
+   "C2"
+  ],
+  [
+   "kick off",
+   "phr. v.",
+   "開始；啟動",
+   "Let's kick off the meeting with a quick safety update.",
+   "B1"
+  ],
+  [
+   "kickoff meeting",
+   "n.",
+   "啟動會議",
+   "The project kickoff meeting is next Monday.",
+   "B1"
+  ],
+  [
+   "agenda item",
+   "n.",
+   "議程項目",
+   "We have four agenda items to cover today.",
+   "B1"
+  ],
+  [
+   "move on",
+   "phr. v.",
+   "繼續下一項",
+   "If there are no more questions, let's move on.",
+   "A2"
+  ],
+  [
+   "go over",
+   "phr. v.",
+   "檢視；過一遍",
+   "Let's go over the test results together.",
+   "B1"
+  ],
+  [
+   "wrap up",
+   "phr. v.",
+   "收尾；結束",
+   "Let's wrap up and confirm who owns each task.",
+   "B1"
+  ],
+  [
+   "on track",
+   "phr.",
+   "進度正常",
+   "Are we still on track for the March release?",
+   "B1"
+  ],
+  [
+   "off topic",
+   "phr.",
+   "離題",
+   "Sorry, that's a bit off topic; let's discuss it later.",
+   "B1"
+  ],
+  [
+   "parking lot",
+   "n.",
+   "暫置區（會中暫緩討論的議題）",
+   "Let's put that question in the parking lot for now.",
+   "C1"
+  ],
+  [
+   "take this offline",
+   "phr.",
+   "會後再私下討論",
+   "Let's take this offline and talk after the call.",
+   "C1"
+  ],
+  [
+   "table",
+   "v.",
+   "暫緩討論；擱置",
+   "Let's table this topic until we have more data.",
+   "C1"
+  ],
+  [
+   "adjourn",
+   "v.",
+   "休會；散會",
+   "The meeting was adjourned at 4 p.m.",
+   "C1"
+  ],
+  [
+   "any other business",
+   "n.",
+   "臨時動議",
+   "Is there any other business before we close?",
+   "C1",
+   "AOB"
+  ],
+  [
+   "go around the table",
+   "phr.",
+   "輪流發言",
+   "Let's go around the table for quick updates.",
+   "B2"
+  ],
+  [
+   "status update",
+   "n.",
+   "進度更新",
+   "Please send me a status update every Friday.",
+   "B1"
+  ],
+  [
+   "input",
+   "n.",
+   "意見；建議",
+   "We need your input on the new test plan.",
+   "B1"
+  ],
+  [
+   "contribute",
+   "v.",
+   "貢獻；提出意見",
+   "Everyone is welcome to contribute ideas in this session.",
+   "B2"
+  ],
+  [
+   "interrupt",
+   "v.",
+   "打斷",
+   "Sorry to interrupt, but we're running out of time.",
+   "A2"
+  ],
+  [
+   "if I may",
+   "phr.",
+   "容我（插話）",
+   "If I may, I'd like to add one more point.",
+   "B2"
+  ],
+  [
+   "come in",
+   "phr. v.",
+   "插話發言",
+   "Could I come in here with a quick comment?",
+   "B2"
+  ],
+  [
+   "go ahead",
+   "phr. v.",
+   "請說；請繼續",
+   "Go ahead, Kevin, we're all listening.",
+   "A2"
+  ],
+  [
+   "floor",
+   "n.",
+   "發言權",
+   "I'll now give the floor to our test lead.",
+   "C1"
+  ],
+  [
+   "hand over to",
+   "phr. v.",
+   "交棒給（下一位講者）",
+   "I'll now hand over to Emma for the cost update.",
+   "B1"
+  ],
+  [
+   "consensus",
+   "n.",
+   "共識",
+   "We need a consensus before we change the process.",
+   "B2"
+  ],
+  [
+   "unanimous",
+   "adj.",
+   "一致同意的",
+   "The decision to delay the release was unanimous.",
+   "C1"
+  ],
+  [
+   "vote",
+   "v.",
+   "投票",
+   "Let's vote on the two options before we leave.",
+   "A2"
+  ],
+  [
+   "objection",
+   "n.",
+   "反對意見",
+   "If there are no objections, we'll go with plan B.",
+   "B2"
+  ],
+  [
+   "second",
+   "v.",
+   "附議",
+   "I second Mike's proposal to add two test stations.",
+   "C1"
+  ],
+  [
+   "brainstorm",
+   "v.",
+   "腦力激盪",
+   "Let's brainstorm ways to cut the test time.",
+   "B1"
+  ],
+  [
+   "time-box",
+   "v.",
+   "限定（討論）時間",
+   "Let's time-box this discussion to ten minutes.",
+   "C1"
+  ],
+  [
+   "run over",
+   "phr. v.",
+   "超時",
+   "The review may run over by ten minutes.",
+   "B2"
+  ],
+  [
+   "running late",
+   "phr.",
+   "遲到；進度延誤",
+   "I'm running late, so please start without me.",
+   "A2"
+  ],
+  [
+   "stand-up meeting",
+   "n.",
+   "站立會議（每日短會）",
+   "Our daily stand-up meeting starts at 9:15.",
+   "B1"
+  ],
+  [
+   "one-on-one",
+   "n.",
+   "一對一面談",
+   "I have a one-on-one with my manager this afternoon.",
+   "B1"
+  ],
+  [
+   "debrief",
+   "n.",
+   "事後檢討會",
+   "We'll hold a short debrief after the customer audit.",
+   "C1"
+  ],
+  [
+   "retrospective",
+   "n.",
+   "回顧會議",
+   "In the retrospective, the team listed three lessons learned.",
+   "C1"
+  ],
+  [
+   "takeaway",
+   "n.",
+   "重點收穫",
+   "The main takeaway is that we need more spare boards.",
+   "B2"
+  ],
+  [
+   "decision maker",
+   "n.",
+   "決策者",
+   "We need the decision maker in the room for this topic.",
+   "B2"
+  ],
+  [
+   "stakeholder",
+   "n.",
+   "利害關係人",
+   "Please share the summary with all stakeholders.",
+   "B2"
+  ],
+  [
+   "alignment",
+   "n.",
+   "共識；方向一致",
+   "This meeting is to get alignment on the new schedule.",
+   "C1"
+  ],
+  [
+   "align",
+   "v.",
+   "對齊；取得一致",
+   "Let's align on the priorities before Monday.",
+   "B2"
+  ],
+  [
+   "recurring meeting",
+   "n.",
+   "定期會議",
+   "The recurring meeting is every Tuesday at 10 a.m.",
+   "B1"
+  ],
+  [
+   "calendar invite",
+   "n.",
+   "行事曆邀請",
+   "I'll send you a calendar invite for Thursday.",
+   "A2"
+  ],
+  [
+   "decline",
+   "v.",
+   "婉拒",
+   "I had to decline the meeting because of a conflict.",
+   "B1"
+  ],
+  [
+   "scheduling conflict",
+   "n.",
+   "時間衝突",
+   "Sorry, I have a scheduling conflict at 3 p.m.",
+   "B2"
+  ],
+  [
+   "postpone",
+   "v.",
+   "延後",
+   "We need to postpone the design review to next week.",
+   "B1"
+  ],
+  [
+   "bring forward",
+   "phr. v.",
+   "提前",
+   "Can we bring forward the meeting to 2 p.m.?",
+   "B2"
+  ],
+  [
+   "call off",
+   "phr. v.",
+   "取消",
+   "We may call off the visit if the typhoon hits.",
+   "B1"
+  ],
+  [
+   "note-taker",
+   "n.",
+   "會議記錄者",
+   "Who will be the note-taker for today's meeting?",
+   "B2"
+  ],
+  [
+   "housekeeping",
+   "n.",
+   "會前事務說明",
+   "A bit of housekeeping first: please mute your mics.",
+   "C1"
+  ],
+  [
+   "digress",
+   "v.",
+   "離題",
+   "Sorry, I digress; let's get back to the yield issue.",
+   "C1"
+  ],
+  [
+   "tangent",
+   "n.",
+   "離題的話",
+   "That's an interesting tangent, but let's stay focused.",
+   "C1"
+  ],
+  [
+   "sidetracked",
+   "adj.",
+   "被岔開；偏離主題",
+   "We got sidetracked by the pricing question.",
+   "C1"
+  ],
+  [
+   "sum up",
+   "phr. v.",
+   "總結",
+   "To sum up, we need two more weeks of testing.",
+   "B1"
+  ],
+  [
+   "in a nutshell",
+   "idiom",
+   "簡單來說",
+   "In a nutshell, the new fixture saves ten minutes per unit.",
+   "B2"
+  ],
+  [
+   "bottom line",
+   "n.",
+   "重點；結論",
+   "The bottom line is that we can't ship this week.",
+   "B2"
+  ],
+  [
+   "next steps",
+   "n.",
+   "後續步驟",
+   "Let's agree on the next steps before we leave.",
+   "A2"
+  ],
+  [
+   "owner",
+   "n.",
+   "負責人",
+   "Who is the owner of the firmware issue?",
+   "B1"
+  ],
+  [
+   "assign",
+   "v.",
+   "指派",
+   "I'll assign this task to Ethan.",
+   "B1"
+  ],
+  [
+   "deliverable",
+   "n.",
+   "交付項目",
+   "The main deliverable is a validated test script.",
+   "B2"
+  ],
+  [
+   "timeline",
+   "n.",
+   "時程",
+   "Can you share a realistic timeline for the fix?",
+   "B1"
+  ],
+  [
+   "milestone",
+   "n.",
+   "里程碑",
+   "The next milestone is the pilot run in June.",
+   "B2"
+  ],
+  [
+   "show of hands",
+   "n.",
+   "舉手表決",
+   "Let's have a show of hands: who supports option B?",
+   "B2"
+  ],
+  [
+   "devil's advocate",
+   "n.",
+   "唱反調的人（刻意提出反方意見）",
+   "Let me play devil's advocate for a moment.",
+   "C1"
+  ],
+  [
+   "point taken",
+   "phr.",
+   "了解你的意思",
+   "Point taken; we'll add it to the next build.",
+   "B2"
+  ],
+  [
+   "agree to disagree",
+   "idiom",
+   "各自保留不同意見",
+   "On this topic, let's agree to disagree and move on.",
+   "B2"
+  ],
+  [
+   "hold that thought",
+   "idiom",
+   "先保留這個想法",
+   "Hold that thought; we'll come back to it after the break.",
+   "C1"
+  ],
+  [
+   "for the sake of time",
+   "phr.",
+   "為了節省時間",
+   "For the sake of time, I'll skip the details.",
+   "B2"
+  ],
+  [
+   "run through",
+   "phr. v.",
+   "快速過一遍",
+   "Let's quickly run through the open issues.",
+   "B2"
+  ],
+  [
+   "address",
+   "v.",
+   "處理；回應（問題）",
+   "We'll address your comments in the next version.",
+   "B2"
+  ],
+  [
+   "raise",
+   "v.",
+   "提出（問題）",
+   "Thanks for raising this issue in the meeting.",
+   "B1"
+  ],
+  [
+   "pending",
+   "adj.",
+   "待定的；處理中",
+   "Three customer requests are still pending.",
+   "B1"
+  ],
+  [
+   "touch on",
+   "phr. v.",
+   "簡短提及",
+   "I'll briefly touch on the budget at the end.",
+   "B2"
+  ],
+  [
+   "weigh in",
+   "phr. v.",
+   "提出意見",
+   "Kevin, would you like to weigh in on this?",
+   "B2"
+  ],
+  [
+   "chime in",
+   "phr. v.",
+   "插話；加入討論",
+   "Feel free to chime in if I miss anything.",
+   "B2"
+  ],
+  [
+   "bring up",
+   "phr. v.",
+   "提出（話題）",
+   "I'd like to bring up the testing budget next.",
+   "B1"
+  ],
+  [
+   "point out",
+   "phr. v.",
+   "指出",
+   "I'd like to point out one risk in this plan.",
+   "B1"
+  ],
+  [
+   "fill in",
+   "phr. v.",
+   "向…補充說明（漏掉的內容）",
+   "Can you fill in Mark on what he missed?",
+   "B1"
+  ],
+  [
+   "dial in",
+   "phr. v.",
+   "撥號加入（會議）",
+   "You can dial in from your phone if the link fails.",
+   "B1"
+  ],
+  [
+   "conference call",
+   "n.",
+   "電話會議",
+   "We have a conference call with the customer at 9 p.m.",
+   "A2"
+  ],
+  [
+   "video call",
+   "n.",
+   "視訊通話",
+   "Can we switch to a video call so I can share my screen?",
+   "A2"
+  ],
+  [
+   "mute",
+   "v.",
+   "靜音",
+   "Please mute your microphone when you're not speaking.",
+   "A2"
+  ],
+  [
+   "unmute",
+   "v.",
+   "取消靜音",
+   "You're still on mute; please unmute yourself.",
+   "A2"
+  ],
+  [
+   "screen sharing",
+   "n.",
+   "螢幕分享",
+   "Screen sharing isn't working on my laptop today.",
+   "B1"
+  ],
+  [
+   "breaking up",
+   "phr.",
+   "斷斷續續（訊號不良）",
+   "Sorry, you're breaking up; could you repeat that?",
+   "B1"
+  ],
+  [
+   "poor connection",
+   "n.",
+   "連線不良",
+   "I have a poor connection, so I'll turn off my camera.",
+   "B1"
+  ],
+  [
+   "lag",
+   "n.",
+   "延遲",
+   "There's a lag of a few seconds on the video.",
+   "B1"
+  ],
+  [
+   "echo",
+   "n.",
+   "回音",
+   "There's an echo on the line; could someone please mute?",
+   "B1"
+  ],
+  [
+   "background noise",
+   "n.",
+   "背景噪音",
+   "Please find a quiet room to reduce background noise.",
+   "B1"
+  ],
+  [
+   "hold on",
+   "phr. v.",
+   "稍等",
+   "Hold on a second, I'm looking for the file.",
+   "A2"
+  ],
+  [
+   "on hold",
+   "phr.",
+   "保留通話；暫停中",
+   "Sorry to keep you on hold for so long.",
+   "B1"
+  ],
+  [
+   "transfer",
+   "v.",
+   "轉接",
+   "Let me transfer you to our sales department.",
+   "B1"
+  ],
+  [
+   "extension",
+   "n.",
+   "分機",
+   "You can reach me at extension 2137.",
+   "B1"
+  ],
+  [
+   "speak up",
+   "phr. v.",
+   "說大聲點",
+   "Could you speak up a little? I can't hear you.",
+   "A2"
+  ],
+  [
+   "catch",
+   "v.",
+   "聽清楚",
+   "Sorry, I didn't catch your last name.",
+   "B1"
+  ],
+  [
+   "spell",
+   "v.",
+   "拼寫",
+   "Could you spell your email address for me, please?",
+   "A2"
+  ],
+  [
+   "leave a message",
+   "phr.",
+   "留言",
+   "Would you like to leave a message for him?",
+   "A2"
+  ],
+  [
+   "voicemail",
+   "n.",
+   "語音信箱",
+   "I left a voicemail, but she hasn't called back.",
+   "A2"
+  ],
+  [
+   "call back",
+   "phr. v.",
+   "回電",
+   "Can I call back in ten minutes?",
+   "A2"
+  ],
+  [
+   "missed call",
+   "n.",
+   "未接來電",
+   "I saw a missed call from the factory this morning.",
+   "A2"
+  ],
+  [
+   "get through",
+   "phr. v.",
+   "打通（電話）",
+   "I couldn't get through to the supplier this morning.",
+   "B1"
+  ],
+  [
+   "cut off",
+   "phr. v.",
+   "（通話）斷線",
+   "Sorry, we got cut off; let me call you again.",
+   "B1"
+  ],
+  [
+   "reconnect",
+   "v.",
+   "重新連線",
+   "I'll reconnect if the call drops again.",
+   "B1"
+  ],
+  [
+   "drop off",
+   "phr. v.",
+   "先離開（會議）",
+   "I have to drop off at 4 for another meeting.",
+   "B1"
+  ],
+  [
+   "jump on a call",
+   "phr.",
+   "快速開個電話會議",
+   "Can we jump on a call to sort this out?",
+   "B2"
+  ],
+  [
+   "hop off",
+   "phr. v.",
+   "先離開（線上會議）",
+   "I need to hop off now; thanks, everyone.",
+   "B2"
+  ],
+  [
+   "webinar",
+   "n.",
+   "線上研討會",
+   "We'll host a webinar on the new test platform.",
+   "B2"
+  ],
+  [
+   "meeting link",
+   "n.",
+   "會議連結",
+   "I'll put the meeting link in the invite.",
+   "B1"
+  ],
+  [
+   "waiting room",
+   "n.",
+   "（線上會議）等候室",
+   "Please admit the customer from the waiting room.",
+   "B2"
+  ],
+  [
+   "host",
+   "n.",
+   "主持人",
+   "Only the host can record the meeting.",
+   "A2"
+  ],
+  [
+   "recording",
+   "n.",
+   "錄影；錄音",
+   "I'll share the recording after the session.",
+   "A2"
+  ],
+  [
+   "time zone",
+   "n.",
+   "時區",
+   "Let's find a time that works across time zones.",
+   "A2"
+  ],
+  [
+   "time difference",
+   "n.",
+   "時差",
+   "The time difference with Texas is 14 hours in winter.",
+   "B1"
+  ],
+  [
+   "bandwidth",
+   "n.",
+   "心力；餘裕（口語）",
+   "I don't have the bandwidth to review this today.",
+   "C1"
+  ],
+  [
+   "audio",
+   "n.",
+   "音訊",
+   "My audio isn't working, so I'll type in the chat.",
+   "A2"
+  ],
+  [
+   "small talk",
+   "n.",
+   "閒聊",
+   "A little small talk helps before a negotiation.",
+   "B1"
+  ],
+  [
+   "who's calling",
+   "phr.",
+   "請問哪位？（電話用語）",
+   "May I ask who's calling, please?",
+   "A2"
+  ],
+  [
+   "return your call",
+   "phr.",
+   "回您電話",
+   "Sorry I missed you; I'll return your call after lunch.",
+   "B1"
+  ],
+  [
+   "presentation",
+   "n.",
+   "簡報",
+   "My presentation will take about fifteen minutes.",
+   "A2"
+  ],
+  [
+   "presenter",
+   "n.",
+   "簡報者",
+   "Each presenter has ten minutes plus questions.",
+   "B1"
+  ],
+  [
+   "slide",
+   "n.",
+   "投影片",
+   "Please go back to the previous slide.",
+   "A2"
+  ],
+  [
+   "slide deck",
+   "n.",
+   "簡報檔",
+   "I'll send the slide deck after the meeting.",
+   "B1"
+  ],
+  [
+   "handout",
+   "n.",
+   "講義",
+   "Handouts are on the table at the back of the room.",
+   "B2"
+  ],
+  [
+   "outline",
+   "n.",
+   "大綱",
+   "Here's an outline of today's presentation.",
+   "B1"
+  ],
+  [
+   "overview",
+   "n.",
+   "概述",
+   "Let me give you a brief overview of the project.",
+   "B1"
+  ],
+  [
+   "objective",
+   "n.",
+   "目標",
+   "The objective of this talk is to explain the new flow.",
+   "B1"
+  ],
+  [
+   "walk through",
+   "phr. v.",
+   "逐步說明",
+   "I'll walk through the setup step by step.",
+   "B1"
+  ],
+  [
+   "illustrate",
+   "v.",
+   "說明；舉例說明",
+   "This chart illustrates the drop in failure rate.",
+   "B2"
+  ],
+  [
+   "demonstrate",
+   "v.",
+   "示範；證明",
+   "I'll demonstrate the new GUI in a moment.",
+   "B1"
+  ],
+  [
+   "demo",
+   "n.",
+   "展示；示範",
+   "We'll do a live demo of the dashboard.",
+   "A2"
+  ],
+  [
+   "visual aid",
+   "n.",
+   "視覺輔助工具",
+   "Good visual aids make data easier to understand.",
+   "C1"
+  ],
+  [
+   "bar chart",
+   "n.",
+   "長條圖",
+   "The bar chart compares yield by station.",
+   "A2"
+  ],
+  [
+   "pie chart",
+   "n.",
+   "圓餅圖",
+   "This pie chart shows failures by category.",
+   "A2"
+  ],
+  [
+   "line graph",
+   "n.",
+   "折線圖",
+   "The line graph shows test time over six months.",
+   "A2"
+  ],
+  [
+   "axis",
+   "n.",
+   "座標軸",
+   "The vertical axis shows the failure rate.",
+   "B1"
+  ],
+  [
+   "trend",
+   "n.",
+   "趨勢",
+   "We see an upward trend in returns this quarter.",
+   "B1"
+  ],
+  [
+   "figure",
+   "n.",
+   "圖；數字",
+   "As you can see in Figure 3, the yield improved.",
+   "B1"
+  ],
+  [
+   "breakdown",
+   "n.",
+   "細項分析",
+   "Here's a breakdown of the cost by station.",
+   "B2"
+  ],
+  [
+   "turn to",
+   "phr. v.",
+   "轉到（下一主題）",
+   "Now let's turn to the budget for next year.",
+   "B1"
+  ],
+  [
+   "to begin with",
+   "phr.",
+   "首先",
+   "To begin with, I'll explain the background.",
+   "B1"
+  ],
+  [
+   "in conclusion",
+   "phr.",
+   "總而言之",
+   "In conclusion, the new process is faster and safer.",
+   "B1"
+  ],
+  [
+   "conclude",
+   "v.",
+   "作結論；結束",
+   "I'd like to conclude with three recommendations.",
+   "B1"
+  ],
+  [
+   "question-and-answer session",
+   "n.",
+   "問答時間",
+   "We'll have a question-and-answer session at the end.",
+   "B1",
+   "Q&A"
+  ],
+  [
+   "audience",
+   "n.",
+   "聽眾",
+   "Know your audience before you prepare the slides.",
+   "B2"
+  ],
+  [
+   "engage",
+   "v.",
+   "吸引（參與）",
+   "Ask simple questions to engage the audience.",
+   "B2"
+  ],
+  [
+   "rehearse",
+   "v.",
+   "排練",
+   "Let's rehearse the presentation once before the visit.",
+   "B2"
+  ],
+  [
+   "speaker notes",
+   "n.",
+   "講者備忘稿",
+   "I keep the key numbers in my speaker notes.",
+   "B2"
+  ],
+  [
+   "pointer",
+   "n.",
+   "簡報筆；指示器",
+   "Could someone pass me the laser pointer?",
+   "B1"
+  ],
+  [
+   "projector",
+   "n.",
+   "投影機",
+   "The projector in Room 3 isn't working.",
+   "A2"
+  ],
+  [
+   "elevator pitch",
+   "n.",
+   "電梯簡報（極短推銷說明）",
+   "Prepare a 30-second elevator pitch for the new tool.",
+   "C1"
+  ],
+  [
+   "key message",
+   "n.",
+   "核心訊息",
+   "Put the key message on the first slide.",
+   "B2"
+  ],
+  [
+   "executive summary",
+   "n.",
+   "執行摘要",
+   "Put the executive summary at the top of the report.",
+   "B2"
+  ],
+  [
+   "backup slide",
+   "n.",
+   "備用投影片",
+   "I put the detailed data in the backup slides.",
+   "B2"
+  ],
+  [
+   "storyline",
+   "n.",
+   "故事主線",
+   "The deck needs a clearer storyline for the customer.",
+   "C1"
+  ],
+  [
+   "emphasize",
+   "v.",
+   "強調",
+   "I want to emphasize that the risk is still high.",
+   "B1"
+  ],
+  [
+   "signpost",
+   "v.",
+   "提示（簡報段落轉換）",
+   "Good speakers signpost each section clearly.",
+   "C2"
+  ],
+  [
+   "segue",
+   "n.",
+   "順暢轉場",
+   "That's a nice segue into our next topic.",
+   "C2"
+  ],
+  [
+   "rhetorical question",
+   "n.",
+   "反問句",
+   "He opened with a rhetorical question to get attention.",
+   "C1"
+  ],
+  [
+   "off the top of my head",
+   "idiom",
+   "憑印象（未查證）",
+   "Off the top of my head, I'd say about 200 units.",
+   "B2"
+  ],
+  [
+   "fair point",
+   "n.",
+   "合理的論點",
+   "That's a fair point, and we'll check it.",
+   "B2"
+  ],
+  [
+   "data-driven",
+   "adj.",
+   "以資料為依據的",
+   "We need a data-driven answer, not a guess.",
+   "B2"
+  ],
+  [
+   "compelling",
+   "adj.",
+   "有說服力的",
+   "You made a compelling case for test automation.",
+   "C1"
+  ],
+  [
+   "persuasive",
+   "adj.",
+   "有說服力的",
+   "Her proposal was clear and persuasive.",
+   "B2"
+  ],
+  [
+   "stage fright",
+   "n.",
+   "怯場",
+   "Practice helps reduce stage fright before a big talk.",
+   "B2"
+  ],
+  [
+   "negotiate",
+   "v.",
+   "談判；協商",
+   "We need to negotiate a better unit price.",
+   "B1"
+  ],
+  [
+   "negotiation",
+   "n.",
+   "談判",
+   "The negotiation took three rounds.",
+   "B1"
+  ],
+  [
+   "proposal",
+   "n.",
+   "提案",
+   "We'll send a formal proposal by Friday.",
+   "B1"
+  ],
+  [
+   "counteroffer",
+   "n.",
+   "還價；反提案",
+   "The supplier came back with a counteroffer.",
+   "C1"
+  ],
+  [
+   "quotation",
+   "n.",
+   "報價單",
+   "Please send us a quotation for 500 units.",
+   "B1"
+  ],
+  [
+   "quote",
+   "n.",
+   "報價",
+   "Can you give us a quote for the test fixtures?",
+   "A2"
+  ],
+  [
+   "discount",
+   "n.",
+   "折扣",
+   "Could you offer a discount for larger orders?",
+   "A2"
+  ],
+  [
+   "volume discount",
+   "n.",
+   "數量折扣",
+   "We expect a volume discount above 1,000 units.",
+   "B2"
+  ],
+  [
+   "terms and conditions",
+   "n.",
+   "條款與條件",
+   "Please read the terms and conditions carefully before signing.",
+   "B1",
+   "T&C"
+  ],
+  [
+   "payment terms",
+   "n.",
+   "付款條件",
+   "Our standard payment terms are net 60 days.",
+   "C1"
+  ],
+  [
+   "lead time",
+   "n.",
+   "交貨前置時間",
+   "The lead time for the new boards is eight weeks.",
+   "B2"
+  ],
+  [
+   "concession",
+   "n.",
+   "讓步",
+   "We made a small concession on delivery time.",
+   "C1"
+  ],
+  [
+   "compromise",
+   "n.",
+   "妥協；折衷",
+   "Let's find a compromise that works for both sides.",
+   "B2"
+  ],
+  [
+   "win-win",
+   "adj.",
+   "雙贏的",
+   "We want a win-win solution for both companies.",
+   "B2"
+  ],
+  [
+   "leverage",
+   "n.",
+   "籌碼；影響力",
+   "We have little leverage because they're the only supplier.",
+   "C1"
+  ],
+  [
+   "walk-away point",
+   "n.",
+   "底線（談判破局點）",
+   "Know your walk-away point before the meeting starts.",
+   "C2"
+  ],
+  [
+   "deal breaker",
+   "n.",
+   "決定性障礙（談不攏的關鍵）",
+   "The long lead time is a deal breaker for us.",
+   "C1"
+  ],
+  [
+   "meet halfway",
+   "idiom",
+   "各讓一步",
+   "Can we meet halfway on the price?",
+   "B2"
+  ],
+  [
+   "middle ground",
+   "n.",
+   "中間立場",
+   "Let's look for some middle ground on the schedule.",
+   "C1"
+  ],
+  [
+   "common ground",
+   "n.",
+   "共同點",
+   "We share common ground on quality targets.",
+   "B2"
+  ],
+  [
+   "non-negotiable",
+   "adj.",
+   "不可協商的",
+   "The safety requirements are non-negotiable.",
+   "B2"
+  ],
+  [
+   "flexible",
+   "adj.",
+   "有彈性的",
+   "We can be flexible on the delivery date.",
+   "B1"
+  ],
+  [
+   "firm",
+   "adj.",
+   "確定的；堅定的",
+   "Is this a firm order or just a forecast?",
+   "B2"
+  ],
+  [
+   "binding",
+   "adj.",
+   "有約束力的",
+   "This quote is not binding until we sign the contract.",
+   "C1"
+  ],
+  [
+   "agreement",
+   "n.",
+   "協議",
+   "We reached an agreement on the price.",
+   "A2"
+  ],
+  [
+   "deal",
+   "n.",
+   "交易",
+   "We closed the deal last Friday.",
+   "A2"
+  ],
+  [
+   "close the deal",
+   "phr.",
+   "成交",
+   "We need one more meeting to close the deal.",
+   "B1"
+  ],
+  [
+   "contract",
+   "n.",
+   "合約",
+   "Our legal team will review the contract this week.",
+   "A2"
+  ],
+  [
+   "clause",
+   "n.",
+   "條款",
+   "We want to change the warranty clause.",
+   "B2"
+  ],
+  [
+   "memorandum of understanding",
+   "n.",
+   "合作備忘錄",
+   "Both companies signed a memorandum of understanding last month.",
+   "C1",
+   "MOU"
+  ],
+  [
+   "non-disclosure agreement",
+   "n.",
+   "保密協議",
+   "Please sign the non-disclosure agreement before the visit.",
+   "B2",
+   "NDA"
+  ],
+  [
+   "in principle",
+   "phr.",
+   "原則上",
+   "We agree in principle, but we need to check the cost.",
+   "B2"
+  ],
+  [
+   "subject to",
+   "phr.",
+   "視…而定；以…為條件",
+   "The price is subject to final approval.",
+   "C1"
+  ],
+  [
+   "on the condition that",
+   "phr.",
+   "在…條件下",
+   "We'll accept, on the condition that you ship by May.",
+   "B2"
+  ],
+  [
+   "provided that",
+   "conj.",
+   "只要；前提是",
+   "We can start next week, provided that the samples arrive.",
+   "C1"
+  ],
+  [
+   "in return",
+   "phr.",
+   "作為回報",
+   "In return, we can commit to a two-year contract.",
+   "B2"
+  ],
+  [
+   "trade-off",
+   "n.",
+   "取捨",
+   "There's a trade-off between test coverage and cycle time.",
+   "B2"
+  ],
+  [
+   "haggle",
+   "v.",
+   "討價還價",
+   "We shouldn't haggle over such a small amount.",
+   "C1"
+  ],
+  [
+   "ballpark figure",
+   "n.",
+   "大概數字",
+   "Can you give me a ballpark figure for the cost?",
+   "B2"
+  ],
+  [
+   "stalemate",
+   "n.",
+   "僵局",
+   "The talks ended in a stalemate.",
+   "C1"
+  ],
+  [
+   "deadlock",
+   "n.",
+   "僵局",
+   "We need a new idea to break the deadlock.",
+   "C1"
+  ],
+  [
+   "on the table",
+   "idiom",
+   "提出討論中的",
+   "Is the 5% discount still on the table?",
+   "B2"
+  ],
+  [
+   "take it or leave it",
+   "idiom",
+   "要不要隨你（不再讓步）",
+   "Their final price was take it or leave it.",
+   "C1"
+  ],
+  [
+   "the ball is in your court",
+   "idiom",
+   "輪到你決定",
+   "We've sent our offer, so the ball is in your court.",
+   "B2"
+  ],
+  [
+   "strike a balance",
+   "phr.",
+   "取得平衡",
+   "We need to strike a balance between cost and quality.",
+   "B2"
+  ],
+  [
+   "concede",
+   "v.",
+   "讓步；承認",
+   "We had to concede on the payment terms.",
+   "C1"
+  ],
+  [
+   "commitment",
+   "n.",
+   "承諾",
+   "We need a volume commitment for that price.",
+   "B2"
+  ],
+  [
+   "forecast",
+   "n.",
+   "預測",
+   "Please share your demand forecast for next quarter.",
+   "B1"
+  ],
+  [
+   "mutually beneficial",
+   "adj.",
+   "互惠的",
+   "We're looking for a mutually beneficial partnership.",
+   "C1"
+  ],
+  [
+   "partnership",
+   "n.",
+   "合作關係",
+   "We value our long-term partnership with your team.",
+   "B2"
+  ],
+  [
+   "rapport",
+   "n.",
+   "融洽關係",
+   "Building rapport early makes negotiation easier.",
+   "C1"
+  ],
+  [
+   "best alternative to a negotiated agreement",
+   "n.",
+   "談判協議的最佳替代方案",
+   "Our BATNA is to qualify a second supplier.",
+   "C2",
+   "BATNA"
+  ],
+  [
+   "anchor",
+   "v.",
+   "先開價定錨",
+   "They anchored the talks with a very high price.",
+   "C2"
+  ],
+  [
+   "push for",
+   "phr. v.",
+   "力爭",
+   "We'll push for a shorter lead time.",
+   "B2"
+  ],
+  [
+   "sign off",
+   "phr. v.",
+   "簽核；核准",
+   "The director has to sign off on the final price.",
+   "B2"
+  ],
+  [
+   "approval",
+   "n.",
+   "核准",
+   "We're waiting for approval from headquarters.",
+   "B1"
+  ],
+  [
+   "complaint",
+   "n.",
+   "客訴；抱怨",
+   "We received a complaint about damaged packaging.",
+   "A2"
+  ],
+  [
+   "complain",
+   "v.",
+   "抱怨",
+   "The customer complained about frequent delays.",
+   "A2"
+  ],
+  [
+   "apologize",
+   "v.",
+   "道歉",
+   "We apologize for the inconvenience caused.",
+   "A2"
+  ],
+  [
+   "apology",
+   "n.",
+   "道歉",
+   "Please accept our sincere apologies for the delay.",
+   "B2"
+  ],
+  [
+   "inconvenience",
+   "n.",
+   "不便",
+   "We're sorry for any inconvenience this may cause.",
+   "B1"
+  ],
+  [
+   "frustration",
+   "n.",
+   "挫折感；不滿",
+   "I understand your frustration with the repeated failures.",
+   "B2"
+  ],
+  [
+   "dissatisfied",
+   "adj.",
+   "不滿意的",
+   "The customer was dissatisfied with our response time.",
+   "B2"
+  ],
+  [
+   "resolve",
+   "v.",
+   "解決",
+   "We aim to resolve the issue within 48 hours.",
+   "B1"
+  ],
+  [
+   "resolution",
+   "n.",
+   "解決方案",
+   "We're working on a resolution and will update you tomorrow.",
+   "B2"
+  ],
+  [
+   "root cause",
+   "n.",
+   "根本原因",
+   "We'll share the root cause analysis next week.",
+   "B2"
+  ],
+  [
+   "corrective action",
+   "n.",
+   "矯正措施",
+   "Please submit a corrective action plan by Friday.",
+   "B2"
+  ],
+  [
+   "preventive action",
+   "n.",
+   "預防措施",
+   "Preventive actions include an extra visual check.",
+   "B2"
+  ],
+  [
+   "8D report",
+   "n.",
+   "8D 問題解決報告",
+   "The customer asked for an 8D report within two weeks.",
+   "B2"
+  ],
+  [
+   "refund",
+   "n.",
+   "退款",
+   "We'll issue a full refund for the defective units.",
+   "B1"
+  ],
+  [
+   "replacement",
+   "n.",
+   "替換品",
+   "We'll ship replacement units tomorrow morning.",
+   "B1"
+  ],
+  [
+   "compensation",
+   "n.",
+   "賠償；補償",
+   "The customer asked for compensation for the line stop.",
+   "C1"
+  ],
+  [
+   "credit note",
+   "n.",
+   "折讓單；貸項通知單",
+   "We'll send a credit note for the returned items.",
+   "C1"
+  ],
+  [
+   "goodwill gesture",
+   "n.",
+   "善意表示",
+   "As a goodwill gesture, we'll waive the shipping fee.",
+   "C1"
+  ],
+  [
+   "waive",
+   "v.",
+   "免除（費用）",
+   "We can waive the rework fee this time.",
+   "C1"
+  ],
+  [
+   "return merchandise authorization",
+   "n.",
+   "退貨授權",
+   "Please request an RMA number before shipping units back.",
+   "B2",
+   "RMA"
+  ],
+  [
+   "defective",
+   "adj.",
+   "有瑕疵的",
+   "Three defective boards were found at incoming inspection.",
+   "B2"
+  ],
+  [
+   "faulty",
+   "adj.",
+   "故障的",
+   "The faulty unit has been sent to our lab.",
+   "B1"
+  ],
+  [
+   "warranty",
+   "n.",
+   "保固",
+   "The unit is still under warranty.",
+   "B1"
+  ],
+  [
+   "investigate",
+   "v.",
+   "調查",
+   "We're investigating the cause of the failure.",
+   "B1"
+  ],
+  [
+   "look into",
+   "phr. v.",
+   "調查；了解",
+   "I'll look into it and get back to you.",
+   "A2"
+  ],
+  [
+   "sort out",
+   "phr. v.",
+   "處理；解決",
+   "We'll sort out the shipping problem today.",
+   "B1"
+  ],
+  [
+   "make up for",
+   "phr. v.",
+   "彌補",
+   "We'll work overtime to make up for the delay.",
+   "B2"
+  ],
+  [
+   "rectify",
+   "v.",
+   "糾正；改正",
+   "We'll rectify the labeling error immediately.",
+   "C2"
+  ],
+  [
+   "remedy",
+   "n.",
+   "補救辦法",
+   "What remedy do you propose for this delay?",
+   "C1"
+  ],
+  [
+   "reassure",
+   "v.",
+   "使安心",
+   "I want to reassure you that this won't happen again.",
+   "B2"
+  ],
+  [
+   "empathize",
+   "v.",
+   "同理",
+   "Try to empathize with the customer before explaining.",
+   "C1"
+  ],
+  [
+   "de-escalate",
+   "v.",
+   "緩和（緊張情勢）",
+   "A calm tone helps de-escalate an angry call.",
+   "C1"
+  ],
+  [
+   "take ownership",
+   "phr.",
+   "承擔責任",
+   "We take ownership of this mistake and will fix it.",
+   "B2"
+  ],
+  [
+   "accountable",
+   "adj.",
+   "負責的；當責的",
+   "Our team is accountable for the test escape.",
+   "C1"
+  ],
+  [
+   "unacceptable",
+   "adj.",
+   "無法接受的",
+   "The customer said the failure rate was unacceptable.",
+   "B1"
+  ],
+  [
+   "disappointed",
+   "adj.",
+   "失望的",
+   "We're disappointed with the late delivery.",
+   "A2"
+  ],
+  [
+   "regret",
+   "v.",
+   "遺憾",
+   "We regret to inform you that the order will be late.",
+   "B2"
+  ],
+  [
+   "regrettably",
+   "adv.",
+   "遺憾地",
+   "Regrettably, we cannot meet the original date.",
+   "C1"
+  ],
+  [
+   "oversight",
+   "n.",
+   "疏忽",
+   "The missing label was an oversight on our side.",
+   "C1"
+  ],
+  [
+   "mix-up",
+   "n.",
+   "搞混；混淆",
+   "There was a mix-up with the serial numbers.",
+   "B2"
+  ],
+  [
+   "grievance",
+   "n.",
+   "不滿；正式申訴",
+   "The distributor raised a formal grievance about pricing.",
+   "C2"
+  ],
+  [
+   "customer satisfaction",
+   "n.",
+   "客戶滿意度",
+   "Customer satisfaction scores improved this quarter.",
+   "B1"
+  ],
+  [
+   "service level agreement",
+   "n.",
+   "服務水準協議",
+   "Our SLA requires a first reply within 24 hours.",
+   "B2",
+   "SLA"
+  ],
+  [
+   "turnaround time",
+   "n.",
+   "處理時間；週轉時間",
+   "The turnaround time for failure analysis is five days.",
+   "C1",
+   "TAT"
+  ],
+  [
+   "interim",
+   "adj.",
+   "暫時的；過渡的",
+   "We'll send an interim report tomorrow.",
+   "C1"
+  ],
+  [
+   "containment",
+   "n.",
+   "圍堵措施（隔離不良品）",
+   "Our containment action is to screen all units in the warehouse.",
+   "C1"
+  ],
+  [
+   "workaround",
+   "n.",
+   "暫時解決方法",
+   "Is there a workaround until the fix is ready?",
+   "B2"
+  ],
+  [
+   "point the finger",
+   "idiom",
+   "指責；怪罪",
+   "Let's not point the finger at the factory.",
+   "B2"
+  ],
+  [
+   "blame",
+   "v.",
+   "責怪",
+   "We shouldn't blame the operator without data.",
+   "B1"
+  ],
+  [
+   "would you mind",
+   "phr.",
+   "您介意…嗎",
+   "Would you mind sending the file again?",
+   "B1"
+  ],
+  [
+   "I was wondering if",
+   "phr.",
+   "不知是否可以（委婉請求）",
+   "I was wondering if you could join the call.",
+   "B1"
+  ],
+  [
+   "if possible",
+   "phr.",
+   "如果可能的話",
+   "If possible, please ship by Thursday.",
+   "A2"
+  ],
+  [
+   "if it's not too much trouble",
+   "phr.",
+   "如果不太麻煩的話",
+   "If it's not too much trouble, could you check the log?",
+   "B2"
+  ],
+  [
+   "I'm afraid",
+   "phr.",
+   "恐怕（委婉表達壞消息）",
+   "I'm afraid we can't meet that deadline.",
+   "B1"
+  ],
+  [
+   "unfortunately",
+   "adv.",
+   "不巧；可惜",
+   "Unfortunately, the samples arrived damaged.",
+   "A2"
+  ],
+  [
+   "grateful",
+   "adj.",
+   "感激的",
+   "I'm grateful for your quick help.",
+   "B1"
+  ],
+  [
+   "courteous",
+   "adj.",
+   "有禮貌的",
+   "Always stay courteous, even with difficult customers.",
+   "B2"
+  ],
+  [
+   "polite",
+   "adj.",
+   "禮貌的",
+   "It's polite to reply even if you can't help.",
+   "A2"
+  ],
+  [
+   "tactful",
+   "adj.",
+   "圓滑得體的",
+   "We need a tactful reply to their complaint.",
+   "C1"
+  ],
+  [
+   "hedge",
+   "v.",
+   "說話留餘地",
+   "Engineers often hedge their estimates with \"about.\"",
+   "C1"
+  ],
+  [
+   "soften",
+   "v.",
+   "緩和（語氣）",
+   "Use \"might\" to soften a request.",
+   "C1"
+  ],
+  [
+   "tone",
+   "n.",
+   "語氣",
+   "The tone of his email sounded a bit rude.",
+   "B1"
+  ],
+  [
+   "come across",
+   "phr. v.",
+   "給人…印象",
+   "Your email might come across as impatient.",
+   "B2"
+  ],
+  [
+   "blunt",
+   "adj.",
+   "直率的",
+   "Sorry to be blunt, but the plan won't work.",
+   "B2"
+  ],
+  [
+   "straightforward",
+   "adj.",
+   "直接的；簡單明瞭的",
+   "Thanks for the straightforward answer.",
+   "B2"
+  ],
+  [
+   "respectfully",
+   "adv.",
+   "恕我直言；恭敬地",
+   "I respectfully disagree with that estimate.",
+   "C1"
+  ],
+  [
+   "with all due respect",
+   "phr.",
+   "恕我直言",
+   "With all due respect, the data shows otherwise.",
+   "C1"
+  ],
+  [
+   "see your point",
+   "phr.",
+   "理解你的觀點",
+   "I see your point, but the cost is too high.",
+   "B1"
+  ],
+  [
+   "to be honest",
+   "phr.",
+   "老實說",
+   "To be honest, I'm not sure we can finish by Friday.",
+   "A2"
+  ],
+  [
+   "it seems that",
+   "phr.",
+   "看起來；似乎",
+   "It seems that the issue only happens at high temperature.",
+   "B1"
+  ],
+  [
+   "possibly",
+   "adv.",
+   "可能",
+   "We could possibly add a second shift.",
+   "A2"
+  ],
+  [
+   "tend",
+   "v.",
+   "傾向於",
+   "Customers tend to prefer shorter reports.",
+   "B1"
+  ],
+  [
+   "slightly",
+   "adv.",
+   "稍微",
+   "The new schedule is slightly tighter.",
+   "B1"
+  ],
+  [
+   "somewhat",
+   "adv.",
+   "有點",
+   "The results are somewhat different from last time.",
+   "B2"
+  ],
+  [
+   "rather",
+   "adv.",
+   "相當；頗",
+   "The deadline is rather tight for a new design.",
+   "B1"
+  ],
+  [
+   "not quite",
+   "phr.",
+   "不完全",
+   "That's not quite what we agreed on.",
+   "B1"
+  ],
+  [
+   "would appreciate it if",
+   "phr.",
+   "如果…將不勝感激",
+   "We would appreciate it if you could reply today.",
+   "B1"
+  ],
+  [
+   "just to confirm",
+   "phr.",
+   "只是想確認一下",
+   "Just to confirm, the meeting is at 3 p.m. Taiwan time?",
+   "A2"
+  ],
+  [
+   "correct me if I'm wrong",
+   "phr.",
+   "如果我錯了請指正",
+   "Correct me if I'm wrong, but the spec says 85 degrees.",
+   "B1"
+  ],
+  [
+   "on second thought",
+   "phr.",
+   "轉念一想",
+   "On second thought, let's test twenty units instead.",
+   "B1"
+  ],
+  [
+   "I beg your pardon",
+   "phr.",
+   "請再說一次；對不起",
+   "I beg your pardon, could you say the number again?",
+   "B1"
+  ],
+  [
+   "by all means",
+   "phr.",
+   "當然可以",
+   "By all means, please share it with your team.",
+   "B2"
+  ],
+  [
+   "no worries",
+   "phr.",
+   "沒關係",
+   "No worries, take your time with the review.",
+   "A2"
+  ],
+  [
+   "certainly",
+   "adv.",
+   "當然",
+   "Certainly, I'll send it right away.",
+   "A2"
+  ],
+  [
+   "understandable",
+   "adj.",
+   "可以理解的",
+   "Your worry about the schedule is completely understandable.",
+   "B1"
+  ],
+  [
+   "sensitive",
+   "adj.",
+   "敏感的",
+   "This is a sensitive topic, so let's discuss it privately.",
+   "B1"
+  ],
+  [
+   "euphemism",
+   "n.",
+   "委婉語",
+   "\"Challenging\" is often a euphemism for \"very difficult.\"",
+   "C2"
+  ],
+  [
+   "understatement",
+   "n.",
+   "輕描淡寫的說法",
+   "Calling it a minor delay is an understatement.",
+   "C1"
+  ],
+  [
+   "indirect",
+   "adj.",
+   "間接的；委婉的",
+   "Some cultures prefer an indirect way of saying no.",
+   "B1"
+  ],
+  [
+   "thoughtful",
+   "adj.",
+   "體貼的；周到的",
+   "Thank you for the thoughtful comments on the draft.",
+   "B1"
+  ],
+  [
+   "considerate",
+   "adj.",
+   "體貼的",
+   "It was considerate of you to share the agenda early.",
+   "B2"
+  ],
+  [
+   "cross-cultural",
+   "adj.",
+   "跨文化的",
+   "Cross-cultural training helps global teams work better.",
+   "B2"
+  ],
+  [
+   "etiquette",
+   "n.",
+   "禮節",
+   "Email etiquette differs from country to country.",
+   "B2"
+  ],
+  [
+   "business card",
+   "n.",
+   "名片",
+   "In Japan, accept a business card with both hands.",
+   "A2"
+  ],
+  [
+   "hierarchy",
+   "n.",
+   "階層；層級制度",
+   "Some companies have a strict hierarchy in meetings.",
+   "B2"
+  ],
+  [
+   "save face",
+   "idiom",
+   "保住面子",
+   "Give him a way to save face in front of his team.",
+   "B2"
+  ],
+  [
+   "lose face",
+   "idiom",
+   "丟臉",
+   "Nobody wants to lose face in a big meeting.",
+   "B2"
+  ],
+  [
+   "high-context culture",
+   "n.",
+   "高情境文化",
+   "In a high-context culture, much of the meaning is unspoken.",
+   "C1"
+  ],
+  [
+   "low-context culture",
+   "n.",
+   "低情境文化",
+   "In a low-context culture, people say things directly.",
+   "C1"
+  ],
+  [
+   "stereotype",
+   "n.",
+   "刻板印象",
+   "Avoid stereotypes when you work with global teams.",
+   "B2"
+  ],
+  [
+   "assumption",
+   "n.",
+   "假設",
+   "Don't make assumptions about what the customer wants.",
+   "B2"
+  ],
+  [
+   "misunderstanding",
+   "n.",
+   "誤會",
+   "There was a misunderstanding about the delivery date.",
+   "B2"
+  ],
+  [
+   "misinterpret",
+   "v.",
+   "誤解",
+   "Short emails are easy to misinterpret.",
+   "C1"
+  ],
+  [
+   "nuance",
+   "n.",
+   "細微差別",
+   "Non-native speakers may miss the nuance of \"quite good.\"",
+   "C1"
+  ],
+  [
+   "lost in translation",
+   "idiom",
+   "翻譯中失真",
+   "The joke got lost in translation during the call.",
+   "B2"
+  ],
+  [
+   "idiom",
+   "n.",
+   "慣用語",
+   "Avoid idioms when you write to global teams.",
+   "B1"
+  ],
+  [
+   "jargon",
+   "n.",
+   "術語；行話",
+   "Please avoid jargon in the customer summary.",
+   "B2"
+  ],
+  [
+   "slang",
+   "n.",
+   "俚語",
+   "Don't use slang in formal emails.",
+   "B1"
+  ],
+  [
+   "acronym",
+   "n.",
+   "首字母縮寫",
+   "Spell out each acronym the first time you use it.",
+   "B2"
+  ],
+  [
+   "plain English",
+   "n.",
+   "淺白英文",
+   "Please write the report in plain English.",
+   "B1"
+  ],
+  [
+   "native speaker",
+   "n.",
+   "母語人士",
+   "Native speakers often talk too fast on calls.",
+   "A2"
+  ],
+  [
+   "non-native",
+   "adj.",
+   "非母語的",
+   "Most of our customers are non-native English speakers.",
+   "B2"
+  ],
+  [
+   "accent",
+   "n.",
+   "口音",
+   "I sometimes struggle with his strong accent on calls.",
+   "A2"
+  ],
+  [
+   "body language",
+   "n.",
+   "肢體語言",
+   "Body language matters even on video calls.",
+   "B1"
+  ],
+  [
+   "eye contact",
+   "n.",
+   "眼神接觸",
+   "Make eye contact with the audience when you present.",
+   "A2"
+  ],
+  [
+   "gesture",
+   "n.",
+   "手勢；表示",
+   "A thumbs-up gesture can be rude in some countries.",
+   "B1"
+  ],
+  [
+   "punctual",
+   "adj.",
+   "準時的",
+   "Our German partners expect us to be punctual.",
+   "B2"
+  ],
+  [
+   "public holiday",
+   "n.",
+   "國定假日",
+   "Next Monday is a public holiday in Taiwan.",
+   "A2"
+  ],
+  [
+   "Lunar New Year",
+   "n.",
+   "農曆新年",
+   "The factory closes for nine days during Lunar New Year.",
+   "A2"
+  ],
+  [
+   "diversity",
+   "n.",
+   "多元性",
+   "Diversity in the team brings new ideas.",
+   "B2"
+  ],
+  [
+   "inclusive",
+   "adj.",
+   "包容的",
+   "Use inclusive language in your messages.",
+   "B2"
+  ],
+  [
+   "gender-neutral",
+   "adj.",
+   "性別中立的",
+   "Use gender-neutral greetings like \"Hi team.\"",
+   "C1"
+  ],
+  [
+   "courtesy",
+   "n.",
+   "禮貌；禮遇",
+   "As a courtesy, we'll send a reminder the day before.",
+   "C1"
+  ],
+  [
+   "cultural sensitivity",
+   "n.",
+   "文化敏感度",
+   "Cultural sensitivity is key when you visit overseas customers.",
+   "C1"
+  ],
+  [
+   "icebreaker",
+   "n.",
+   "破冰活動；破冰話題",
+   "We started the workshop with a quick icebreaker.",
+   "B2"
+  ],
+  [
+   "break the ice",
+   "idiom",
+   "破冰",
+   "A short joke can help break the ice.",
+   "B2"
+  ],
+  [
+   "formal",
+   "adj.",
+   "正式的",
+   "Use a formal tone with new customers.",
+   "A2"
+  ],
+  [
+   "informal",
+   "adj.",
+   "非正式的",
+   "Internal chats can be more informal.",
+   "B2"
+  ],
+  [
+   "first-name basis",
+   "n.",
+   "直呼名字的交情",
+   "We're on a first-name basis with their PM now.",
+   "C1"
+  ],
+  [
+   "honorific",
+   "n.",
+   "敬稱",
+   "Use honorifics like Mr. or Dr. until told otherwise.",
+   "C2"
+  ],
+  [
+   "read between the lines",
+   "idiom",
+   "理解言外之意",
+   "Read between the lines: \"we'll consider it\" may mean no.",
+   "C1"
+  ],
+  [
+   "beat around the bush",
+   "idiom",
+   "拐彎抹角",
+   "Please don't beat around the bush; what's the problem?",
+   "B2"
+  ],
+  [
+   "get to the point",
+   "idiom",
+   "說重點",
+   "Let me get to the point: we need more time.",
+   "B1"
+  ],
+  [
+   "spell out",
+   "phr. v.",
+   "講清楚；寫明",
+   "Please spell out what you need from us.",
+   "B2"
+  ],
+  [
+   "letter of intent",
+   "n.",
+   "意向書",
+   "The customer sent a letter of intent for 2,000 units.",
+   "C1",
+   "LOI"
+  ],
+  [
+   "purchase order",
+   "n.",
+   "採購單",
+   "Please send us the purchase order by Monday.",
+   "B1",
+   "PO"
+  ],
+  [
+   "invoice",
+   "n.",
+   "發票；請款單",
+   "The invoice is attached to this email.",
+   "B1"
+  ],
+  [
+   "block format",
+   "n.",
+   "齊頭式（信件格式）",
+   "Most business letters today use block format.",
+   "C1"
+  ],
+  [
+   "formatting",
+   "n.",
+   "格式",
+   "Check the formatting before you send the PDF.",
+   "B1"
+  ],
+  [
+   "complimentary close",
+   "n.",
+   "結尾敬語",
+   "\"Best regards\" is a common complimentary close.",
+   "C1"
+  ],
+  [
+   "attention line",
+   "n.",
+   "收件人指定行（Attn:）",
+   "Put the buyer's name in the attention line.",
+   "C1"
+  ],
+  [
+   "request for quotation",
+   "n.",
+   "詢價單",
+   "We sent a request for quotation to three vendors.",
+   "B2",
+   "RFQ"
+  ],
+  [
+   "request for information",
+   "n.",
+   "資訊徵詢書",
+   "Please answer the RFI by the end of the month.",
+   "C1",
+   "RFI"
+  ],
+  [
+   "get the ball rolling",
+   "idiom",
+   "開始行動",
+   "Let's get the ball rolling on the new project.",
+   "B2"
+  ],
+  [
+   "think outside the box",
+   "idiom",
+   "跳脫框架思考",
+   "We need to think outside the box to cut costs.",
+   "B2"
+  ],
+  [
+   "back to square one",
+   "idiom",
+   "從頭來過",
+   "If the fix fails, we're back to square one.",
+   "B2"
+  ],
+  [
+   "hit the ground running",
+   "idiom",
+   "一上手就全力投入",
+   "We want new hires to hit the ground running.",
+   "C1"
+  ],
+  [
+   "move the needle",
+   "idiom",
+   "帶來明顯改變",
+   "This small fix won't move the needle on yield.",
+   "C1"
+  ],
+  [
+   "low-hanging fruit",
+   "idiom",
+   "容易達成的目標",
+   "Let's start with the low-hanging fruit.",
+   "C1"
+  ],
+  [
+   "up in the air",
+   "idiom",
+   "懸而未決",
+   "The launch date is still up in the air.",
+   "B2"
+  ],
+  [
+   "in the pipeline",
+   "idiom",
+   "進行中；籌備中",
+   "Two new projects are in the pipeline.",
+   "B2"
+  ],
+  [
+   "across the board",
+   "idiom",
+   "全面地",
+   "Prices will rise across the board next year.",
+   "C1"
+  ],
+  [
+   "green light",
+   "n.",
+   "核准；放行",
+   "The customer gave us the green light to ship.",
+   "B2"
+  ],
+  [
+   "red flag",
+   "n.",
+   "警訊",
+   "Missing logs are a red flag for auditors.",
+   "B2"
+  ],
+  [
+   "buy-in",
+   "n.",
+   "認同與支持",
+   "We need buy-in from the factory before we change the flow.",
+   "C1"
+  ],
+  [
+   "play it by ear",
+   "idiom",
+   "見機行事",
+   "We don't have a fixed agenda, so let's play it by ear.",
+   "B2"
+  ],
+  [
+   "in a timely manner",
+   "phr.",
+   "及時地",
+   "Please respond to customer emails in a timely manner.",
+   "B2"
+  ],
+  [
+   "at the end of the day",
+   "idiom",
+   "說到底",
+   "At the end of the day, the customer decides.",
+   "B2"
+  ],
+  [
+   "by the way",
+   "phr.",
+   "順帶一提",
+   "By the way, the lab will close early today.",
+   "A2",
+   "BTW"
+  ],
+  [
+   "in terms of",
+   "phr.",
+   "就…而言",
+   "In terms of cost, option A is cheaper.",
+   "B2"
+  ],
+  [
+   "as far as I know",
+   "phr.",
+   "據我所知",
+   "As far as I know, the shipment left yesterday.",
+   "B2",
+   "AFAIK"
+  ],
+  [
+   "for the record",
+   "phr.",
+   "鄭重說明；記錄在案",
+   "For the record, we warned them about the risk.",
+   "B2"
+  ],
+  [
+   "bear in mind",
+   "phr.",
+   "記住",
+   "Please bear in mind that Monday is a holiday.",
+   "B2"
+  ],
+  [
+   "needless to say",
+   "phr.",
+   "不用說",
+   "Needless to say, the customer was not happy.",
+   "B2"
+  ],
+  [
+   "that being said",
+   "phr.",
+   "話雖如此",
+   "That being said, we still need more data.",
+   "C1"
+  ],
+  [
+   "on a related note",
+   "phr.",
+   "順帶相關的是",
+   "On a related note, the new fixture arrives Friday.",
+   "B2"
+  ],
+  [
+   "at this point",
+   "phr.",
+   "目前；在這個階段",
+   "At this point, we don't know why the board fails.",
+   "B2"
+  ],
+  [
+   "as of",
+   "prep.",
+   "截至；自…起",
+   "As of today, 95% of the units have passed.",
+   "B2"
+  ],
+  [
+   "no later than",
+   "phr.",
+   "不晚於",
+   "Please reply no later than Friday noon.",
+   "B1"
+  ],
+  [
+   "in the meantime",
+   "phr.",
+   "在此期間",
+   "In the meantime, please use the old script.",
+   "B1"
+  ],
+  [
+   "at short notice",
+   "phr.",
+   "臨時通知",
+   "Sorry to ask at short notice, but can you join?",
+   "B2"
+  ],
+  [
+   "ahead of schedule",
+   "phr.",
+   "進度超前",
+   "The validation is ahead of schedule.",
+   "B1"
+  ],
+  [
+   "behind schedule",
+   "phr.",
+   "進度落後",
+   "We're two days behind schedule.",
+   "B1"
+  ],
+  [
+   "availability",
+   "n.",
+   "有空的時間",
+   "Please share your availability for next week.",
+   "B2"
+  ],
+  [
+   "convenient",
+   "adj.",
+   "方便的",
+   "What time is convenient for you?",
+   "A2"
+  ],
+  [
+   "suit",
+   "v.",
+   "適合；方便",
+   "Does Tuesday at 10 suit you?",
+   "B2"
+  ],
+  [
+   "work for",
+   "phr. v.",
+   "對…方便",
+   "Does 2 p.m. work for you?",
+   "A2"
+  ],
+  [
+   "slot",
+   "n.",
+   "時段",
+   "I have a free slot at 4 p.m. tomorrow.",
+   "B2"
+  ],
+  [
+   "block out",
+   "phr. v.",
+   "預留時間",
+   "Please block out two hours for the design review.",
+   "B2"
+  ],
+  [
+   "double-booked",
+   "adj.",
+   "重複預約的",
+   "Sorry, I'm double-booked at that time.",
+   "B2"
+  ],
+  [
+   "pencil in",
+   "phr. v.",
+   "暫定排入",
+   "Let's pencil in Friday for the factory visit.",
+   "B2"
+  ]
+ ],
+ "listening": [
+  {
+   "title": "客訴檢討會議：出貨延遲與後續行動",
+   "type": "meeting",
+   "cefr": "B1",
+   "speakers": {
+    "A": "Lisa, project manager",
+    "B": "Kevin, test engineer",
+    "C": "Mark, quality manager"
+   },
+   "lines": [
+    [
+     "A",
+     "Good morning, everyone. Let's kick off. We have three agenda items today, and the first one is the customer complaint about last week's late shipment."
+    ],
+    [
+     "C",
+     "Right. The customer sent a formal complaint on Monday. They were not happy that nobody gave them a heads-up about the delay."
+    ],
+    [
+     "A",
+     "Kevin, could you walk us through what happened on the test line?"
+    ],
+    [
+     "B",
+     "Sure. Two test stations went down on Wednesday. We fixed them by Thursday night, but we lost almost two days of output."
+    ],
+    [
+     "C",
+     "The technical issue is understandable. The real problem is communication. We only told the customer after the shipping date had passed."
+    ],
+    [
+     "A",
+     "That's a fair point. Going forward, we need a clear rule. Any risk to a shipping date must be flagged to the customer within 24 hours."
+    ],
+    [
+     "B",
+     "I agree. I can send a short daily status update from the test line, so the PM team is always in the loop."
+    ],
+    [
+     "C",
+     "Good. I'll draft an apology email and a corrective action summary. Lisa, could you review it before it goes out?"
+    ],
+    [
+     "A",
+     "Of course. Please send me the draft by end of day tomorrow."
+    ],
+    [
+     "B",
+     "Should we also offer them something, like faster shipping on the next order?"
+    ],
+    [
+     "C",
+     "Let's not promise anything yet. I'll check with sales first and get back to you on that."
+    ],
+    [
+     "A",
+     "OK. To sum up: Mark drafts the apology, Kevin starts the daily update, and I review both. Let's move on to the next item."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "What was the customer mainly unhappy about?",
+     "opts": [
+      "The price of the units",
+      "Not being told about the delay in time",
+      "The quality of the test report",
+      "The new test stations"
+     ],
+     "a": 1,
+     "why": "Mark 說客戶不滿的是「沒有人事先通知他們延遲」（nobody gave them a heads-up），問題在溝通而非技術。"
+    },
+    {
+     "q": "What caused the shipment delay?",
+     "opts": [
+      "A customs problem",
+      "A shortage of parts",
+      "Two test stations went down",
+      "A wrong purchase order"
+     ],
+     "a": 2,
+     "why": "Kevin 說週三有兩個測試站當機，損失了將近兩天的產出。"
+    },
+    {
+     "q": "What new rule does Lisa suggest?",
+     "opts": [
+      "Flag any shipping risk to the customer within 24 hours",
+      "Ship all orders two days early",
+      "Hold a meeting with the customer every week",
+      "Send all emails through the sales team"
+     ],
+     "a": 0,
+     "why": "Lisa 提出：任何影響出貨日期的風險都必須在 24 小時內通知客戶。"
+    },
+    {
+     "q": "Why doesn't Mark want to offer faster shipping yet?",
+     "opts": [
+      "The customer did not ask for it",
+      "It is too expensive for the factory",
+      "Kevin does not agree with the idea",
+      "He wants to check with sales first"
+     ],
+     "a": 3,
+     "why": "Mark 說「先不要承諾，我先跟業務確認再回覆你」，所以是要先和業務確認。"
+    }
+   ]
+  },
+  {
+   "title": "電話溝通：確認出貨數量與交期",
+   "type": "phone",
+   "cefr": "B1",
+   "speakers": {
+    "A": "Emma, customer buyer",
+    "B": "Jason, sales coordinator"
+   },
+   "lines": [
+    [
+     "B",
+     "Good afternoon, this is Jason from the sales team. I'm returning your call from this morning."
+    ],
+    [
+     "A",
+     "Hi Jason, thanks for calling back. I wanted to confirm the shipment for purchase order 4521."
+    ],
+    [
+     "B",
+     "Sure. Let me pull it up. Bear with me for a second. OK, that's 300 units, right?"
+    ],
+    [
+     "A",
+     "Actually, we sent a revised PO yesterday. The quantity is now 350. Did you receive it?"
+    ],
+    [
+     "B",
+     "Sorry, I didn't catch that. Did you say 350 or 315?"
+    ],
+    [
+     "A",
+     "Three hundred fifty. Three, five, zero."
+    ],
+    [
+     "B",
+     "Got it, thanks. I'm afraid I haven't seen the revised PO yet. Could you resend it to me and copy our planner, Grace?"
+    ],
+    [
+     "A",
+     "No problem. Can you still ship by March 20?"
+    ],
+    [
+     "B",
+     "For 300 units, yes. For the extra 50, I need to check the material with our planner. I'll get back to you by end of day tomorrow."
+    ],
+    [
+     "A",
+     "That works for me. If the extra units are late, could you ship the first 300 on time and the rest later?"
+    ],
+    [
+     "B",
+     "That's a good idea. A partial shipment should be fine. I'll confirm both dates in writing."
+    ],
+    [
+     "A",
+     "Great. Thanks, Jason. Talk to you tomorrow."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Why did Jason call Emma?",
+     "opts": [
+      "To sell a new product",
+      "To ask about a payment",
+      "To return her earlier call",
+      "To cancel an order"
+     ],
+     "a": 2,
+     "why": "Jason 開頭就說 I'm returning your call from this morning，是回她早上的來電。"
+    },
+    {
+     "q": "What is the new quantity on the revised PO?",
+     "opts": [
+      "300 units",
+      "315 units",
+      "330 units",
+      "350 units"
+     ],
+     "a": 3,
+     "why": "Emma 說數量改成 350，並逐字拼出 three, five, zero 以免聽錯。"
+    },
+    {
+     "q": "What does Jason ask Emma to do?",
+     "opts": [
+      "Resend the revised PO and copy the planner",
+      "Call the planner directly",
+      "Change the delivery date",
+      "Send a new quotation"
+     ],
+     "a": 0,
+     "why": "Jason 還沒看到新版 PO，請她重寄並副本給 planner Grace。"
+    },
+    {
+     "q": "What do they agree to do if the extra 50 units are late?",
+     "opts": [
+      "Cancel the extra units",
+      "Ship 300 on time and the rest later",
+      "Delay the whole order",
+      "Ask another supplier"
+     ],
+     "a": 1,
+     "why": "Emma 建議先準時出 300 台、其餘晚點出，Jason 同意分次出貨（partial shipment）。"
+    }
+   ]
+  },
+  {
+   "title": "簡報：客戶溝通改善專案成果",
+   "type": "presentation",
+   "cefr": "B2",
+   "speakers": {
+    "A": "Grace, customer quality lead"
+   },
+   "lines": [
+    [
+     "A",
+     "Good afternoon, everyone. Thank you for joining. Today I'd like to share the results of our customer communication project."
+    ],
+    [
+     "A",
+     "To begin with, let me give you some background. Last year, we received eighteen complaints, and more than half were about late or unclear updates, not product quality."
+    ],
+    [
+     "A",
+     "So our objective was simple: reply faster and make every message easier to understand."
+    ],
+    [
+     "A",
+     "We made three changes. First, we set a service level agreement: every customer email gets a first reply within one business day."
+    ],
+    [
+     "A",
+     "Second, we created email templates for common cases, such as shipment delays and failure analysis updates."
+    ],
+    [
+     "A",
+     "Third, we held a short training on plain English, so engineers avoid jargon and long sentences."
+    ],
+    [
+     "A",
+     "Now let's turn to the results. As you can see on this bar chart, the average response time dropped from three days to under one day."
+    ],
+    [
+     "A",
+     "Complaints about communication fell by sixty percent, and our customer satisfaction score rose from 3.6 to 4.3 out of five."
+    ],
+    [
+     "A",
+     "Of course, there are still challenges. Some engineers find the templates too rigid, so we will make them more flexible next quarter."
+    ],
+    [
+     "A",
+     "In conclusion, small changes in how we write made a big difference. I'd be happy to take any questions now."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "What were most complaints about last year?",
+     "opts": [
+      "Product defects",
+      "High prices",
+      "Late or unclear updates",
+      "Wrong shipping addresses"
+     ],
+     "a": 2,
+     "why": "Grace 說去年 18 件客訴中超過一半是關於延遲或不清楚的進度更新，而不是產品品質。"
+    },
+    {
+     "q": "What does the new service level agreement require?",
+     "opts": [
+      "A first reply within one business day",
+      "A phone call for every complaint",
+      "A full report within one week",
+      "A meeting with the customer each month"
+     ],
+     "a": 0,
+     "why": "她提到的 SLA 是每封客戶郵件須在一個工作天內第一次回覆。"
+    },
+    {
+     "q": "How did the customer satisfaction score change?",
+     "opts": [
+      "It stayed at 3.6",
+      "It fell to 3.6",
+      "It rose to 5.0",
+      "It rose from 3.6 to 4.3"
+     ],
+     "a": 3,
+     "why": "簡報說客戶滿意度從 3.6 提升到 4.3（滿分 5 分）。"
+    },
+    {
+     "q": "What problem does the team plan to fix next quarter?",
+     "opts": [
+      "The training is too long",
+      "The templates are too rigid",
+      "The bar chart is unclear",
+      "Response time is still too slow"
+     ],
+     "a": 1,
+     "why": "部分工程師覺得範本太死板（too rigid），所以下一季要讓範本更有彈性。"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "title": "對外郵件溝通規範（摘錄）",
+   "type": "spec",
+   "cefr": "B2",
+   "text": "External Email Communication Guidelines (Section 3)\n\n3.1 Response time. All customer emails must receive a first reply within one business day, even if the full answer is not ready. In that case, acknowledge receipt, state when a complete answer will be sent, and name the point of contact.\n\n3.2 Subject line. Each subject line must include the project name, the topic, and, where relevant, the reference number, for example: \"XR200 – Shipment Delay – PO 4521\". Do not reuse an old thread for a new topic.\n\n3.3 Recipients. Copy only people who need the information. Use BCC when writing to several customers at once, so that their addresses remain confidential. Do not reply all unless every recipient needs the answer.\n\n3.4 Tone and language. Write in plain English. Avoid slang, idioms and internal jargon, and spell out every acronym the first time it appears. Keep sentences short and put the key message in the first paragraph.\n\n3.5 Bad news. When a delay or quality issue affects the customer, inform them within 24 hours. Explain the impact, the next steps and the date of the next update. Do not guess at the root cause before the analysis is complete.\n\n3.6 Escalation. If a customer has not received a solution after three business days, the owner must escalate the case to the department manager.",
+   "questions": [
+    {
+     "q": "What should you do if you cannot give a full answer within one business day?",
+     "opts": [
+      "Wait until the answer is ready",
+      "Forward the email to your manager",
+      "Acknowledge receipt and say when the full answer will come",
+      "Ask the customer to call instead"
+     ],
+     "a": 2,
+     "why": "3.1 規定即使答案未完成，也要先確認收到，說明何時提供完整答覆，並告知聯絡窗口。"
+    },
+    {
+     "q": "Why should you use BCC when writing to several customers?",
+     "opts": [
+      "To keep their email addresses confidential",
+      "To make the email shorter",
+      "To get a faster reply",
+      "To avoid using a subject line"
+     ],
+     "a": 0,
+     "why": "3.3 說同時寄給多位客戶時要用 BCC，讓他們的地址保持機密。"
+    },
+    {
+     "q": "According to section 3.5, what should you avoid when reporting bad news?",
+     "opts": [
+      "Explaining the impact",
+      "Giving the date of the next update",
+      "Telling the customer within 24 hours",
+      "Guessing the root cause before the analysis is done"
+     ],
+     "a": 3,
+     "why": "3.5 明確寫到分析完成前不要猜測根本原因。"
+    },
+    {
+     "q": "When must a case be escalated to the department manager?",
+     "opts": [
+      "When the customer sends a second email",
+      "After three business days without a solution",
+      "Whenever a delay happens",
+      "When the email thread becomes too long"
+     ],
+     "a": 1,
+     "why": "3.6 規定客戶三個工作天仍未得到解決方案時，負責人須呈報部門主管。"
+    }
+   ],
+   "glossary": [
+    {
+     "en": "acknowledge receipt",
+     "zh": "確認收到"
+    },
+    {
+     "en": "point of contact",
+     "zh": "聯絡窗口"
+    },
+    {
+     "en": "reference number",
+     "zh": "參考編號"
+    },
+    {
+     "en": "BCC",
+     "zh": "密件副本"
+    },
+    {
+     "en": "plain English",
+     "zh": "淺白英文"
+    },
+    {
+     "en": "jargon",
+     "zh": "術語；行話"
+    },
+    {
+     "en": "root cause",
+     "zh": "根本原因"
+    },
+    {
+     "en": "escalate",
+     "zh": "升級處理；呈報上級"
+    }
+   ]
+  },
+  {
+   "title": "回覆客訴郵件：測試不良品處理",
+   "type": "email",
+   "cefr": "B2",
+   "text": "Subject: RE: XR200 – Field Failures – Ref. QA-2318\n\nDear Ms. Chen,\n\nThank you for your email and for sharing the failure details so quickly. First of all, please accept our sincere apologies for the trouble these units have caused your production line. I fully understand your frustration.\n\nWe received the four returned units yesterday, and our lab started the failure analysis this morning. Our preliminary finding is that a connector was not fully seated during assembly. However, this is not yet confirmed, and we will share the root cause only after the analysis is complete.\n\nIn the meantime, we have taken the following containment actions:\n\n- All units in our warehouse are being screened with an extra visual check.\n- Replacement units for the four failed boards will ship on Thursday, free of charge.\n- A temporary workaround for your line is attached, as discussed with your engineer.\n\nWe will send an interim report by Friday and a full 8D report no later than March 28. As a goodwill gesture, we will also cover the shipping cost of the returns.\n\nIf you would like to discuss this further, I would be happy to set up a call at your earliest convenience. Please feel free to contact me directly at any time.\n\nBest regards,\nDaniel Wu\nCustomer Quality Engineer",
+   "questions": [
+    {
+     "q": "What is the main purpose of this email?",
+     "opts": [
+      "To ask the customer to pay for repairs",
+      "To apologize and explain the next steps for the failures",
+      "To announce a new product",
+      "To cancel the customer's order"
+     ],
+     "a": 1,
+     "why": "信件開頭道歉，接著說明分析進度、圍堵措施與後續報告時程，目的是道歉並說明下一步。"
+    },
+    {
+     "q": "What does Daniel say about the connector problem?",
+     "opts": [
+      "It is the confirmed root cause",
+      "It was caused by the customer",
+      "It is only a preliminary finding",
+      "It has already been fixed"
+     ],
+     "a": 2,
+     "why": "他說這是初步發現（preliminary finding），尚未確認，要等分析完成才會公布根本原因。"
+    },
+    {
+     "q": "When will the replacement units ship?",
+     "opts": [
+      "On Thursday",
+      "On Friday",
+      "On March 28",
+      "After the 8D report"
+     ],
+     "a": 0,
+     "why": "郵件寫到替換品將於週四免費出貨。"
+    },
+    {
+     "q": "What is offered as a goodwill gesture?",
+     "opts": [
+      "A discount on the next order",
+      "A free on-site visit",
+      "Extra test reports every week",
+      "Covering the shipping cost of the returns"
+     ],
+     "a": 3,
+     "why": "As a goodwill gesture 後面接的是「我們也會負擔退貨運費」。"
+    }
+   ],
+   "glossary": [
+    {
+     "en": "sincere apologies",
+     "zh": "誠摯的歉意"
+    },
+    {
+     "en": "frustration",
+     "zh": "挫折感；不滿"
+    },
+    {
+     "en": "preliminary finding",
+     "zh": "初步發現"
+    },
+    {
+     "en": "containment action",
+     "zh": "圍堵措施"
+    },
+    {
+     "en": "workaround",
+     "zh": "暫時解決方法"
+    },
+    {
+     "en": "interim report",
+     "zh": "期中報告"
+    },
+    {
+     "en": "goodwill gesture",
+     "zh": "善意表示"
+    },
+    {
+     "en": "at your earliest convenience",
+     "zh": "在您方便時儘早"
+    }
+   ]
+  },
+  {
+   "title": "價格談判會議紀錄摘要",
+   "type": "report",
+   "cefr": "C1",
+   "text": "Meeting Summary: Annual Pricing Negotiation with Supplier\n\nDate: November 12 | Attendees: Purchasing (2), Test Engineering (1), Supplier Sales (2)\n\nBackground. The supplier proposed a 6% price increase on test fixtures for next year, citing higher material and labor costs. Our target was to keep prices flat while securing shorter lead times.\n\nDiscussion. The supplier opened with a firm position, describing the increase as non-negotiable. We pointed out that our volume forecast for next year is 40% higher, and asked them to consider a volume discount in return. After two rounds, both sides found some middle ground. The supplier agreed in principle to a 2% increase, subject to a signed volume commitment of at least 1,200 fixtures. In return, they will cut the standard lead time from eight weeks to six.\n\nOpen issues. Payment terms remain a sticking point: the supplier wants net 30, while our policy is net 60. Both sides agreed to take this offline and let finance teams discuss it directly. The warranty clause was not discussed for the sake of time.\n\nNext steps. Purchasing will send a revised proposal by November 19. The final agreement must be signed off by the purchasing director before December 1. Test Engineering will confirm the fixture forecast by quarter.\n\nAssessment. Overall, the outcome is mutually beneficial. The 2% increase is well below the original request, and the shorter lead time reduces our schedule risk.",
+   "questions": [
+    {
+     "q": "What did the supplier originally ask for?",
+     "opts": [
+      "A 2% price increase",
+      "A 6% price increase",
+      "Shorter payment terms only",
+      "A two-year contract"
+     ],
+     "a": 1,
+     "why": "Background 段寫到供應商提出 6% 的漲價。"
+    },
+    {
+     "q": "What condition did the supplier attach to the 2% increase?",
+     "opts": [
+      "A signed volume commitment of at least 1,200 fixtures",
+      "Payment within 30 days",
+      "A new warranty clause",
+      "Approval from their own director"
+     ],
+     "a": 0,
+     "why": "2% 漲幅是 subject to（以…為條件）簽署至少 1,200 套的數量承諾。"
+    },
+    {
+     "q": "How will the payment terms issue be handled?",
+     "opts": [
+      "It was settled at net 45",
+      "Purchasing accepted net 30",
+      "The finance teams will discuss it separately",
+      "It will be decided at the next negotiation round"
+     ],
+     "a": 2,
+     "why": "雙方同意 take this offline，由財務團隊另外直接討論。"
+    },
+    {
+     "q": "Which topic was NOT discussed in the meeting?",
+     "opts": [
+      "Lead time",
+      "Volume forecast",
+      "Price increase",
+      "The warranty clause"
+     ],
+     "a": 3,
+     "why": "Open issues 提到為了節省時間（for the sake of time），保固條款沒有討論。"
+    },
+    {
+     "q": "How does the writer judge the overall result?",
+     "opts": [
+      "Mutually beneficial",
+      "A complete failure",
+      "Too early to tell",
+      "Good only for the supplier"
+     ],
+     "a": 0,
+     "why": "Assessment 段說整體結果是互惠的（mutually beneficial）。"
+    }
+   ],
+   "glossary": [
+    {
+     "en": "non-negotiable",
+     "zh": "不可協商的"
+    },
+    {
+     "en": "volume discount",
+     "zh": "數量折扣"
+    },
+    {
+     "en": "middle ground",
+     "zh": "中間立場"
+    },
+    {
+     "en": "in principle",
+     "zh": "原則上"
+    },
+    {
+     "en": "subject to",
+     "zh": "以…為條件"
+    },
+    {
+     "en": "lead time",
+     "zh": "交貨前置時間"
+    },
+    {
+     "en": "sticking point",
+     "zh": "爭議點；卡關處"
+    },
+    {
+     "en": "sign off",
+     "zh": "簽核"
+    },
+    {
+     "en": "mutually beneficial",
+     "zh": "互惠的"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "title": "傳訊息給同事改期會議",
+   "type": "message",
+   "cefr": "A2",
+   "task": "你原本明天上午 10 點要和同事 Tom 開會討論測試計畫，但你臨時要去工廠處理客戶問題。請用英文傳一則簡短的即時訊息給 Tom，說明無法出席、道歉，並提出兩個新的時間讓他選。",
+   "points": [
+    "說明明天 10 點無法開會及原因",
+    "簡單道歉",
+    "提出兩個可選的新時間",
+    "請對方回覆哪個時間方便"
+   ],
+   "minWords": 45,
+   "sample": "Hi Tom, sorry, but I can't make our meeting tomorrow at 10 a.m. I have to go to the factory to help with a customer issue. Could we reschedule? I'm available on Thursday at 2 p.m. or Friday at 9:30 a.m. Please let me know which time works for you. Thanks, and sorry for the short notice!"
+  },
+  {
+   "title": "回覆客戶抱怨進度更新太慢",
+   "type": "email",
+   "cefr": "B1",
+   "task": "客戶 PM Sarah 來信抱怨：上週問的不良品分析，到現在都沒有收到任何進度。請你以測試工程師身分寫一封英文回信：先道歉，說明目前分析進度（已找到可能原因，正在驗證），承諾提供完整報告的日期，並說明之後每週固定更新的方式。",
+   "points": [
+    "為沒有及時更新致歉",
+    "說明目前的分析進度",
+    "給出完整報告的具體日期",
+    "提出往後固定更新的方式",
+    "禮貌結尾並提供聯絡方式"
+   ],
+   "minWords": 100,
+   "sample": "Dear Sarah,\n\nThank you for your email, and please accept my apologies for not updating you sooner. You should have heard from us last week, and I understand your frustration.\n\nHere is where we are now. Our lab has tested all five returned units, and we have found a possible cause: a loose cable inside the power module. We are now running a second test to confirm it. We will send you a full failure analysis report no later than Wednesday, May 14.\n\nGoing forward, I will send you a short status update every Monday morning, even when there is no big change, so you are always in the loop.\n\nIf you have any questions in the meantime, please feel free to call me at extension 2137.\n\nBest regards,\nKevin Lin\nTest Engineer"
+  },
+  {
+   "title": "撰寫談判會議摘要給主管",
+   "type": "summary",
+   "cefr": "C1",
+   "task": "你剛和美國客戶開完一場關於年度測試服務價格的視訊談判。客戶要求降價 8%，你方最後提出：若客戶承諾全年 5,000 台的量，可降價 3%，並將報告交付時間從 5 天縮短為 3 天；客戶原則上同意，但付款條件（客戶要 90 天、公司政策 60 天）仍未談定。請用英文寫一份會議摘要給你的主管，說明背景、談判過程與結果、未解決事項、後續步驟與你的建議，並請主管在期限前簽核。",
+   "points": [
+    "會議背景與雙方原始立場",
+    "談判結果（降價幅度與條件、交期改善）",
+    "尚未解決的付款條件問題",
+    "後續步驟、負責人與期限",
+    "你的評估與建議，並請主管簽核"
+   ],
+   "minWords": 170,
+   "sample": "Subject: Summary – Annual Test Service Pricing Call with Customer\n\nHi David,\n\nHere is a summary of today's video call with the customer's purchasing team.\n\nBackground: The customer asked for an 8% price cut on our test services for next year, mainly because their volume is growing and they face cost pressure. Our goal was to keep any reduction below 4%.\n\nResult: After some discussion, we found middle ground. We offered a 3% reduction, on the condition that they commit to at least 5,000 units for the full year. In return, we will shorten the report turnaround time from five days to three. The customer agreed in principle, subject to their director's approval.\n\nOpen issue: Payment terms are still a sticking point. The customer wants net 90, while our policy is net 60. We agreed to take this offline and let our finance teams discuss it next week.\n\nNext steps: I will send a revised proposal by Friday, and Emma from finance will contact their team about payment terms by next Wednesday.\n\nMy assessment: This is a mutually beneficial deal. The volume commitment protects our revenue, and the faster turnaround is realistic with our new automation. I recommend that we accept these terms. Could you please sign off on the proposal by Thursday so I can send it on time?\n\nBest regards,\nKevin"
+  }
+ ]
+}

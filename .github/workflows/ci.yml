@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - name: data/*.js 與 content/ 一致
+        run: python3 scripts/build-data.py --check
+      - name: 內容驗證（字數、CEFR、例句、題目）
+        run: python3 scripts/validate_all.py
+      - name: vendor SDK 可重現
+        run: |
+          npm run build:sdk
+          git diff --exit-code -- vendor/
+      - name: 自動測試
+        run: npm test
+      - name: 敏感內容掃描（金鑰、密碼、Email）
+        run: python3 scripts/scan_sensitive.py

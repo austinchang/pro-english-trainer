@@ -1,0 +1,3588 @@
+{
+ "id": "semi",
+ "old_cefr": [
+  "A2",
+  "A2",
+  "B1",
+  "B1",
+  "B1",
+  "B1",
+  "A2",
+  "A2",
+  "B1",
+  "B1",
+  "A2",
+  "B1",
+  "B1",
+  "B2",
+  "B2",
+  "B2",
+  "B2",
+  "C1",
+  "B1",
+  "B2",
+  "B2",
+  "B2",
+  "B1",
+  "B2",
+  "C1",
+  "B2",
+  "C1",
+  "C1",
+  "C1",
+  "C1",
+  "C2",
+  "C1",
+  "B2",
+  "B2",
+  "C1",
+  "B2"
+ ],
+ "words": [
+  [
+   "cable",
+   "n.",
+   "線材；電纜",
+   "Please label every cable before you remove the server.",
+   "A2"
+  ],
+  [
+   "switch",
+   "n.",
+   "開關；交換器",
+   "Turn off the main switch before you open the chassis.",
+   "A2"
+  ],
+  [
+   "battery",
+   "n.",
+   "電池",
+   "The RTC battery keeps the clock running when power is off.",
+   "A2"
+  ],
+  [
+   "fan",
+   "n.",
+   "風扇",
+   "Fan number three is making a loud noise.",
+   "A2"
+  ],
+  [
+   "wire",
+   "n.",
+   "導線；電線",
+   "A loose wire caused the intermittent failure.",
+   "A2"
+  ],
+  [
+   "plug",
+   "n.",
+   "插頭",
+   "The plug does not fit the socket in our lab.",
+   "A2"
+  ],
+  [
+   "board",
+   "n.",
+   "電路板",
+   "Please ship two boards to the customer for testing.",
+   "A2"
+  ],
+  [
+   "screw",
+   "n.",
+   "螺絲",
+   "Tighten each screw on the heat sink evenly.",
+   "A2"
+  ],
+  [
+   "label",
+   "n.",
+   "標籤",
+   "The serial number label is missing on this unit.",
+   "A2"
+  ],
+  [
+   "temperature",
+   "n.",
+   "溫度",
+   "Record the chip temperature every five minutes.",
+   "A2"
+  ],
+  [
+   "watt",
+   "n.",
+   "瓦特",
+   "The accelerator card consumes about 700 watts at full load.",
+   "A2"
+  ],
+  [
+   "button",
+   "n.",
+   "按鈕",
+   "Press the reset button for five seconds.",
+   "A2"
+  ],
+  [
+   "glove",
+   "n.",
+   "手套",
+   "Always wear gloves when you handle bare wafers.",
+   "A2"
+  ],
+  [
+   "tray",
+   "n.",
+   "托盤；料盤",
+   "Put the tested chips back into the tray.",
+   "A2"
+  ],
+  [
+   "sample",
+   "n.",
+   "樣品",
+   "We will send ten samples to the customer next week.",
+   "A2"
+  ],
+  [
+   "digital",
+   "adj.",
+   "數位的",
+   "The sensor provides a digital output to the controller.",
+   "A2"
+  ],
+  [
+   "input",
+   "n.",
+   "輸入；輸入端",
+   "Connect the 12V input to the power supply.",
+   "A2"
+  ],
+  [
+   "output",
+   "n.",
+   "輸出；輸出端",
+   "The regulator output is stable at 0.8V.",
+   "A2"
+  ],
+  [
+   "pin",
+   "n.",
+   "接腳；腳位",
+   "Pin 1 is marked with a small dot on the package.",
+   "A2"
+  ],
+  [
+   "layer",
+   "n.",
+   "層",
+   "This board has twenty-four layers.",
+   "A2"
+  ],
+  [
+   "copper",
+   "n.",
+   "銅",
+   "Thicker copper helps the board carry more current.",
+   "A2"
+  ],
+  [
+   "silicon",
+   "n.",
+   "矽",
+   "The silicon is ready, but the package is still delayed.",
+   "A2"
+  ],
+  [
+   "short circuit",
+   "n.",
+   "短路",
+   "A short circuit on the 3.3V rail burned the fuse.",
+   "A2"
+  ],
+  [
+   "overheat",
+   "v.",
+   "過熱",
+   "The module overheated when the fan stopped.",
+   "A2"
+  ],
+  [
+   "noise",
+   "n.",
+   "雜訊",
+   "We see a lot of noise on the reference clock.",
+   "A2"
+  ],
+  [
+   "frequency",
+   "n.",
+   "頻率",
+   "The clock frequency is 156.25 MHz.",
+   "A2"
+  ],
+  [
+   "signal",
+   "n.",
+   "訊號",
+   "The reset signal stays low for too long.",
+   "A2"
+  ],
+  [
+   "microscope",
+   "n.",
+   "顯微鏡",
+   "Check the solder joints under the microscope.",
+   "A2"
+  ],
+  [
+   "measure",
+   "v.",
+   "量測；測量",
+   "Please measure the voltage at the test point.",
+   "A2"
+  ],
+  [
+   "power on",
+   "phr. v.",
+   "開機；上電",
+   "Power on the system and check the LED status.",
+   "A2"
+  ],
+  [
+   "power off",
+   "phr. v.",
+   "關機；斷電",
+   "Power off the rack before you replace the PSU.",
+   "A2"
+  ],
+  [
+   "unplug",
+   "v.",
+   "拔除插頭",
+   "Unplug the AC cord before opening the cover.",
+   "A2"
+  ],
+  [
+   "fuse",
+   "n.",
+   "保險絲",
+   "The fuse blew when we connected the wrong adapter.",
+   "A2"
+  ],
+  [
+   "motherboard",
+   "n.",
+   "主機板",
+   "The motherboard supports two CPUs and sixteen DIMMs.",
+   "A2"
+  ],
+  [
+   "cooling",
+   "n.",
+   "冷卻；散熱",
+   "Better cooling will let the chip run at higher speed.",
+   "A2"
+  ],
+  [
+   "humidity",
+   "n.",
+   "濕度",
+   "Keep the humidity in the lab between 40 and 60 percent.",
+   "A2"
+  ],
+  [
+   "drop test",
+   "n.",
+   "落下測試",
+   "The package passed the drop test from one meter.",
+   "A2"
+  ],
+  [
+   "part number",
+   "n.",
+   "料號",
+   "Please confirm the part number before you place the order.",
+   "A2"
+  ],
+  [
+   "reset",
+   "n.",
+   "重置；重新啟動",
+   "A hardware reset fixed the hang issue.",
+   "A2"
+  ],
+  [
+   "package",
+   "n.",
+   "封裝",
+   "This chip comes in a small QFN package.",
+   "A2"
+  ],
+  [
+   "clock",
+   "n.",
+   "時脈",
+   "The PCIe clock must meet the jitter requirement.",
+   "A2"
+  ],
+  [
+   "test point",
+   "n.",
+   "測試點",
+   "Add a test point on every power rail.",
+   "A2"
+  ],
+  [
+   "multimeter",
+   "n.",
+   "三用電表",
+   "Use a multimeter to check the resistance.",
+   "A2"
+  ],
+  [
+   "thermal paste",
+   "n.",
+   "散熱膏",
+   "Apply a thin layer of thermal paste on the CPU.",
+   "A2"
+  ],
+  [
+   "socket",
+   "n.",
+   "插座；腳座",
+   "The CPU socket has over four thousand pins.",
+   "A2"
+  ],
+  [
+   "ohm",
+   "n.",
+   "歐姆",
+   "The termination resistor should be 50 ohms.",
+   "A2"
+  ],
+  [
+   "light-emitting diode",
+   "n.",
+   "發光二極體",
+   "The amber LED means the fan has failed.",
+   "B1",
+   "LED"
+  ],
+  [
+   "probe",
+   "n.",
+   "探棒；探針",
+   "Keep the probe ground lead as short as possible.",
+   "A2"
+  ],
+  [
+   "clean room",
+   "n.",
+   "無塵室",
+   "Visitors must change clothes before entering the clean room.",
+   "B1"
+  ],
+  [
+   "reel",
+   "n.",
+   "捲盤",
+   "The resistors arrived on a 5,000-piece reel.",
+   "B1"
+  ],
+  [
+   "defect",
+   "n.",
+   "缺陷",
+   "The inspection found three defects on the wafer edge.",
+   "A2"
+  ],
+  [
+   "analog",
+   "adj.",
+   "類比的",
+   "The analog front end is very sensitive to noise.",
+   "B1"
+  ],
+  [
+   "gold finger",
+   "n.",
+   "金手指",
+   "Clean the gold fingers before inserting the card.",
+   "B1"
+  ],
+  [
+   "open circuit",
+   "n.",
+   "開路",
+   "An open circuit on pin 5 caused the link failure.",
+   "B1"
+  ],
+  [
+   "mount",
+   "v.",
+   "安裝；固定",
+   "Mount the card in slot two and power on.",
+   "A2"
+  ],
+  [
+   "airflow",
+   "n.",
+   "氣流",
+   "Blocked airflow raised the GPU temperature by ten degrees.",
+   "B1"
+  ],
+  [
+   "ground",
+   "n.",
+   "地；接地",
+   "Connect the probe clip to ground near the chip.",
+   "A2"
+  ],
+  [
+   "transistor",
+   "n.",
+   "電晶體",
+   "Modern chips contain billions of transistors.",
+   "B1"
+  ],
+  [
+   "diode",
+   "n.",
+   "二極體",
+   "The diode protects the circuit from reverse polarity.",
+   "A2"
+  ],
+  [
+   "inductor",
+   "n.",
+   "電感",
+   "The inductor is getting hot under full load.",
+   "B1"
+  ],
+  [
+   "transformer",
+   "n.",
+   "變壓器",
+   "The isolation transformer is placed near the RJ45 port.",
+   "B1"
+  ],
+  [
+   "relay",
+   "n.",
+   "繼電器",
+   "The relay switches the test signal between two channels.",
+   "B1"
+  ],
+  [
+   "oscillator",
+   "n.",
+   "振盪器",
+   "The 25 MHz oscillator did not start at low temperature.",
+   "B1"
+  ],
+  [
+   "printed circuit board",
+   "n.",
+   "印刷電路板",
+   "The PCB vendor needs the final stackup by Friday.",
+   "B1",
+   "PCB"
+  ],
+  [
+   "trace",
+   "n.",
+   "走線",
+   "This trace is too close to the board edge.",
+   "B1"
+  ],
+  [
+   "via",
+   "n.",
+   "導通孔",
+   "Add more ground vias next to the signal vias.",
+   "B1"
+  ],
+  [
+   "pad",
+   "n.",
+   "焊墊",
+   "The pad lifted during rework.",
+   "B1"
+  ],
+  [
+   "silkscreen",
+   "n.",
+   "網印；絲印標示",
+   "The silkscreen label for J5 is under the connector.",
+   "B1"
+  ],
+  [
+   "stencil",
+   "n.",
+   "鋼板",
+   "A thicker stencil will put more paste on the pads.",
+   "B1"
+  ],
+  [
+   "surface-mount technology",
+   "n.",
+   "表面黏著技術",
+   "All parts on this board use SMT except the connectors.",
+   "B1",
+   "SMT"
+  ],
+  [
+   "through-hole",
+   "adj.",
+   "穿孔式的",
+   "The power connector is a through-hole part.",
+   "B1"
+  ],
+  [
+   "solder paste",
+   "n.",
+   "錫膏",
+   "Store solder paste in the refrigerator.",
+   "B1"
+  ],
+  [
+   "rework",
+   "v.",
+   "重工",
+   "We need to rework twenty boards with the wrong capacitor.",
+   "B1"
+  ],
+  [
+   "bill of materials",
+   "n.",
+   "物料清單",
+   "Please update the BOM with the new part number.",
+   "B1",
+   "BOM"
+  ],
+  [
+   "datasheet",
+   "n.",
+   "規格書；資料表",
+   "According to the datasheet, the maximum voltage is 5.5V.",
+   "B1"
+  ],
+  [
+   "lead time",
+   "n.",
+   "交期",
+   "The lead time for this FPGA is now 30 weeks.",
+   "B1"
+  ],
+  [
+   "yield",
+   "n.",
+   "良率",
+   "The new recipe improved the yield to 92 percent.",
+   "B1"
+  ],
+  [
+   "root cause",
+   "n.",
+   "根本原因",
+   "We still have not found the root cause of the failure.",
+   "B1"
+  ],
+  [
+   "functional test",
+   "n.",
+   "功能測試",
+   "Every board must pass the functional test before shipping.",
+   "B1"
+  ],
+  [
+   "test fixture",
+   "n.",
+   "測試治具",
+   "The test fixture needs new pogo pins.",
+   "B1"
+  ],
+  [
+   "pogo pin",
+   "n.",
+   "彈簧針",
+   "Worn pogo pins cause poor contact in the fixture.",
+   "B1"
+  ],
+  [
+   "final test",
+   "n.",
+   "成品測試",
+   "The chips go to final test after packaging.",
+   "B1",
+   "FT"
+  ],
+  [
+   "golden sample",
+   "n.",
+   "標準樣品；黃金樣品",
+   "Use the golden sample to check the tester.",
+   "B1"
+  ],
+  [
+   "signal generator",
+   "n.",
+   "訊號產生器",
+   "Set the signal generator to 100 MHz.",
+   "B1"
+  ],
+  [
+   "current probe",
+   "n.",
+   "電流探棒",
+   "Clip the current probe around the 12V cable.",
+   "B1"
+  ],
+  [
+   "bandwidth",
+   "n.",
+   "頻寬",
+   "The scope bandwidth must be at least 5 times the signal frequency.",
+   "B1"
+  ],
+  [
+   "calibration",
+   "n.",
+   "校正",
+   "The power meter is due for calibration next month.",
+   "B1"
+  ],
+  [
+   "calibrate",
+   "v.",
+   "校正",
+   "Calibrate the probe before each measurement.",
+   "B1"
+  ],
+  [
+   "trigger",
+   "n.",
+   "觸發",
+   "Set the trigger on the falling edge of the reset signal.",
+   "B1"
+  ],
+  [
+   "waveform",
+   "n.",
+   "波形",
+   "Please send me a screenshot of the waveform.",
+   "A2"
+  ],
+  [
+   "thermal camera",
+   "n.",
+   "熱像儀",
+   "The thermal camera shows a hotspot near the VRM.",
+   "B1"
+  ],
+  [
+   "data logger",
+   "n.",
+   "資料記錄器",
+   "The data logger records the temperature every second.",
+   "A2"
+  ],
+  [
+   "power rail",
+   "n.",
+   "電源軌",
+   "The 0.75V power rail drops during the stress test.",
+   "B1"
+  ],
+  [
+   "efficiency",
+   "n.",
+   "效率",
+   "The new converter reaches 95 percent efficiency.",
+   "B1"
+  ],
+  [
+   "load",
+   "n.",
+   "負載",
+   "Test the regulator at 10, 50 and 100 percent load.",
+   "B1"
+  ],
+  [
+   "phase",
+   "n.",
+   "相；相位",
+   "The CPU regulator uses twelve phases.",
+   "B1"
+  ],
+  [
+   "power consumption",
+   "n.",
+   "功耗",
+   "Power consumption is higher than the datasheet value.",
+   "B1"
+  ],
+  [
+   "standby power",
+   "n.",
+   "待機功耗",
+   "Standby power must stay under 5 watts.",
+   "B1"
+  ],
+  [
+   "heat pipe",
+   "n.",
+   "熱導管",
+   "The heat pipe moves heat to the fins at the back.",
+   "B1"
+  ],
+  [
+   "thermal pad",
+   "n.",
+   "導熱墊",
+   "Put a thermal pad between the inductor and the chassis.",
+   "B1"
+  ],
+  [
+   "liquid cooling",
+   "n.",
+   "液冷",
+   "Liquid cooling is required for this 1,000-watt chip.",
+   "B1"
+  ],
+  [
+   "coolant",
+   "n.",
+   "冷卻液",
+   "Check the coolant level in the CDU every week.",
+   "B1"
+  ],
+  [
+   "ambient temperature",
+   "n.",
+   "環境溫度",
+   "The test runs at an ambient temperature of 35°C.",
+   "B1"
+  ],
+  [
+   "hotspot",
+   "n.",
+   "熱點",
+   "The hotspot is right under the voltage regulator.",
+   "B1"
+  ],
+  [
+   "heat dissipation",
+   "n.",
+   "散熱",
+   "Heat dissipation is the main challenge in this design.",
+   "B1"
+  ],
+  [
+   "reflection",
+   "n.",
+   "反射",
+   "Impedance mismatch causes reflections on the line.",
+   "B1"
+  ],
+  [
+   "channel",
+   "n.",
+   "通道",
+   "Channel 3 shows more loss than the others.",
+   "A2"
+  ],
+  [
+   "simulation",
+   "n.",
+   "模擬",
+   "The simulation shows enough margin at 56 Gbps.",
+   "B1"
+  ],
+  [
+   "shielding",
+   "n.",
+   "屏蔽",
+   "Metal shielding reduced the radiated noise.",
+   "B1"
+  ],
+  [
+   "filter",
+   "n.",
+   "濾波器",
+   "Add an LC filter on the PLL power input.",
+   "B1"
+  ],
+  [
+   "fab",
+   "n.",
+   "晶圓廠",
+   "The fab will run our wafers next month.",
+   "B1"
+  ],
+  [
+   "foundry",
+   "n.",
+   "晶圓代工廠",
+   "The foundry offers a 3 nm process for AI chips.",
+   "B1"
+  ],
+  [
+   "nanometer",
+   "n.",
+   "奈米",
+   "The chip is built on a 5-nanometer process.",
+   "A2"
+  ],
+  [
+   "inspection",
+   "n.",
+   "檢測；檢查",
+   "Visual inspection found a scratch on the wafer.",
+   "A2"
+  ],
+  [
+   "particle",
+   "n.",
+   "微粒",
+   "A single particle can kill a die.",
+   "B1"
+  ],
+  [
+   "preventive maintenance",
+   "n.",
+   "預防保養",
+   "The etcher is down for preventive maintenance today.",
+   "B1",
+   "PM"
+  ],
+  [
+   "ball grid array",
+   "n.",
+   "球柵陣列封裝",
+   "The BGA has 2,500 solder balls.",
+   "B1",
+   "BGA"
+  ],
+  [
+   "X-ray inspection",
+   "n.",
+   "X 光檢測",
+   "X-ray inspection found voids under the BGA.",
+   "B1"
+  ],
+  [
+   "pitch",
+   "n.",
+   "間距",
+   "The ball pitch is only 0.8 millimeters.",
+   "B1"
+  ],
+  [
+   "solder ball",
+   "n.",
+   "錫球",
+   "One solder ball is missing on the corner.",
+   "B1"
+  ],
+  [
+   "bake",
+   "v.",
+   "烘烤",
+   "Bake the boards at 125°C before reflow.",
+   "B1"
+  ],
+  [
+   "verification",
+   "n.",
+   "驗證",
+   "Design verification takes more time than coding.",
+   "B1"
+  ],
+  [
+   "logic gate",
+   "n.",
+   "邏輯閘",
+   "A NAND logic gate is the basic building block.",
+   "B1"
+  ],
+  [
+   "engineering sample",
+   "n.",
+   "工程樣品",
+   "The engineering samples will arrive in March.",
+   "B1",
+   "ES"
+  ],
+  [
+   "input/output",
+   "n.",
+   "輸入／輸出",
+   "Check the I/O voltage of the FPGA bank.",
+   "B1",
+   "I/O"
+  ],
+  [
+   "pull-up resistor",
+   "n.",
+   "上拉電阻",
+   "The I2C bus needs a pull-up resistor on each line.",
+   "B1"
+  ],
+  [
+   "flash memory",
+   "n.",
+   "快閃記憶體",
+   "The firmware is stored in SPI flash memory.",
+   "B1"
+  ],
+  [
+   "dynamic random-access memory",
+   "n.",
+   "動態隨機存取記憶體",
+   "The server supports 2 TB of DRAM.",
+   "B1",
+   "DRAM"
+  ],
+  [
+   "firmware",
+   "n.",
+   "韌體",
+   "Please update the BMC firmware to the latest version.",
+   "B1"
+  ],
+  [
+   "layout",
+   "n.",
+   "佈局；佈線圖",
+   "The layout review is scheduled for Thursday.",
+   "B1"
+  ],
+  [
+   "routing",
+   "n.",
+   "繞線；佈線",
+   "The routing of the DDR bus is almost done.",
+   "B1"
+  ],
+  [
+   "FR-4",
+   "n.",
+   "FR-4 玻纖基板材料",
+   "Standard FR-4 is too lossy for 112G signals.",
+   "B1"
+  ],
+  [
+   "panel",
+   "n.",
+   "拼板",
+   "Each panel holds four boards.",
+   "A2"
+  ],
+  [
+   "automated optical inspection",
+   "n.",
+   "自動光學檢測",
+   "AOI flagged a missing capacitor on board 12.",
+   "B1",
+   "AOI"
+  ],
+  [
+   "solder joint",
+   "n.",
+   "焊點",
+   "Several solder joints cracked after temperature cycling.",
+   "A2"
+  ],
+  [
+   "polarity",
+   "n.",
+   "極性",
+   "Check the polarity before soldering the capacitor.",
+   "B1"
+  ],
+  [
+   "rated voltage",
+   "n.",
+   "額定電壓",
+   "Choose a capacitor with a rated voltage of at least 25V.",
+   "B1"
+  ],
+  [
+   "capacitance",
+   "n.",
+   "電容值",
+   "The capacitance drops at high DC bias.",
+   "B1"
+  ],
+  [
+   "resistance",
+   "n.",
+   "電阻值",
+   "The contact resistance is too high.",
+   "B1"
+  ],
+  [
+   "passive component",
+   "n.",
+   "被動元件",
+   "Passive components make up most of the BOM count.",
+   "B1"
+  ],
+  [
+   "active component",
+   "n.",
+   "主動元件",
+   "Active components need a power supply to work.",
+   "B1"
+  ],
+  [
+   "header",
+   "n.",
+   "排針",
+   "Connect the debug cable to the UART header.",
+   "B1"
+  ],
+  [
+   "jumper",
+   "n.",
+   "跳線",
+   "Move the jumper to enable recovery mode.",
+   "A2"
+  ],
+  [
+   "dual in-line memory module",
+   "n.",
+   "雙列直插記憶體模組",
+   "Install the DIMMs in the white slots first.",
+   "B1",
+   "DIMM"
+  ],
+  [
+   "lead-free",
+   "adj.",
+   "無鉛的",
+   "All our products use a lead-free process.",
+   "B1"
+  ],
+  [
+   "Restriction of Hazardous Substances",
+   "n.",
+   "危害物質限用指令",
+   "The new connector is not RoHS compliant.",
+   "B1",
+   "RoHS"
+  ],
+  [
+   "reliability",
+   "n.",
+   "可靠度",
+   "Reliability testing will take another six weeks.",
+   "B1"
+  ],
+  [
+   "failure rate",
+   "n.",
+   "失效率",
+   "The field failure rate is below 0.1 percent.",
+   "B1"
+  ],
+  [
+   "vibration test",
+   "n.",
+   "振動測試",
+   "The rack passed the vibration test for shipping.",
+   "B1"
+  ],
+  [
+   "margin",
+   "n.",
+   "餘裕；裕度",
+   "We have only 5 mV of margin on this rail.",
+   "B1"
+  ],
+  [
+   "stress test",
+   "n.",
+   "壓力測試",
+   "Run the stress test for 24 hours.",
+   "A2"
+  ],
+  [
+   "corrective action",
+   "n.",
+   "矯正措施",
+   "The supplier must send a corrective action by Monday.",
+   "B1"
+  ],
+  [
+   "return merchandise authorization",
+   "n.",
+   "退貨授權",
+   "The customer opened an RMA for two failed cards.",
+   "B1",
+   "RMA"
+  ],
+  [
+   "copper pour",
+   "n.",
+   "鋪銅",
+   "Add a copper pour under the regulator for better cooling.",
+   "B2"
+  ],
+  [
+   "solder mask",
+   "n.",
+   "防焊層",
+   "The solder mask opening is too small for the pad.",
+   "B2"
+  ],
+  [
+   "pick-and-place machine",
+   "n.",
+   "取放機；置件機",
+   "The pick-and-place machine rotated the diode by 180 degrees.",
+   "B2"
+  ],
+  [
+   "cold solder joint",
+   "n.",
+   "冷焊點",
+   "A cold solder joint caused the random reboot.",
+   "B2"
+  ],
+  [
+   "solder bridge",
+   "n.",
+   "連錫；錫橋",
+   "There is a solder bridge between pins 7 and 8.",
+   "B2"
+  ],
+  [
+   "second source",
+   "n.",
+   "第二供應來源；替代料",
+   "Procurement wants a second source for this MOSFET.",
+   "B2"
+  ],
+  [
+   "end of life",
+   "n.",
+   "停產",
+   "The vendor announced an EOL notice for this flash part.",
+   "B2",
+   "EOL"
+  ],
+  [
+   "throughput",
+   "n.",
+   "產出量；吞吐量",
+   "Adding a second handler doubled the test throughput.",
+   "B2"
+  ],
+  [
+   "failure analysis",
+   "n.",
+   "失效分析",
+   "Send the failed unit to the lab for failure analysis.",
+   "B2",
+   "FA"
+  ],
+  [
+   "burn-in",
+   "n.",
+   "預燒測試",
+   "All units go through 48 hours of burn-in.",
+   "B1"
+  ],
+  [
+   "in-circuit test",
+   "n.",
+   "線上測試；電路測試",
+   "ICT found an open on the reset line.",
+   "B2",
+   "ICT"
+  ],
+  [
+   "bed of nails",
+   "n.",
+   "針床",
+   "The bed of nails fixture covers 600 test points.",
+   "B2"
+  ],
+  [
+   "probe card",
+   "n.",
+   "探針卡",
+   "The probe card needs cleaning after 50,000 touchdowns.",
+   "B2"
+  ],
+  [
+   "chip probing",
+   "n.",
+   "晶圓針測",
+   "CP yield dropped after the new probe card was installed.",
+   "B2",
+   "CP"
+  ],
+  [
+   "automatic test equipment",
+   "n.",
+   "自動測試設備",
+   "The ATE program checks over 2,000 parameters.",
+   "B2",
+   "ATE"
+  ],
+  [
+   "handler",
+   "n.",
+   "分類機；取放機",
+   "The handler jammed and stopped the test lot.",
+   "B2"
+  ],
+  [
+   "load board",
+   "n.",
+   "測試負載板",
+   "We need a new load board for the larger package.",
+   "B2"
+  ],
+  [
+   "bin",
+   "v.",
+   "分類；分級",
+   "Chips that fail the speed test are binned as lower grade.",
+   "B2"
+  ],
+  [
+   "spectrum analyzer",
+   "n.",
+   "頻譜分析儀",
+   "Use the spectrum analyzer to find the noise source.",
+   "B1"
+  ],
+  [
+   "logic analyzer",
+   "n.",
+   "邏輯分析儀",
+   "Capture the SPI bus with a logic analyzer.",
+   "B1"
+  ],
+  [
+   "differential probe",
+   "n.",
+   "差動探棒",
+   "Use a differential probe on the high-side gate.",
+   "B2"
+  ],
+  [
+   "sampling rate",
+   "n.",
+   "取樣率",
+   "Increase the sampling rate to capture the glitch.",
+   "B2"
+  ],
+  [
+   "rise time",
+   "n.",
+   "上升時間",
+   "The rise time is faster than the spec allows.",
+   "B1"
+  ],
+  [
+   "jitter",
+   "n.",
+   "抖動",
+   "Total jitter on the reference clock is 0.3 ps.",
+   "B2"
+  ],
+  [
+   "ripple",
+   "n.",
+   "漣波",
+   "Output ripple must be below 10 mV peak to peak.",
+   "B2"
+  ],
+  [
+   "thermocouple",
+   "n.",
+   "熱電偶",
+   "Attach a thermocouple to the top of the inductor.",
+   "B1"
+  ],
+  [
+   "power analyzer",
+   "n.",
+   "電力分析儀",
+   "The power analyzer measures input power and power factor.",
+   "B2"
+  ],
+  [
+   "electronic load",
+   "n.",
+   "電子負載",
+   "Set the electronic load to 200 amps.",
+   "B1"
+  ],
+  [
+   "voltage regulator module",
+   "n.",
+   "電壓調節模組",
+   "The VRM must support fast load steps from the GPU.",
+   "B2",
+   "VRM"
+  ],
+  [
+   "DC-DC converter",
+   "n.",
+   "直流對直流轉換器",
+   "The DC-DC converter steps 54V down to 12V.",
+   "B2"
+  ],
+  [
+   "buck converter",
+   "n.",
+   "降壓轉換器",
+   "A buck converter supplies the 1.8V rail.",
+   "B1"
+  ],
+  [
+   "boost converter",
+   "n.",
+   "升壓轉換器",
+   "The LED driver uses a boost converter.",
+   "B1"
+  ],
+  [
+   "inrush current",
+   "n.",
+   "湧浪電流",
+   "Inrush current tripped the breaker during hot plug.",
+   "B2"
+  ],
+  [
+   "overcurrent protection",
+   "n.",
+   "過電流保護",
+   "OCP shut down the rail at 120 amps.",
+   "B2",
+   "OCP"
+  ],
+  [
+   "overvoltage protection",
+   "n.",
+   "過電壓保護",
+   "Set the OVP threshold 10 percent above nominal.",
+   "B2",
+   "OVP"
+  ],
+  [
+   "soft start",
+   "n.",
+   "軟啟動",
+   "Increase the soft start time to reduce inrush current.",
+   "B1"
+  ],
+  [
+   "switching frequency",
+   "n.",
+   "切換頻率",
+   "A higher switching frequency allows a smaller inductor.",
+   "B2"
+  ],
+  [
+   "duty cycle",
+   "n.",
+   "工作週期",
+   "The duty cycle is about 7 percent at 12V input.",
+   "B2"
+  ],
+  [
+   "hot swap",
+   "n.",
+   "熱插拔",
+   "The hot swap controller limits current during insertion.",
+   "B1"
+  ],
+  [
+   "power good",
+   "n.",
+   "電源正常訊號",
+   "The power good signal never goes high on this board.",
+   "B2",
+   "PG"
+  ],
+  [
+   "power budget",
+   "n.",
+   "功耗預算",
+   "The fan power is not included in the power budget.",
+   "B1"
+  ],
+  [
+   "thermal design power",
+   "n.",
+   "熱設計功耗",
+   "The TDP of the new accelerator is 1,200 watts.",
+   "B2",
+   "TDP"
+  ],
+  [
+   "vapor chamber",
+   "n.",
+   "均溫板",
+   "A vapor chamber spreads heat better than a solid base.",
+   "B2"
+  ],
+  [
+   "thermal interface material",
+   "n.",
+   "導熱介面材料",
+   "The TIM dried out after the thermal cycling test.",
+   "B2",
+   "TIM"
+  ],
+  [
+   "cold plate",
+   "n.",
+   "水冷板",
+   "Coolant flows through the cold plate on each GPU.",
+   "B1"
+  ],
+  [
+   "junction temperature",
+   "n.",
+   "接面溫度",
+   "Junction temperature must stay below 105°C.",
+   "B2",
+   "Tj"
+  ],
+  [
+   "thermal resistance",
+   "n.",
+   "熱阻",
+   "Lower thermal resistance means a cooler chip.",
+   "B1"
+  ],
+  [
+   "thermal throttling",
+   "n.",
+   "過熱降頻",
+   "Thermal throttling cut performance by 20 percent.",
+   "B2"
+  ],
+  [
+   "fan curve",
+   "n.",
+   "風扇轉速曲線",
+   "Adjust the fan curve to reduce acoustic noise.",
+   "B1"
+  ],
+  [
+   "pressure drop",
+   "n.",
+   "壓降",
+   "The new heat sink has a higher pressure drop.",
+   "B2"
+  ],
+  [
+   "power integrity",
+   "n.",
+   "電源完整性",
+   "Power integrity analysis shows too much droop at the BGA.",
+   "B2",
+   "PI"
+  ],
+  [
+   "differential pair",
+   "n.",
+   "差動對",
+   "Keep the differential pairs tightly coupled.",
+   "B2"
+  ],
+  [
+   "single-ended",
+   "adj.",
+   "單端的",
+   "DDR data lines are single-ended signals.",
+   "B2"
+  ],
+  [
+   "termination",
+   "n.",
+   "端接",
+   "Add 100-ohm termination at the receiver.",
+   "B2"
+  ],
+  [
+   "stackup",
+   "n.",
+   "疊構",
+   "The new stackup uses low-loss material on the outer layers.",
+   "B2"
+  ],
+  [
+   "reference plane",
+   "n.",
+   "參考平面",
+   "Do not route high-speed signals across a split reference plane.",
+   "B2"
+  ],
+  [
+   "decoupling capacitor",
+   "n.",
+   "去耦電容",
+   "Place decoupling capacitors close to the power pins.",
+   "B2"
+  ],
+  [
+   "bulk capacitor",
+   "n.",
+   "大容量電容",
+   "Add bulk capacitors at the output of the converter.",
+   "B2"
+  ],
+  [
+   "electromagnetic interference",
+   "n.",
+   "電磁干擾",
+   "EMI from the switching regulator affects the radio.",
+   "B2",
+   "EMI"
+  ],
+  [
+   "electromagnetic compatibility",
+   "n.",
+   "電磁相容",
+   "The product must pass EMC testing before launch.",
+   "B2",
+   "EMC"
+  ],
+  [
+   "radiated emission",
+   "n.",
+   "輻射發射",
+   "Radiated emissions failed at 375 MHz.",
+   "B2"
+  ],
+  [
+   "conducted emission",
+   "n.",
+   "傳導發射",
+   "Conducted emission is measured on the AC power line.",
+   "B2"
+  ],
+  [
+   "immunity",
+   "n.",
+   "耐受性；抗擾度",
+   "The ESD immunity test passed at 8 kV contact.",
+   "B2"
+  ],
+  [
+   "ferrite bead",
+   "n.",
+   "磁珠",
+   "Add a ferrite bead on the USB power line.",
+   "B2"
+  ],
+  [
+   "compliance",
+   "n.",
+   "法規符合性",
+   "The compliance lab will test our rack next week.",
+   "B2"
+  ],
+  [
+   "pre-scan",
+   "n.",
+   "預掃測試",
+   "An EMI pre-scan in our lab can save time at the test house.",
+   "B2"
+  ],
+  [
+   "gasket",
+   "n.",
+   "導電襯墊；墊片",
+   "A conductive gasket closes the gap in the chassis.",
+   "B1"
+  ],
+  [
+   "surge",
+   "n.",
+   "突波",
+   "The surge test applies 2 kV to the power input.",
+   "B1"
+  ],
+  [
+   "photoresist",
+   "n.",
+   "光阻",
+   "The photoresist must be fully removed after etching.",
+   "B2"
+  ],
+  [
+   "photomask",
+   "n.",
+   "光罩",
+   "A full photomask set for 3 nm costs millions of dollars.",
+   "B2"
+  ],
+  [
+   "etch",
+   "v.",
+   "蝕刻",
+   "The tool etches the oxide layer in 30 seconds.",
+   "B1"
+  ],
+  [
+   "deposition",
+   "n.",
+   "沉積",
+   "Film thickness after deposition is out of spec.",
+   "B2"
+  ],
+  [
+   "diffusion",
+   "n.",
+   "擴散",
+   "The diffusion furnace runs at over 1,000°C.",
+   "B2"
+  ],
+  [
+   "oxidation",
+   "n.",
+   "氧化",
+   "Oxidation on the pads caused poor wetting.",
+   "B2"
+  ],
+  [
+   "doping",
+   "n.",
+   "摻雜",
+   "Doping changes the electrical properties of silicon.",
+   "B2"
+  ],
+  [
+   "scanner",
+   "n.",
+   "掃描式曝光機",
+   "The new EUV scanner will be installed next quarter.",
+   "B2"
+  ],
+  [
+   "process node",
+   "n.",
+   "製程節點",
+   "Moving to a smaller process node reduces power.",
+   "B2"
+  ],
+  [
+   "contamination",
+   "n.",
+   "汙染",
+   "Metal contamination was found on the wafer surface.",
+   "B2"
+  ],
+  [
+   "cycle time",
+   "n.",
+   "生產週期；週期時間",
+   "Fab cycle time for this product is about 90 days.",
+   "B2"
+  ],
+  [
+   "recipe",
+   "n.",
+   "製程配方",
+   "Engineering changed the etch recipe last week.",
+   "B2"
+  ],
+  [
+   "tape-out",
+   "n.",
+   "設計定案；投片",
+   "Tape-out is scheduled for the end of June.",
+   "B2"
+  ],
+  [
+   "statistical process control",
+   "n.",
+   "統計製程管制",
+   "SPC charts show the thickness drifting upward.",
+   "B2",
+   "SPC"
+  ],
+  [
+   "uptime",
+   "n.",
+   "機台稼動時間",
+   "Tool uptime fell below 85 percent this month.",
+   "B2"
+  ],
+  [
+   "wire bonding",
+   "n.",
+   "打線接合",
+   "Wire bonding is still common for low-cost packages.",
+   "B1"
+  ],
+  [
+   "flip chip",
+   "n.",
+   "覆晶",
+   "Flip chip packages offer better electrical performance.",
+   "B2"
+  ],
+  [
+   "bump",
+   "n.",
+   "凸塊",
+   "Some bumps did not connect to the substrate.",
+   "B2"
+  ],
+  [
+   "underfill",
+   "n.",
+   "底部填充膠",
+   "Underfill protects the bumps from thermal stress.",
+   "B2"
+  ],
+  [
+   "chip-scale package",
+   "n.",
+   "晶片尺寸封裝",
+   "The sensor uses a CSP to save board space.",
+   "B2",
+   "CSP"
+  ],
+  [
+   "system in package",
+   "n.",
+   "系統級封裝",
+   "The SiP combines a processor, memory and power parts.",
+   "B2",
+   "SiP"
+  ],
+  [
+   "chiplet",
+   "n.",
+   "小晶片",
+   "The design splits the processor into four chiplets.",
+   "B2"
+  ],
+  [
+   "dicing",
+   "n.",
+   "切割",
+   "Chipping at the die edge happened during dicing.",
+   "B1"
+  ],
+  [
+   "molding",
+   "n.",
+   "封膠；模封",
+   "Molding compound protects the die from moisture.",
+   "B2"
+  ],
+  [
+   "lead frame",
+   "n.",
+   "導線架",
+   "The QFN uses a copper lead frame.",
+   "B2"
+  ],
+  [
+   "void",
+   "n.",
+   "空洞",
+   "Voids under the thermal pad exceed 25 percent.",
+   "B1"
+  ],
+  [
+   "cross-section",
+   "n.",
+   "切片分析",
+   "The cross-section shows a crack in the via barrel.",
+   "B2"
+  ],
+  [
+   "moisture sensitivity level",
+   "n.",
+   "濕度敏感等級",
+   "This BGA is MSL 3, so bake it after 168 hours.",
+   "B2",
+   "MSL"
+  ],
+  [
+   "synthesis",
+   "n.",
+   "邏輯合成",
+   "Synthesis finished, but the timing report shows violations.",
+   "B2"
+  ],
+  [
+   "design rule check",
+   "n.",
+   "設計規則檢查",
+   "The layout still has 30 DRC errors.",
+   "B2",
+   "DRC"
+  ],
+  [
+   "intellectual property",
+   "n.",
+   "矽智財",
+   "We license the SerDes IP from a third party.",
+   "B2",
+   "IP"
+  ],
+  [
+   "application-specific integrated circuit",
+   "n.",
+   "特殊應用積體電路",
+   "The switch ASIC supports 51.2 Tbps.",
+   "B2",
+   "ASIC"
+  ],
+  [
+   "field-programmable gate array",
+   "n.",
+   "現場可程式化邏輯閘陣列",
+   "We use an FPGA to prototype the new logic.",
+   "B2",
+   "FPGA"
+  ],
+  [
+   "system on chip",
+   "n.",
+   "系統單晶片",
+   "The SoC integrates four CPU cores and a GPU.",
+   "B2",
+   "SoC"
+  ],
+  [
+   "flip-flop",
+   "n.",
+   "正反器",
+   "Each flip-flop needs a clean clock edge.",
+   "B2"
+  ],
+  [
+   "leakage current",
+   "n.",
+   "漏電流",
+   "Leakage current increases quickly at high temperature.",
+   "B2"
+  ],
+  [
+   "gate",
+   "n.",
+   "閘極",
+   "The gate voltage controls the transistor.",
+   "B1"
+  ],
+  [
+   "threshold voltage",
+   "n.",
+   "臨界電壓",
+   "Threshold voltage varies from wafer to wafer.",
+   "B2"
+  ],
+  [
+   "general-purpose input/output",
+   "n.",
+   "通用輸入輸出腳",
+   "Use a GPIO to read the board ID.",
+   "B2",
+   "GPIO"
+  ],
+  [
+   "inter-integrated circuit",
+   "n.",
+   "I2C 串列匯流排",
+   "The temperature sensors share one I2C bus.",
+   "B2",
+   "I2C"
+  ],
+  [
+   "serial peripheral interface",
+   "n.",
+   "序列周邊介面",
+   "The BIOS chip is connected through SPI.",
+   "B2",
+   "SPI"
+  ],
+  [
+   "Joint Test Action Group",
+   "n.",
+   "JTAG 邊界測試介面",
+   "Connect the JTAG debugger to program the CPLD.",
+   "B2",
+   "JTAG"
+  ],
+  [
+   "analog-to-digital converter",
+   "n.",
+   "類比數位轉換器",
+   "The ADC reads the current sense voltage.",
+   "B2",
+   "ADC"
+  ],
+  [
+   "digital-to-analog converter",
+   "n.",
+   "數位類比轉換器",
+   "The DAC sets the output voltage of the regulator.",
+   "B2",
+   "DAC"
+  ],
+  [
+   "operational amplifier",
+   "n.",
+   "運算放大器",
+   "The op-amp amplifies the shunt voltage.",
+   "B2",
+   "op-amp"
+  ],
+  [
+   "comparator",
+   "n.",
+   "比較器",
+   "A comparator detects the undervoltage condition.",
+   "B1"
+  ],
+  [
+   "Gerber file",
+   "n.",
+   "Gerber 製造檔",
+   "Send the Gerber files to the PCB vendor today.",
+   "B2"
+  ],
+  [
+   "blind via",
+   "n.",
+   "盲孔",
+   "Blind vias connect the top layer to layer 3.",
+   "B1"
+  ],
+  [
+   "buried via",
+   "n.",
+   "埋孔",
+   "Buried vias increase PCB cost.",
+   "B1"
+  ],
+  [
+   "high-density interconnect",
+   "n.",
+   "高密度互連",
+   "The module uses an HDI board with stacked microvias.",
+   "B2",
+   "HDI"
+  ],
+  [
+   "controlled impedance",
+   "n.",
+   "阻抗控制",
+   "Mark all high-speed nets as controlled impedance.",
+   "B2"
+  ],
+  [
+   "laminate",
+   "n.",
+   "基材；積層板",
+   "The vendor proposed a cheaper laminate.",
+   "B2"
+  ],
+  [
+   "surface finish",
+   "n.",
+   "表面處理",
+   "The surface finish on these pads looks dull.",
+   "B2"
+  ],
+  [
+   "fiducial",
+   "n.",
+   "光學定位點",
+   "Add three fiducials on each panel.",
+   "B2"
+  ],
+  [
+   "keep-out area",
+   "n.",
+   "禁止佈線區",
+   "Do not place parts in the keep-out area under the heat sink.",
+   "B2"
+  ],
+  [
+   "design for manufacturing",
+   "n.",
+   "可製造性設計",
+   "The DFM review found pads too close to the board edge.",
+   "B2",
+   "DFM"
+  ],
+  [
+   "net",
+   "n.",
+   "網路（電氣連接）",
+   "This net connects to both the CPU and the BMC.",
+   "B2"
+  ],
+  [
+   "copper weight",
+   "n.",
+   "銅厚",
+   "Use two-ounce copper weight on the power layers.",
+   "B2"
+  ],
+  [
+   "conformal coating",
+   "n.",
+   "防護塗層",
+   "Conformal coating protects the board from humidity.",
+   "B2"
+  ],
+  [
+   "first article inspection",
+   "n.",
+   "首件檢驗",
+   "FAI must be completed before mass production.",
+   "B2",
+   "FAI"
+  ],
+  [
+   "wave soldering",
+   "n.",
+   "波焊",
+   "Through-hole connectors go through wave soldering.",
+   "B2"
+  ],
+  [
+   "reflow profile",
+   "n.",
+   "迴焊溫度曲線",
+   "Adjust the reflow profile for the large BGA.",
+   "B2"
+  ],
+  [
+   "multilayer ceramic capacitor",
+   "n.",
+   "積層陶瓷電容",
+   "MLCC prices went up again this quarter.",
+   "B2",
+   "MLCC"
+  ],
+  [
+   "electrolytic capacitor",
+   "n.",
+   "電解電容",
+   "Electrolytic capacitors dry out at high temperature.",
+   "B2"
+  ],
+  [
+   "inductance",
+   "n.",
+   "電感值",
+   "The inductance falls when the current is too high.",
+   "B2"
+  ],
+  [
+   "Zener diode",
+   "n.",
+   "稽納二極體",
+   "A Zener diode clamps the input at 5.1V.",
+   "B2"
+  ],
+  [
+   "Schottky diode",
+   "n.",
+   "蕭特基二極體",
+   "A Schottky diode has a low forward voltage.",
+   "B2"
+  ],
+  [
+   "transient voltage suppressor",
+   "n.",
+   "暫態電壓抑制器",
+   "Add a TVS on every external port.",
+   "B2",
+   "TVS"
+  ],
+  [
+   "thermistor",
+   "n.",
+   "熱敏電阻",
+   "An NTC thermistor monitors the inlet temperature.",
+   "B2"
+  ],
+  [
+   "potentiometer",
+   "n.",
+   "可變電阻",
+   "Turn the potentiometer to adjust the output.",
+   "B2"
+  ],
+  [
+   "shunt resistor",
+   "n.",
+   "分流電阻",
+   "The shunt resistor measures the input current.",
+   "B2"
+  ],
+  [
+   "counterfeit",
+   "adj.",
+   "仿冒的",
+   "We found counterfeit chips from a broker.",
+   "B2"
+  ],
+  [
+   "mean time between failures",
+   "n.",
+   "平均故障間隔時間",
+   "The target MTBF is 200,000 hours.",
+   "B2",
+   "MTBF"
+  ],
+  [
+   "temperature cycling",
+   "n.",
+   "溫度循環測試",
+   "Temperature cycling runs from -40°C to 125°C.",
+   "B1"
+  ],
+  [
+   "thermal shock",
+   "n.",
+   "冷熱衝擊",
+   "The package cracked during thermal shock.",
+   "B1"
+  ],
+  [
+   "corrosion",
+   "n.",
+   "腐蝕",
+   "Sulfur caused corrosion on the resistor terminals.",
+   "B1"
+  ],
+  [
+   "qualification",
+   "n.",
+   "驗證；品質認證",
+   "Product qualification must finish before mass production.",
+   "B2"
+  ],
+  [
+   "failure mode",
+   "n.",
+   "失效模式",
+   "The most common failure mode is a cracked joint.",
+   "B2"
+  ],
+  [
+   "eight disciplines",
+   "n.",
+   "8D 問題解決報告",
+   "The customer asked for an 8D report within two weeks.",
+   "B2",
+   "8D"
+  ],
+  [
+   "no fault found",
+   "n.",
+   "查無故障",
+   "Half of the returns were no fault found.",
+   "B2",
+   "NFF"
+  ],
+  [
+   "condensation",
+   "n.",
+   "結露；凝結",
+   "Condensation formed on the cold plate fittings.",
+   "B2"
+  ],
+  [
+   "boundary scan",
+   "n.",
+   "邊界掃描",
+   "Boundary scan can test BGA connections without physical probes.",
+   "C1"
+  ],
+  [
+   "known good die",
+   "n.",
+   "已知良好晶粒",
+   "Multi-chip packages depend on known good die.",
+   "C1",
+   "KGD"
+  ],
+  [
+   "vector network analyzer",
+   "n.",
+   "向量網路分析儀",
+   "Measure the cable loss with a VNA up to 40 GHz.",
+   "B2",
+   "VNA"
+  ],
+  [
+   "noise floor",
+   "n.",
+   "雜訊底限",
+   "The noise floor of the analyzer limits what we can see.",
+   "C1"
+  ],
+  [
+   "time-domain reflectometry",
+   "n.",
+   "時域反射量測",
+   "TDR shows an impedance dip at the connector.",
+   "C1",
+   "TDR"
+  ],
+  [
+   "low-dropout regulator",
+   "n.",
+   "低壓差線性穩壓器",
+   "An LDO gives a cleaner rail for the PLL.",
+   "B2",
+   "LDO"
+  ],
+  [
+   "point of load",
+   "n.",
+   "負載點電源",
+   "Each ASIC rail has its own POL converter.",
+   "C1",
+   "POL"
+  ],
+  [
+   "power sequencing",
+   "n.",
+   "電源時序",
+   "Wrong power sequencing can damage the FPGA.",
+   "C1"
+  ],
+  [
+   "metal-oxide-semiconductor field-effect transistor",
+   "n.",
+   "金氧半場效電晶體",
+   "The low-side MOSFET failed short.",
+   "C1",
+   "MOSFET"
+  ],
+  [
+   "gate driver",
+   "n.",
+   "閘極驅動器",
+   "The gate driver controls the high-side and low-side switches.",
+   "B2"
+  ],
+  [
+   "multiphase",
+   "adj.",
+   "多相的",
+   "A multiphase controller shares current across 16 phases.",
+   "C1"
+  ],
+  [
+   "load line",
+   "n.",
+   "負載線",
+   "The CPU load line is set to 0.5 milliohms.",
+   "C1"
+  ],
+  [
+   "voltage droop",
+   "n.",
+   "電壓下垂",
+   "Voltage droop during a load step caused the core to reset.",
+   "C1"
+  ],
+  [
+   "transient response",
+   "n.",
+   "暫態響應",
+   "Add more output capacitors to improve transient response.",
+   "B2"
+  ],
+  [
+   "immersion cooling",
+   "n.",
+   "浸沒式冷卻",
+   "Immersion cooling puts the entire server in a dielectric fluid.",
+   "C1"
+  ],
+  [
+   "computational fluid dynamics",
+   "n.",
+   "計算流體力學",
+   "CFD results show poor airflow behind the PSU.",
+   "C1",
+   "CFD"
+  ],
+  [
+   "insertion loss",
+   "n.",
+   "介入損耗",
+   "Insertion loss at 26 GHz is 3 dB over budget.",
+   "B2"
+  ],
+  [
+   "return loss",
+   "n.",
+   "反射損耗",
+   "Poor return loss points to a bad connector launch.",
+   "B2"
+  ],
+  [
+   "skew",
+   "n.",
+   "時序偏移",
+   "Intra-pair skew must be less than 5 ps.",
+   "C1"
+  ],
+  [
+   "stub",
+   "n.",
+   "殘段",
+   "The via stub creates a resonance near 20 GHz.",
+   "C1"
+  ],
+  [
+   "back-drilling",
+   "n.",
+   "背鑽",
+   "Back-drilling removes the unused part of the via.",
+   "B2"
+  ],
+  [
+   "return path",
+   "n.",
+   "回流路徑",
+   "A gap in the plane breaks the return path.",
+   "C1"
+  ],
+  [
+   "power distribution network",
+   "n.",
+   "電源分配網路",
+   "The PDN impedance is too high around 10 MHz.",
+   "C1",
+   "PDN"
+  ],
+  [
+   "target impedance",
+   "n.",
+   "目標阻抗",
+   "Keep the PDN below the target impedance up to 100 MHz.",
+   "C1"
+  ],
+  [
+   "equivalent series resistance",
+   "n.",
+   "等效串聯電阻",
+   "Low ESR capacitors reduce output ripple.",
+   "C1",
+   "ESR"
+  ],
+  [
+   "dielectric constant",
+   "n.",
+   "介電常數",
+   "The dielectric constant of the material affects trace width.",
+   "C1",
+   "Dk"
+  ],
+  [
+   "dissipation factor",
+   "n.",
+   "散逸因子；損耗因子",
+   "Choose a laminate with a low dissipation factor.",
+   "C2",
+   "Df"
+  ],
+  [
+   "serializer/deserializer",
+   "n.",
+   "序列器／解序列器",
+   "The SerDes runs at 112 Gbps per lane.",
+   "C1",
+   "SerDes"
+  ],
+  [
+   "bit error rate",
+   "n.",
+   "位元錯誤率",
+   "The link must reach a BER below 1e-12.",
+   "B2",
+   "BER"
+  ],
+  [
+   "equalization",
+   "n.",
+   "等化",
+   "Receiver equalization recovers the closed eye.",
+   "C1"
+  ],
+  [
+   "S-parameter",
+   "n.",
+   "S 參數",
+   "Please send the S-parameter files for the connector.",
+   "B2"
+  ],
+  [
+   "ground bounce",
+   "n.",
+   "地彈",
+   "Ground bounce occurs when many outputs switch at once.",
+   "C1"
+  ],
+  [
+   "common-mode choke",
+   "n.",
+   "共模扼流圈",
+   "A common-mode choke on the USB lines fixed the EMI issue.",
+   "C1"
+  ],
+  [
+   "anechoic chamber",
+   "n.",
+   "電波暗室",
+   "Radiated tests are done in a 10-meter anechoic chamber.",
+   "B2"
+  ],
+  [
+   "electrical fast transient",
+   "n.",
+   "電氣快速暫態",
+   "The EFT test injects bursts on the power cables.",
+   "C1",
+   "EFT"
+  ],
+  [
+   "spread spectrum clocking",
+   "n.",
+   "展頻時脈",
+   "Enable SSC to lower the peak emission.",
+   "C1",
+   "SSC"
+  ],
+  [
+   "harmonic",
+   "n.",
+   "諧波",
+   "The fifth harmonic of the clock failed the limit.",
+   "B2"
+  ],
+  [
+   "chemical vapor deposition",
+   "n.",
+   "化學氣相沉積",
+   "The nitride film is grown by CVD.",
+   "B2",
+   "CVD"
+  ],
+  [
+   "physical vapor deposition",
+   "n.",
+   "物理氣相沉積",
+   "PVD is used for the metal barrier layer.",
+   "B2",
+   "PVD"
+  ],
+  [
+   "atomic layer deposition",
+   "n.",
+   "原子層沉積",
+   "ALD gives very uniform thin films.",
+   "C1",
+   "ALD"
+  ],
+  [
+   "chemical mechanical polishing",
+   "n.",
+   "化學機械研磨",
+   "CMP flattens the wafer surface after each metal layer.",
+   "C1",
+   "CMP"
+  ],
+  [
+   "ion implantation",
+   "n.",
+   "離子佈植",
+   "Ion implantation sets the doping profile of the transistor.",
+   "C1"
+  ],
+  [
+   "annealing",
+   "n.",
+   "退火",
+   "Annealing repairs damage after implantation.",
+   "C1"
+  ],
+  [
+   "extreme ultraviolet",
+   "n.",
+   "極紫外光",
+   "EUV allows the fab to print finer patterns.",
+   "B2",
+   "EUV"
+  ],
+  [
+   "overlay",
+   "n.",
+   "疊對；疊對誤差",
+   "Overlay error between layers must stay under 2 nm.",
+   "C1"
+  ],
+  [
+   "critical dimension",
+   "n.",
+   "關鍵尺寸",
+   "The CD measurement is slightly larger than target.",
+   "B2",
+   "CD"
+  ],
+  [
+   "FinFET",
+   "n.",
+   "鰭式場效電晶體",
+   "FinFET transistors reduce leakage at small nodes.",
+   "C1"
+  ],
+  [
+   "metrology",
+   "n.",
+   "量測技術",
+   "Metrology tools check film thickness on every lot.",
+   "C1"
+  ],
+  [
+   "excursion",
+   "n.",
+   "製程異常偏移",
+   "A yield excursion hit three lots last week.",
+   "C1"
+  ],
+  [
+   "sputtering",
+   "n.",
+   "濺鍍",
+   "Sputtering deposits the copper seed layer.",
+   "C1"
+  ],
+  [
+   "epitaxy",
+   "n.",
+   "磊晶",
+   "Silicon germanium is grown by epitaxy.",
+   "C1"
+  ],
+  [
+   "through-silicon via",
+   "n.",
+   "矽穿孔",
+   "HBM stacks are connected by TSVs.",
+   "B2",
+   "TSV"
+  ],
+  [
+   "redistribution layer",
+   "n.",
+   "重布線層",
+   "The RDL routes signals from the die to the bumps.",
+   "C1",
+   "RDL"
+  ],
+  [
+   "backgrinding",
+   "n.",
+   "晶背研磨",
+   "Backgrinding thins the wafer to 100 micrometers.",
+   "C1"
+  ],
+  [
+   "fan-out",
+   "adj.",
+   "扇出型的",
+   "Fan-out packaging removes the need for a substrate.",
+   "C1"
+  ],
+  [
+   "co-packaged optics",
+   "n.",
+   "共同封裝光學",
+   "CPO puts the optical engine next to the switch chip.",
+   "C1",
+   "CPO"
+  ],
+  [
+   "outsourced semiconductor assembly and test",
+   "n.",
+   "封裝測試代工",
+   "We moved final test to an OSAT in Kaohsiung.",
+   "C1",
+   "OSAT"
+  ],
+  [
+   "delamination",
+   "n.",
+   "分層；脫層",
+   "Acoustic images show delamination at the die attach.",
+   "C1"
+  ],
+  [
+   "coplanarity",
+   "n.",
+   "共面度",
+   "Poor coplanarity leads to open solder joints.",
+   "C1"
+  ],
+  [
+   "head-in-pillow",
+   "n.",
+   "枕頭效應（焊接缺陷）",
+   "Head-in-pillow defects are hard to find with X-ray.",
+   "C1"
+  ],
+  [
+   "register transfer level",
+   "n.",
+   "暫存器傳輸層級",
+   "The RTL freeze is planned for next month.",
+   "C1",
+   "RTL"
+  ],
+  [
+   "netlist",
+   "n.",
+   "網表",
+   "Send the final netlist to the layout team.",
+   "C1"
+  ],
+  [
+   "place and route",
+   "n.",
+   "自動佈局繞線",
+   "Place and route took three days for the large block.",
+   "C1"
+  ],
+  [
+   "timing closure",
+   "n.",
+   "時序收斂",
+   "Timing closure is the biggest risk for tape-out.",
+   "C1"
+  ],
+  [
+   "setup time",
+   "n.",
+   "建立時間",
+   "The path fails setup time at the slow corner.",
+   "B2"
+  ],
+  [
+   "hold time",
+   "n.",
+   "保持時間",
+   "Insert buffers to fix the hold time violations.",
+   "B2"
+  ],
+  [
+   "clock domain",
+   "n.",
+   "時脈域",
+   "Signals crossing a clock domain need synchronizers.",
+   "C1"
+  ],
+  [
+   "layout versus schematic",
+   "n.",
+   "佈局與電路圖比對",
+   "LVS is clean after the last fix.",
+   "C1",
+   "LVS"
+  ],
+  [
+   "process corner",
+   "n.",
+   "製程角",
+   "Run simulation at every process corner.",
+   "C1"
+  ],
+  [
+   "multi-project wafer",
+   "n.",
+   "多專案晶圓共乘",
+   "We will test the new IP on an MPW shuttle.",
+   "C1",
+   "MPW"
+  ],
+  [
+   "power domain",
+   "n.",
+   "電源域",
+   "The chip has six power domains.",
+   "C1"
+  ],
+  [
+   "phase-locked loop",
+   "n.",
+   "鎖相迴路",
+   "The PLL failed to lock at low voltage.",
+   "C1",
+   "PLL"
+  ],
+  [
+   "level shifter",
+   "n.",
+   "電位轉換器",
+   "Add a level shifter between 1.8V and 3.3V logic.",
+   "C1"
+  ],
+  [
+   "design for testability",
+   "n.",
+   "可測試性設計",
+   "DFT logic adds about 5 percent to the die area.",
+   "C1",
+   "DFT"
+  ],
+  [
+   "microvia",
+   "n.",
+   "微孔",
+   "Stacked microvias are less reliable than staggered ones.",
+   "C1"
+  ],
+  [
+   "prepreg",
+   "n.",
+   "膠片；預浸材",
+   "The prepreg thickness changes the trace impedance.",
+   "C1"
+  ],
+  [
+   "annular ring",
+   "n.",
+   "孔環",
+   "The annular ring is too thin after drilling.",
+   "C1"
+  ],
+  [
+   "electroless nickel immersion gold",
+   "n.",
+   "化鎳浸金",
+   "ENIG gives a flat surface for fine-pitch parts.",
+   "C1",
+   "ENIG"
+  ],
+  [
+   "tombstoning",
+   "n.",
+   "立碑效應",
+   "Uneven pad sizes caused tombstoning of small resistors.",
+   "C1"
+  ],
+  [
+   "optocoupler",
+   "n.",
+   "光耦合器",
+   "An optocoupler isolates the primary and secondary sides.",
+   "C1"
+  ],
+  [
+   "highly accelerated life test",
+   "n.",
+   "高加速壽命試驗",
+   "HALT found a weak solder joint on the fan board.",
+   "C1",
+   "HALT"
+  ],
+  [
+   "highly accelerated stress test",
+   "n.",
+   "高加速應力試驗",
+   "HAST uses high humidity and pressure to speed up failures.",
+   "C1",
+   "HAST"
+  ],
+  [
+   "high temperature operating life",
+   "n.",
+   "高溫操作壽命測試",
+   "HTOL runs 1,000 hours at 125°C.",
+   "C1",
+   "HTOL"
+  ],
+  [
+   "bathtub curve",
+   "n.",
+   "浴缸曲線",
+   "The bathtub curve shows early, random and wear-out failures.",
+   "C1"
+  ],
+  [
+   "infant mortality",
+   "n.",
+   "早夭失效；早期失效",
+   "Burn-in screens out infant mortality failures.",
+   "C1"
+  ],
+  [
+   "wear-out",
+   "n.",
+   "耗損失效",
+   "Electromigration is a typical wear-out mechanism.",
+   "C1"
+  ],
+  [
+   "tin whisker",
+   "n.",
+   "錫鬚",
+   "Tin whiskers can short fine-pitch leads.",
+   "C1"
+  ],
+  [
+   "latch-up",
+   "n.",
+   "閂鎖效應",
+   "The I/O failed the latch-up test at 100 mA.",
+   "C1"
+  ],
+  [
+   "charged device model",
+   "n.",
+   "帶電元件模型",
+   "The chip passes CDM ESD at 250V.",
+   "C1",
+   "CDM"
+  ],
+  [
+   "failure mode and effects analysis",
+   "n.",
+   "失效模式與效應分析",
+   "Update the FMEA with the new failure mode.",
+   "C1",
+   "FMEA"
+  ],
+  [
+   "gate-all-around",
+   "adj.",
+   "閘極全環式的",
+   "Gate-all-around transistors give better control of leakage.",
+   "C2",
+   "GAA"
+  ],
+  [
+   "hybrid bonding",
+   "n.",
+   "混合鍵合",
+   "Hybrid bonding allows a much finer bond pitch.",
+   "C2"
+  ],
+  [
+   "simultaneous switching noise",
+   "n.",
+   "同步切換雜訊",
+   "SSN limits how many outputs can switch together.",
+   "C2",
+   "SSN"
+  ],
+  [
+   "Arrhenius equation",
+   "n.",
+   "阿瑞尼斯方程式",
+   "We used the Arrhenius equation to estimate the acceleration factor.",
+   "C2"
+  ],
+  [
+   "dye-and-pry",
+   "n.",
+   "染色拉拔測試",
+   "A dye-and-pry test confirmed the BGA crack.",
+   "C2"
+  ],
+  [
+   "scanning acoustic microscopy",
+   "n.",
+   "掃描式超音波顯微鏡",
+   "SAM revealed voids inside the mold compound.",
+   "C2",
+   "SAM"
+  ],
+  [
+   "pre-emphasis",
+   "n.",
+   "預強調",
+   "Increase transmitter pre-emphasis for the longer channel.",
+   "C2"
+  ]
+ ],
+ "listening": [
+  {
+   "title": "會議：預燒測試中 VRM 過熱問題",
+   "type": "meeting",
+   "cefr": "B1",
+   "speakers": {
+    "A": "Kevin, test engineer",
+    "B": "Lisa, power design engineer",
+    "C": "Mark, project manager"
+   },
+   "lines": [
+    [
+     "C",
+     "Let's start with the burn-in issue. Kevin, what did you see last night?"
+    ],
+    [
+     "A",
+     "Four boards shut down after about six hours. The logs show overcurrent protection on the core rail."
+    ],
+    [
+     "B",
+     "Did you check the temperature of the VRM when it happened?"
+    ],
+    [
+     "A",
+     "Yes. The thermal camera showed the inductors at 118 degrees. The limit is 125, so it is very close."
+    ],
+    [
+     "B",
+     "That is too hot. In my simulation the inductors stay under 100 degrees at full load."
+    ],
+    [
+     "A",
+     "The burn-in chamber runs at 45 degrees ambient, and two fans on each board run at only 60 percent."
+    ],
+    [
+     "B",
+     "Then the airflow is the problem. The current limit drops when the controller gets hot."
+    ],
+    [
+     "C",
+     "So what is the fix? We have to ship samples to the customer next Friday."
+    ],
+    [
+     "B",
+     "Short term, Kevin can set the fans to 100 percent in the burn-in script. Long term, I want to add a thermal pad between the inductors and the chassis."
+    ],
+    [
+     "A",
+     "I can change the fan setting today and rerun the four boards tonight."
+    ],
+    [
+     "C",
+     "Good. Lisa, how long will the thermal pad change take?"
+    ],
+    [
+     "B",
+     "About two weeks, because we need new mechanical parts. I will send the request this afternoon."
+    ],
+    [
+     "C",
+     "OK. Kevin, please share the new results tomorrow morning, and we will decide then."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Why did the four boards shut down?",
+     "opts": [
+      "The power supply failed",
+      "Overcurrent protection on the core rail was triggered",
+      "The burn-in script had a bug",
+      "The firmware was out of date"
+     ],
+     "a": 1,
+     "why": "Kevin 說 log 顯示核心電源軌觸發過電流保護（overcurrent protection）。"
+    },
+    {
+     "q": "What temperature did the thermal camera show on the inductors?",
+     "opts": [
+      "100 degrees",
+      "125 degrees",
+      "45 degrees",
+      "118 degrees"
+     ],
+     "a": 3,
+     "why": "Kevin 說熱像儀看到電感 118 度，接近 125 度上限。"
+    },
+    {
+     "q": "What does Lisa think is the main problem?",
+     "opts": [
+      "Not enough airflow",
+      "Wrong inductor value",
+      "A bad batch of boards",
+      "The chamber is too cold"
+     ],
+     "a": 0,
+     "why": "Lisa 說「Then the airflow is the problem」，風扇只跑 60% 造成氣流不足。"
+    },
+    {
+     "q": "What is the short-term fix?",
+     "opts": [
+      "Add a thermal pad",
+      "Lower the chamber temperature",
+      "Run the fans at 100 percent",
+      "Replace the controller"
+     ],
+     "a": 2,
+     "why": "短期做法是在預燒腳本把風扇設為 100%；加導熱墊是長期方案。"
+    },
+    {
+     "q": "When will the team decide on the next step?",
+     "opts": [
+      "Tomorrow morning",
+      "Next Friday",
+      "In two weeks",
+      "This afternoon"
+     ],
+     "a": 0,
+     "why": "Mark 請 Kevin 明早分享新結果，屆時再決定。"
+    }
+   ]
+  },
+  {
+   "title": "電話：與 PCB 廠確認疊構與交期",
+   "type": "phone",
+   "cefr": "B2",
+   "speakers": {
+    "A": "Jason, hardware engineer",
+    "B": "Emily, PCB vendor sales engineer"
+   },
+   "lines": [
+    [
+     "B",
+     "Hi Jason, this is Emily from the PCB factory. I'm calling about the new 26-layer board."
+    ],
+    [
+     "A",
+     "Hi Emily, thanks for calling. Did your engineering team review our stackup?"
+    ],
+    [
+     "B",
+     "Yes. They suggest one change. The low-loss material you chose is on allocation, so the lead time is now eight weeks."
+    ],
+    [
+     "A",
+     "Eight weeks is too long. Our EVT build starts in five weeks. Is there an alternative laminate?"
+    ],
+    [
+     "B",
+     "We have a similar material with a slightly higher dissipation factor. It is in stock, and the lead time would be three weeks."
+    ],
+    [
+     "A",
+     "What is the difference in insertion loss for our 112G channels?"
+    ],
+    [
+     "B",
+     "Our simulation shows about 0.4 dB more loss at 28 GHz on a ten-inch trace."
+    ],
+    [
+     "A",
+     "That might be acceptable. I need our SI engineer to check the channel margin first."
+    ],
+    [
+     "B",
+     "Sure. I will email you the material datasheet and the updated impedance table."
+    ],
+    [
+     "A",
+     "Great. Also, please confirm that back-drilling is included for the connector vias."
+    ],
+    [
+     "B",
+     "Yes, back-drilling is included, with a maximum stub length of ten mils."
+    ],
+    [
+     "A",
+     "Perfect. I'll get back to you by Wednesday with our decision."
+    ],
+    [
+     "B",
+     "Thanks, Jason. If we receive your confirmation by Wednesday, we can still hold the three-week schedule."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Why is Emily calling Jason?",
+     "opts": [
+      "To ask for payment",
+      "To report a quality problem",
+      "To discuss the stackup material and lead time",
+      "To cancel the order"
+     ],
+     "a": 2,
+     "why": "Emily 打來談 26 層板的疊構審查結果與材料交期。"
+    },
+    {
+     "q": "What is the lead time for the alternative material?",
+     "opts": [
+      "Eight weeks",
+      "Three weeks",
+      "Five weeks",
+      "Ten weeks"
+     ],
+     "a": 1,
+     "why": "替代基材有現貨，交期三週；原材料要八週。"
+    },
+    {
+     "q": "What is the downside of the alternative laminate?",
+     "opts": [
+      "It is more expensive",
+      "It cannot support back-drilling",
+      "It has a slightly higher dissipation factor and more loss",
+      "It has a different color"
+     ],
+     "a": 2,
+     "why": "替代材料損耗因子略高，28 GHz 多約 0.4 dB 介入損耗。"
+    },
+    {
+     "q": "Who needs to check the channel margin?",
+     "opts": [
+      "The SI engineer",
+      "Emily's sales manager",
+      "The purchasing team",
+      "The customer"
+     ],
+     "a": 0,
+     "why": "Jason 說要先請 SI 工程師確認通道裕度。"
+    },
+    {
+     "q": "What is the maximum stub length after back-drilling?",
+     "opts": [
+      "Two mils",
+      "Five mils",
+      "Ten mils",
+      "Twenty mils"
+     ],
+     "a": 3,
+     "why": "Emily 說背鑽後殘段長度最大十 mil。"
+    }
+   ]
+  },
+  {
+   "title": "簡報：AI 加速卡液冷驗證成果",
+   "type": "presentation",
+   "cefr": "B2",
+   "speakers": {
+    "A": "Grace, thermal engineer"
+   },
+   "lines": [
+    [
+     "A",
+     "Good morning, everyone. Today I will share the thermal validation results for the new AI accelerator card."
+    ],
+    [
+     "A",
+     "As you know, the TDP of this card is 1,200 watts, which is too high for air cooling in a standard rack."
+    ],
+    [
+     "A",
+     "So we designed a cold plate that covers the ASIC and the four HBM stacks."
+    ],
+    [
+     "A",
+     "We tested eight cards in our lab with a coolant inlet temperature of 40 degrees and a flow rate of 1.5 liters per minute."
+    ],
+    [
+     "A",
+     "At full load, the maximum junction temperature was 88 degrees. Our limit is 105, so we have 17 degrees of margin."
+    ],
+    [
+     "A",
+     "The HBM temperature was 82 degrees, which is also within spec."
+    ],
+    [
+     "A",
+     "We did not see any thermal throttling during the 72-hour stress test."
+    ],
+    [
+     "A",
+     "However, we found one issue. The pressure drop across the cold plate is 20 percent higher than the CFD prediction."
+    ],
+    [
+     "A",
+     "This means the facility pump needs more capacity when we put 32 cards in one rack."
+    ],
+    [
+     "A",
+     "Our next step is to optimize the fin design inside the cold plate to reduce the pressure drop."
+    ],
+    [
+     "A",
+     "We will also run a condensation check at low coolant temperature before the customer audit."
+    ],
+    [
+     "A",
+     "That's all from me. I'm happy to take any questions."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Why does the card need liquid cooling?",
+     "opts": [
+      "The customer requested it for noise",
+      "Its 1,200-watt TDP is too high for air cooling",
+      "Air cooling costs more",
+      "The fans are not available"
+     ],
+     "a": 1,
+     "why": "Grace 說 1,200 瓦的 TDP 在標準機櫃中無法用氣冷解決。"
+    },
+    {
+     "q": "How much margin is there on the junction temperature?",
+     "opts": [
+      "5 degrees",
+      "10 degrees",
+      "17 degrees",
+      "24 degrees"
+     ],
+     "a": 2,
+     "why": "最高接面溫度 88 度，上限 105 度，裕度 17 度。"
+    },
+    {
+     "q": "What issue did the team find?",
+     "opts": [
+      "The pressure drop was higher than the CFD prediction",
+      "The HBM overheated",
+      "The coolant leaked",
+      "Thermal throttling happened"
+     ],
+     "a": 0,
+     "why": "冷板壓降比 CFD 預測高 20%。"
+    },
+    {
+     "q": "What will the team do next?",
+     "opts": [
+      "Change the ASIC",
+      "Move back to air cooling",
+      "Reduce the number of cards per rack to 8",
+      "Optimize the fin design in the cold plate"
+     ],
+     "a": 3,
+     "why": "下一步是最佳化冷板內部鰭片設計以降低壓降。"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "title": "作業程序：濕度敏感元件（MSL）管制",
+   "type": "spec",
+   "cefr": "B2",
+   "text": "1. Purpose\n\nThis procedure defines how to handle moisture sensitive devices (MSD) in the SMT line to prevent package cracking and delamination during reflow.\n\n2. Receiving\n\nAll MSDs must arrive in sealed moisture barrier bags with a desiccant and a humidity indicator card (HIC). The receiving inspector shall check that the bag is not damaged and that the HIC shows less than 10 percent relative humidity. If the HIC shows a higher value, the parts must be baked before use.\n\n3. Floor life\n\nAfter the bag is opened, record the date and time on the MSD label. The floor life depends on the moisture sensitivity level (MSL). For example, MSL 3 parts must be soldered within 168 hours at 30°C and 60 percent relative humidity or less. Unused parts shall be returned to a dry cabinet within 30 minutes.\n\n4. Baking\n\nParts that exceed their floor life must be baked at 125°C for 24 hours, unless the datasheet specifies a different condition. Parts in plastic trays or tape and reel that cannot withstand 125°C shall be baked at 40°C for the time listed in Table 2. Each part may be baked a maximum of two times.\n\n5. Records\n\nThe line leader shall keep all MSD records for at least two years.",
+   "questions": [
+    {
+     "q": "What is the main purpose of this procedure?",
+     "opts": [
+      "To reduce material cost",
+      "To prevent package cracking and delamination during reflow",
+      "To speed up the SMT line",
+      "To train new inspectors"
+     ],
+     "a": 1,
+     "why": "第 1 節說明目的是避免迴焊時封裝破裂與脫層。"
+    },
+    {
+     "q": "What must the receiving inspector check?",
+     "opts": [
+      "The reel quantity only",
+      "The price on the invoice",
+      "That the bag is intact and the HIC shows less than 10 percent RH",
+      "The solder paste temperature"
+     ],
+     "a": 2,
+     "why": "第 2 節要求檢查包裝袋無破損且濕度指示卡低於 10%。"
+    },
+    {
+     "q": "How long is the floor life of an MSL 3 part?",
+     "opts": [
+      "24 hours",
+      "30 minutes",
+      "168 hours",
+      "Two years"
+     ],
+     "a": 2,
+     "why": "第 3 節說 MSL 3 元件在 30°C／60% RH 以下須在 168 小時內焊接。"
+    },
+    {
+     "q": "What should be done with parts that cannot withstand 125°C?",
+     "opts": [
+      "Bake them at 40°C for the time in Table 2",
+      "Throw them away",
+      "Use them without baking",
+      "Bake them three times"
+     ],
+     "a": 0,
+     "why": "第 4 節規定無法耐 125°C 的料盤／捲帶元件改用 40°C 依表 2 時間烘烤。"
+    },
+    {
+     "q": "How many times can a part be baked?",
+     "opts": [
+      "Once",
+      "Unlimited",
+      "Three times",
+      "Twice"
+     ],
+     "a": 3,
+     "why": "第 4 節最後一句：每個元件最多烘烤兩次。"
+    }
+   ],
+   "glossary": [
+    {
+     "en": "moisture barrier bag",
+     "zh": "防潮袋"
+    },
+    {
+     "en": "desiccant",
+     "zh": "乾燥劑"
+    },
+    {
+     "en": "humidity indicator card",
+     "zh": "濕度指示卡"
+    },
+    {
+     "en": "floor life",
+     "zh": "車間壽命（拆封後可曝露時間）"
+    },
+    {
+     "en": "dry cabinet",
+     "zh": "防潮櫃"
+    },
+    {
+     "en": "delamination",
+     "zh": "分層；脫層"
+    },
+    {
+     "en": "moisture sensitivity level",
+     "zh": "濕度敏感等級"
+    }
+   ]
+  },
+  {
+   "title": "郵件：電容停產通知與替代料",
+   "type": "email",
+   "cefr": "B1",
+   "text": "Subject: EOL notice for 22uF MLCC and proposed replacement\n\nHi Daniel,\n\nThis morning we received an end-of-life notice from our capacitor supplier. The 22uF 6.3V MLCC in the 0603 package, which we use on the GPU card, will be discontinued. The last order date is March 31, and the last shipment date is June 30.\n\nWe currently have about 40,000 pieces in our warehouse. Based on the current forecast, this covers around four months of production.\n\nThe supplier proposes a new part with the same capacitance and rated voltage. However, it uses a different dielectric material, and its capacitance drops more at high DC bias. Our power engineer, Lisa, thinks it should still be fine for the 0.8V rail, but we need to confirm this with measurements.\n\nI suggest the following plan:\n\n1. Order 10 reels of samples this week.\n2. Lisa will check ripple and transient response on five boards.\n3. If the results pass, we will update the BOM and start qualification.\n\nCould you please approve the sample order? Also, let me know if we should place a last-time buy as a backup.\n\nBest regards,\nAmy",
+   "questions": [
+    {
+     "q": "Why did Emma write this email?",
+     "opts": [
+      "To report a production defect",
+      "To inform Daniel about an EOL capacitor and propose a plan",
+      "To ask for a price discount",
+      "To cancel a GPU card order"
+     ],
+     "a": 1,
+     "why": "Emma 通知供應商電容停產，並提出替代料驗證計畫。"
+    },
+    {
+     "q": "When is the last order date?",
+     "opts": [
+      "March 31",
+      "June 30",
+      "This week",
+      "In four months"
+     ],
+     "a": 0,
+     "why": "信中說 last order date 是 3 月 31 日，最後出貨日是 6 月 30 日。"
+    },
+    {
+     "q": "What is different about the new part?",
+     "opts": [
+      "It has a higher rated voltage",
+      "It is in a larger package",
+      "Its capacitance drops more at high DC bias",
+      "It is more expensive"
+     ],
+     "a": 2,
+     "why": "新料使用不同介電材料，在高直流偏壓下電容值下降較多。"
+    },
+    {
+     "q": "What will Lisa test?",
+     "opts": [
+      "Ripple and transient response",
+      "Drop test results",
+      "EMI emissions",
+      "Solder paste quality"
+     ],
+     "a": 0,
+     "why": "計畫第 2 點：Lisa 在五片板上量漣波與暫態響應。"
+    },
+    {
+     "q": "What does Emma ask Daniel to do?",
+     "opts": [
+      "Call the supplier",
+      "Update the BOM",
+      "Measure the samples",
+      "Approve the sample order"
+     ],
+     "a": 3,
+     "why": "Emma 請 Daniel 核准樣品訂單，並問是否要做最後採購備料。"
+    }
+   ],
+   "glossary": [
+    {
+     "en": "end-of-life notice",
+     "zh": "停產通知"
+    },
+    {
+     "en": "last order date",
+     "zh": "最後訂購日"
+    },
+    {
+     "en": "forecast",
+     "zh": "需求預測"
+    },
+    {
+     "en": "dielectric",
+     "zh": "介電質"
+    },
+    {
+     "en": "DC bias",
+     "zh": "直流偏壓"
+    },
+    {
+     "en": "last-time buy",
+     "zh": "最後一次採購"
+    }
+   ]
+  },
+  {
+   "title": "報告：BGA 焊點失效分析摘要",
+   "type": "report",
+   "cefr": "C1",
+   "text": "Failure Analysis Summary: Intermittent Link Failure on Switch Board\n\nBackground\n\nThree switch boards were returned from the field with intermittent link failures on port 12. All three units had operated for about nine months in a data center with high ambient temperature.\n\nAnalysis\n\nElectrical testing confirmed an intermittent open on one SerDes lane between the switch ASIC and the retimer. X-ray inspection did not show any obvious defects. However, a dye-and-pry test revealed cracks in four solder joints at the corner of the ASIC package. The cross-section showed that the cracks started at the package side of the joint and propagated through the bulk solder.\n\nThe ASIC is a large 60 mm package mounted near the board edge. Warpage measurements showed that the package and the board bend in opposite directions at high temperature. Repeated temperature changes during operation therefore placed high stress on the corner joints.\n\nRoot Cause\n\nThe root cause is solder fatigue caused by the mismatch in thermal expansion and warpage between the package and the PCB. The lack of corner underfill increased the risk.\n\nCorrective Actions\n\n1. Add corner underfill to the ASIC in all new builds.\n2. Increase the pad size of the corner balls by 10 percent.\n3. Run 1,000 cycles of temperature cycling from 0°C to 100°C to validate the change.\n\nThe first results are expected in six weeks.",
+   "questions": [
+    {
+     "q": "What symptom did the returned boards show?",
+     "opts": [
+      "No power",
+      "Intermittent link failures on port 12",
+      "Fan noise",
+      "Wrong firmware version"
+     ],
+     "a": 1,
+     "why": "背景說明三片板在現場出現 port 12 間歇性連線失效。"
+    },
+    {
+     "q": "Which test found the cracks?",
+     "opts": [
+      "X-ray inspection",
+      "Functional test",
+      "Dye-and-pry test",
+      "Boundary scan"
+     ],
+     "a": 2,
+     "why": "X 光沒看到明顯缺陷，是染色拉拔測試發現角落焊點裂痕。"
+    },
+    {
+     "q": "What is the root cause?",
+     "opts": [
+      "A bad SerDes design",
+      "Contamination on the pads",
+      "Solder fatigue from thermal expansion mismatch and warpage",
+      "Wrong reflow profile"
+     ],
+     "a": 2,
+     "why": "根本原因是封裝與 PCB 熱膨脹不匹配及翹曲造成的焊點疲勞。"
+    },
+    {
+     "q": "Which action is NOT listed as a corrective action?",
+     "opts": [
+      "Add corner underfill",
+      "Increase corner pad size",
+      "Run temperature cycling validation",
+      "Move the ASIC to the center of the board"
+     ],
+     "a": 3,
+     "why": "矯正措施只有加角落底部填充膠、加大焊墊、跑溫度循環，沒有搬移 ASIC 位置。"
+    }
+   ],
+   "glossary": [
+    {
+     "en": "intermittent",
+     "zh": "間歇性的"
+    },
+    {
+     "en": "retimer",
+     "zh": "重定時器"
+    },
+    {
+     "en": "dye-and-pry",
+     "zh": "染色拉拔測試"
+    },
+    {
+     "en": "propagate",
+     "zh": "擴展；延伸"
+    },
+    {
+     "en": "solder fatigue",
+     "zh": "焊點疲勞"
+    },
+    {
+     "en": "thermal expansion",
+     "zh": "熱膨脹"
+    },
+    {
+     "en": "underfill",
+     "zh": "底部填充膠"
+    },
+    {
+     "en": "warpage",
+     "zh": "翹曲"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "title": "訊息：通知同事測試治具異常",
+   "type": "message",
+   "cefr": "B1",
+   "task": "你是產線測試工程師。今天早上功能測試站的測試治具有好幾根彈簧針磨損，導致誤判，已暫停該站。請寫一則簡短訊息給同事 Tom，說明狀況並請他協助。",
+   "points": [
+    "說明哪個測試站出了什麼問題",
+    "說明對生產的影響",
+    "請 Tom 今天下午前送來備用彈簧針"
+   ],
+   "minWords": 50,
+   "sample": "Hi Tom, the functional test fixture at station 3 has several worn pogo pins. Since this morning, about 15 good boards have failed because of poor contact, so I have stopped the station. Production is now running on station 4 only, which cuts our output by half. Could you please bring 20 spare pogo pins before 3 p.m. today? Thanks a lot!"
+  },
+  {
+   "title": "郵件：請供應商進行失效分析",
+   "type": "email",
+   "cefr": "B2",
+   "task": "你是產品品質工程師。客戶退回 3 片網路卡，你們發現 DC-DC 轉換器晶片在開機時損壞。請寫 email 給晶片供應商的 FAE，請他們進行失效分析，並提供必要資訊。",
+   "points": [
+    "說明失效現象與發生數量",
+    "提供已完成的初步分析（例如量到短路、熱像圖）",
+    "請供應商進行失效分析並給出時程",
+    "說明會寄出樣品與相關資料"
+   ],
+   "minWords": 100,
+   "sample": "Subject: Request for failure analysis on DC-DC converter\n\nHi Steven,\n\nWe received three network cards returned from our customer. All three units fail to power on, and our analysis points to your DC-DC converter on the 1.0V rail.\n\nOur initial checks show a short circuit between the switch node and ground on each converter. The thermal camera also shows a hotspot on the converter package when we apply 12V. The input voltage and the soft start setting are within the datasheet limits, and we have not found any damage to nearby components.\n\nCould your team perform a full failure analysis, including decapsulation and a cross-section? Please let us know the expected schedule, as our customer asks for a preliminary report within two weeks.\n\nWe will ship the three failed parts and one good sample to your lab tomorrow. I will also send the schematic, the layout of the power stage and the waveforms we captured.\n\nThank you for your support.\n\nBest regards,\nKevin"
+  },
+  {
+   "title": "報告：112G 通道訊號完整性驗證摘要",
+   "type": "report",
+   "cefr": "C1",
+   "task": "你是訊號完整性工程師。新一代交換器主機板的 112G SerDes 通道剛完成驗證。請寫一份給專案經理與客戶的摘要報告，說明測試方法、結果、問題與建議。",
+   "points": [
+    "說明測試範圍與使用的儀器",
+    "提供主要結果（位元錯誤率、介入損耗、裕度）",
+    "說明發現的問題與可能原因",
+    "提出改善建議與下一步時程"
+   ],
+   "minWords": 150,
+   "sample": "Summary: 112G SerDes Channel Validation\n\nScope and Method\n\nWe validated all 64 SerDes lanes between the switch ASIC and the front-panel OSFP connectors. Insertion loss and return loss were measured with a 67 GHz vector network analyzer, and link performance was checked with the ASIC's built-in PRBS test at 106.25 Gbps per lane.\n\nResults\n\nSixty-two lanes passed with a bit error rate below 1e-8 before FEC and more than 2 dB of channel margin. Measured insertion loss matched the simulation within 0.5 dB.\n\nIssues\n\nTwo lanes on port 31 showed a pre-FEC BER of 3e-6. TDR measurements found an impedance dip of 8 ohms at the connector launch. The likely cause is a longer via stub, because the back-drilling depth on this panel was out of tolerance.\n\nRecommendations\n\nWe recommend tightening the back-drilling inspection at the PCB vendor and adding a TDR coupon to every panel. In addition, we will tune the transmitter pre-emphasis for the two marginal lanes as a short-term fix. The updated boards will arrive in three weeks, and a full regression test will be completed one week later."
+  }
+ ]
+}
